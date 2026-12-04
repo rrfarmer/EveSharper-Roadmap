@@ -27,17 +27,17 @@ Every feature is checked against the real client before we call it done. Four to
 ```mermaid
 flowchart LR
     A["Foundation<br/>protocol, chat, login,<br/>station, undock, warp, dock"]:::done
-    B["Now<br/>Destiny + Dogma"]:::now
-    C["Next<br/>PostgreSQL<br/>durable saves"]:::next
-    D["Then<br/>full character login"]:::next
-    E["Core systems<br/>inventory, skills,<br/>NPCs and combat"]:::later
+    B["PostgreSQL<br/>durable game store"]:::done
+    C["Character login<br/>roster, creation,<br/>docked entry"]:::done
+    D["Now<br/>Destiny, Dogma<br/>and combat"]:::now
+    E["Next<br/>characters, skills,<br/>inventory, ship, station"]:::next
     X["Open platform<br/>mods, bots,<br/>Web Companion"]:::ext
     F["Scale<br/>scene actors,<br/>stress target"]:::later
     G["Economy and<br/>territory"]:::later
     H["PvE content<br/>and events"]:::later
     I["Wishlist"]:::later
     A --> B --> C --> D --> E --> F --> G --> H --> I
-    D --> X
+    C --> X
     X -. "works with every<br/>later system" .-> F
     classDef done fill:#2e7d32,color:#fff,stroke:#1b5e20
     classDef now fill:#f9a825,color:#000,stroke:#f57f17
@@ -49,43 +49,48 @@ flowchart LR
 | Stage | Focus | State |
 | --- | --- | --- |
 | Foundation | Protocol, chat, login, station entry, undock, warp, gate jump, dock | Done |
-| Now | Destiny (space simulation) and Dogma (attributes and modules) | In progress |
-| Next | PostgreSQL durable game store | Up next |
-| Then | Full character login and activation | Planned |
-| Core systems | Inventory, ship and fitting; skills; NPCs, combat and crimewatch | Planned |
+| Durable game store | PostgreSQL with code-first EF Core migrations | Done |
+| Character login | Account roster, character creation, docked entry, starter hull, relog and restart | Done; in-session wallet display still open |
+| Now | Destiny (space simulation), Dogma (attributes and modules) and combat | In progress; most module families verified |
+| Next | Characters, skills, inventory, ship and station in full | Up next |
 | Open platform | Mod layer, bots, Web Companion, Gridcheck MCP | Planned (Gridcheck MCP started) |
-| Scale | Scene actors on a worker pool, per-system time dilation, stress target | Planned |
-| Economy and territory | Mining, industry, market, planets, corporations, structures, sovereignty, wars | Planned |
+| Scale | Scene actors on a worker pool, per-system time dilation, stress target | Planned; early load runs pass |
+| Economy and territory | Mining, industry, market, planets, corporations, structures, sovereignty, wars | Mining and personal market orders started |
 | PvE content and events | Missions, exploration, wormholes, Abyssal, events, rewards | Planned |
 | Wishlist | Native load harness with a web interface | Planned |
 
 ## Where the project is
 
-The native 3724492 client logs in, enters a station, undocks, flies, warps, jumps gates and
-docks again against EveSharper, with chat working. Each step is checked with the harness,
-the client oracle, Gridcheck and the real client.
+The native 3724492 client logs in, creates a character, enters a station, fits a ship,
+undocks, flies, warps, jumps gates, fights and docks again against EveSharper, with chat
+working. Pilots, ships, cargo and fittings are saved in PostgreSQL and survive a restart.
+Each step is checked with the harness, the client oracle, Gridcheck and the real client.
 
 | Area | State |
 | --- | --- |
 | Protocol (marshal, Macho packets, sessions, bound objects) | Working; accepted by the client oracle |
-| Store and static data | Working in disposable fixture mode |
-| Login, accounts and users | Station entry, logoff and re-entry work in the real client |
-| Characters | Design settled; logging in to an NPC station works |
-| Chat (XMPP with TLS, Local, Corporation, private channels) | Working; accepted by the client oracle |
+| Durable store and static data | PostgreSQL store reviewed: typed round trips, a two-process proof, and startup without loading whole tables |
+| Login, accounts and users | Reviewed. Account roster, station entry, logoff and re-entry work in the real client; in-session wallet display is open |
+| Characters | Character creation verified in the real client, including recovery from a crash mid-creation; remaining gates open |
+| Station inventory and fitting | Hangar moves, fitting, saved fits, rigs, charges and subsystems persist through travel and restart |
+| Chat (XMPP with TLS; Local, Corporation, Alliance, private and player channels) | Working; accepted by the client oracle and the real client. Slash commands still to come |
 | Docked startup (skills, notifications, standings, corporation, security, journal, ship appearance, map) | Working; accepted by the client oracle or the real client |
-| First undock and station round trip | Verified in the real client |
-| Disposable Destiny world (warps, gate transfer, docking, fitted-item custody, seed reset) | Verified in the real client |
+| Space runtime and Destiny (undock, warp, gate transfer, docking, custody) | Verified in the real client |
+| Modules in space | Propulsion and overheat, turrets, missiles, command bursts, cloaks, warp scramblers and disruptors, interdiction, probes, field generators, siege modes, smartbombs, repairs, tractor beams, salvagers and sensor arrays pass their checks |
+| Crimewatch and CONCORD | Suspect and criminal flags, CONCORD response, hull loss with capsule, wreck and loot, all recovering from a crash |
+| Mining | Fitted mining cycles, ore ledger and crystal wear verified at a native belt |
+| Market | Personal market orders with escrow, matching, settlement, history and expiry |
 | Fleets (membership, invitations, warp consent, fleet warp) | Core working; administration still to come |
+| Gateway, proxy and image server | Working in every client run; formal acceptance still to come |
 
-Today every emulator process starts from a versioned set of synthetic fixtures and resets on
-restart. That is deliberate: it keeps test runs repeatable while the durable store is built.
+A disposable fixture mode stays alongside the durable store so test runs remain repeatable.
 
 ## What is being worked on
 
 ### Destiny
 
 Destiny is the space simulation. The ballpark, which each solar system owns, runs movement
-on the retail tick. It covers:
+on the client's one-second Destiny tick. It covers:
 
 - Subwarp orders, follow, orbit and align.
 - Solo warp and gate jumps.
@@ -95,25 +100,27 @@ on the retail tick. It covers:
 - Capital movement modes: Siege, Bastion, Triage and Industrial Cores.
 - Fighters, missiles and deployables.
 
-Most open items already work and pass the virtual clock and Gridcheck, and are in final
-verification. Examples are NPC warp-in placement, fleet warp formations, target locks across
-a ballpark replacement and force-field targeting boundaries.
+The core engine is verified in the real client. The remaining items are follow-ups such as
+collision details and wormhole traversal.
 
 ### Dogma
 
-Dogma is EVE's attribute and effect system. EveSharper is building one evaluator that fitting
+Dogma is EVE's attribute and effect system. EveSharper has one evaluator that fitting
 previews, docked fitting and live space all share. It is delivered in slices:
 
-| Slice | Delivers |
-| --- | --- |
-| 0. Contracts and baseline | Wire, storage and lifetime contracts; current cost profile; reference cases from the SDE |
-| 1. Shared numeric core | Full rebuild for hull, skills, fitted and online effects, charges and stacking |
-| 2. Docked fitting and preview | Docked reads through the core, fitting commands, saved fits, isolated previews |
-| 3. Live scene cutover | Scene-owned evaluation; prime, module getters, targeting and Destiny projections move to it |
-| 4. External effects | Command bursts, remote assistance, EWAR, system effects, drones, fighters, structures |
-| 5. Stress and completion | Arithmetic census, load journey, removal of the old calculators |
+| Slice | Delivers | State |
+| --- | --- | --- |
+| 0. Contracts and baseline | Wire, storage and lifetime contracts; current cost profile; reference cases from the SDE | Done |
+| 1. Shared numeric core | Full rebuild for hull, skills, fitted and online effects, charges and stacking | Done |
+| 2. Docked fitting and preview | Docked reads through the core, fitting commands, saved fits, isolated previews | Done |
+| 3. Live scene cutover | Scene-owned evaluation; prime, module getters, targeting and Destiny projections move to it | Most module families moved |
+| 4. External effects | Command bursts, remote assistance, EWAR, system effects, drones, fighters, structures | In progress |
+| 5. Stress and completion | Arithmetic census, load journey, removal of the old calculators | Started: census and 256-pilot load runs pass |
 
-Drone, fighter and mining module work is already moving through the live paths.
+### Combat
+
+NPC combat, CONCORD, crimewatch, hull loss, wrecks and loot already run through the live
+Dogma and custody paths. NPC behaviour, killmails, insurance and bounties are still to come.
 
 ### Self-contained tooling
 
@@ -122,46 +129,22 @@ the project's own tools.
 
 ## What is next
 
-### 1. PostgreSQL durable game store
+### 1. Characters, skills and the station
 
-This gives EveSharper save state that survives restarts and crashes. It uses PostgreSQL,
-Npgsql and code-first Entity Framework Core migrations that EveSharper owns.
+These finish the station side of the game:
 
-The first migration covers what login and the station journey need: accounts, characters,
-item custody roots and their subtrees, and activation jobs. To pass, it must prove:
+- Characters: finish the remaining acceptance gates and the in-session wallet display.
+- Skills and training: a running skill queue, skill point accrual, injectors and extractors,
+  clones and implants.
+- Inventory and ship in full: containers, ship boarding and assembly, repair.
+- Station services, map, bookmarks, mail, notifications, calendar, overview and search.
 
-- Undock, gate transfer and dock with durable custody.
-- Rejection of stale writes by custody version.
-- Recovery from process loss before commit, and after commit but before delivery.
-- Indexed owner and location reads.
-- Backup and restore.
-- Independent scenes committing at once, and contention on shared rows.
-- The stress workload with durable settings, on Windows and in Docker.
+### 2. NPCs and combat in full
 
-The schema then grows with each system. Fixtures stay for repeatable test runs.
+NPC behaviour, weapons and damage for every module family, drones and fighters, killmails,
+insurance and bounties.
 
-### 2. Full character login
-
-With durable saves in place, login becomes a complete flow instead of a fixture pilot:
-
-- Account login, character selection and character creation, all saved.
-- Character activation: load the pilot's working set and current ship, and load hangars when
-  they are needed.
-- Login in space as well as docked, including logoff and reconnect timing.
-- Crash and restart journeys that were waiting on the durable store.
-- Wallet display and other remaining login gaps.
-
-### 3. Next core systems
-
-These follow character login. The order may shift as dependencies become clear.
-
-| System | Scope |
-| --- | --- |
-| Inventory, ship and fitting | Station hangars, item moves and stacking, containers, ship boarding and assembly, fitting persistence through the Dogma core, repair |
-| Skills and training | A running skill queue, skill point accrual, injectors and extractors, clones and implants |
-| NPCs, combat and crimewatch | NPC behaviour, weapons and damage, drones and fighters, killmails, insurance, bounties, crimewatch flags |
-
-### 4. Open platform: mods, bots and the Web Companion
+### 3. Open platform: mods, bots and the Web Companion
 
 EveSharper is built to be extended. Mods, bots and alternate clients are planned as
 supported features, not workarounds, and they work with every system that comes after them.
@@ -212,23 +195,22 @@ flowchart LR
 ### Scale: scene actors and the stress target
 
 Each solar system gets its own executor on a bounded worker pool. Time dilation runs per
-system, as it does on retail. The target is hundreds of pilots or NPCs in one system while
-other systems stay at full speed.
+system. Early load runs with 256 pilots already pass their time budgets. The target is
+hundreds of pilots or NPCs in one system while other systems stay at full speed.
 
 ### Economy and territory
 
 In roughly this order:
 
-1. Character, clones and station services in full
-2. Mining, moon mining and reprocessing
-3. Industry, blueprints and facilities
-4. Market, trade and contracts
-5. Planetary interaction
-6. Corporations, alliances, roles, wallets, offices
-7. Upwell structures
-8. Sovereignty and ESS
-9. Starbases
-10. Wars
+1. Mining, moon mining and reprocessing (fitted mining cycles already work)
+2. Industry, blueprints and facilities
+3. Market, trade and contracts (personal market orders already work)
+4. Planetary interaction
+5. Corporations, alliances, roles, wallets, offices
+6. Upwell structures
+7. Sovereignty and ESS
+8. Starbases
+9. Wars
 
 ### PvE content and events
 
