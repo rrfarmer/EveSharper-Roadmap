@@ -31,7 +31,7 @@ flowchart LR
     C["Character login<br/>roster, creation,<br/>docked entry"]:::done
     D["Destiny, Dogma<br/>and the combat core"]:::done
     E["Architecture"]:::done
-    F["Now, feature by feature<br/>foundation first,<br/>then core systems"]:::now
+    F["Now, feature by feature<br/>foundation built,<br/>core systems next"]:::now
     G["Economy and<br/>territory"]:::later
     H["PvE content<br/>and events"]:::later
     I["Wishlist"]:::later
@@ -48,7 +48,7 @@ flowchart LR
 | Character login | Account roster, character creation, docked entry, relog and restart | Done |
 | Destiny, Dogma and the combat core | Space simulation, modules in space, NPC combat, crimewatch, mining cycles, fleets | Done |
 | Architecture | Clear ownership of game state, crash safety, many players at once | Done |
-| Features, one at a time | Every feature in the build order below, foundation first | Now |
+| Features, one at a time | Every feature in the build order below; the foundation features are built | Now |
 | Economy and territory | Mining, industry, market, planets, corporations, structures, sovereignty, wars | Planned; some pieces already work |
 | PvE content and events | Missions, exploration, wormholes, Abyssal, events, rewards | Planned |
 | Wishlist | Load harness, mods, bots and a browser client | Wishlist |
@@ -61,8 +61,9 @@ and docks again against EveSharper, with chat working. Pilots, ships, cargo and 
 saved in PostgreSQL and survive a restart.
 
 Work now goes one feature at a time. Each feature has its own spec sheet, and it is built and
-proved against the real client. Much of the game already works in
-part; the build order below shows the state of each feature.
+proved against the real client. All 15 foundation features are built, and the core systems
+come next. Much of the game already works in part; the build order below shows the state of
+each feature.
 
 ## What is next
 
@@ -77,21 +78,21 @@ foundation, core systems, economy and territory, and PvE content. Status is upda
 <!-- feature-queue:start -->
 | # | ID | Feature | Group | Status | Needs |
 | --- | --- | --- | --- | --- | --- |
-| 1 | FND-01 | Marshal and Macho transport | Foundation | built (proof to re-run) |  |
-| 2 | FND-02 | Sessions and bound objects | Foundation | partly built | FND-01 |
-| 3 | FND-03 | RPC errors | Foundation | partly built | FND-01 |
-| 4 | FND-04 | Notification routing | Foundation | partly built | FND-02 |
-| 5 | FND-05 | HTTP proxy, CDN and images | Foundation | built (proof to re-run) |  |
-| 6 | FND-06 | Public gateway | Foundation | partly built | FND-05 |
-| 7 | ACC-01 | Login and handshake | Foundation | partly built | FND-02, FND-06 |
-| 8 | ACC-02 | Account roster | Foundation | partly built | ACC-01 |
-| 9 | ACC-04 | Account settings | Foundation | partly built | ACC-01 |
-| 10 | FND-07 | Game store and static data | Foundation | partly built |  |
+| 1 | FND-01 | Marshal and Macho transport | Foundation | built |  |
+| 2 | FND-02 | Sessions and bound objects | Foundation | built | FND-01 |
+| 3 | FND-03 | RPC errors | Foundation | built (proof to re-run) | FND-01 |
+| 4 | FND-04 | Notification routing | Foundation | built (proof to re-run) | FND-02 |
+| 5 | FND-05 | HTTP proxy, CDN and images | Foundation | built |  |
+| 6 | FND-06 | Public gateway | Foundation | built | FND-05 |
+| 7 | ACC-01 | Login and handshake | Foundation | built (proof to re-run) | FND-02, FND-06 |
+| 8 | ACC-02 | Account roster | Foundation | built (proof to re-run) | ACC-01 |
+| 9 | ACC-04 | Account settings | Foundation | built (proof to re-run) | ACC-01 |
+| 10 | FND-07 | Game store and static data | Foundation | built (proof to re-run) |  |
 | 11 | FND-08 | Owners, queues and transactions | Foundation | built (proof to re-run) | FND-07 |
-| 12 | FND-09 | Time and durable jobs | Foundation | partly built | FND-08 |
-| 13 | ACC-03 | Clone state and licenses | Foundation | partly built | ACC-01, FND-06, FND-09 |
-| 14 | FND-10 | Client telemetry stubs | Foundation | partly built | FND-02 |
-| 15 | FND-11 | Localization and word filter | Foundation | not started | FND-02 |
+| 12 | FND-09 | Time and durable jobs | Foundation | built (proof to re-run) | FND-08 |
+| 13 | ACC-03 | Clone state and licenses | Foundation | built (proof to re-run) | ACC-01, FND-06, FND-09 |
+| 14 | FND-10 | Client telemetry stubs | Foundation | built (proof to re-run) | FND-02 |
+| 15 | FND-11 | Localization and word filter | Foundation | built (proof to re-run) | FND-02 |
 | 16 | CHR-01 | Character creation | Core systems | partly built | ACC-02 |
 | 17 | CHR-02 | Character selection and docked entry | Core systems | partly built | CHR-01 |
 | 18 | CHR-04 | Portraits | Core systems | partly built | CHR-01, FND-05 |
@@ -140,9 +141,9 @@ foundation, core systems, economy and territory, and PvE content. Status is upda
 | 61 | RWD-06 | Loyalty points and LP stores | Core systems | not started | CHR-13, INV-01 |
 | 62 | SHP-01 | Active ship and boarding | Core systems | partly built | INV-01 |
 | 63 | SHP-02 | Dogma evaluator | Core systems | partly built | FND-07 |
-| 64 | CLN-03 | Implants | Core systems | built (proof to re-run) | CHR-01, SHP-02 |
+| 64 | CLN-03 | Implants | Core systems | built | CHR-01, SHP-02 |
 | 65 | CLN-02 | Jump clones | Core systems | not started | CLN-01, CLN-03 |
-| 66 | CLN-04 | Boosters | Core systems | built (proof to re-run) | CLN-03 |
+| 66 | CLN-04 | Boosters | Core systems | built | CLN-03 |
 | 67 | CLN-05 | Capsule death and clone wake-up | Core systems | not started | CLN-01, CLN-03, CLN-04, SHP-01, CLN-02 |
 | 68 | INV-06 | Mutated items | Core systems | partly built | INV-01, SHP-02 |
 | 69 | SHP-03 | Docked fitting | Core systems | partly built | SHP-01, SHP-02 |
@@ -151,20 +152,20 @@ foundation, core systems, economy and territory, and PvE content. Status is upda
 | 72 | SHP-10 | Repair | Core systems | not started | SHP-01, CHR-13 |
 | 73 | SHP-13 | Ship SKINs | Core systems | not started | SHP-01, FND-06 |
 | 74 | SHP-14 | SKINR | Core systems | not started | SHP-13, FND-09, FND-06 |
-| 75 | SKL-01 | Skill queue editing | Core systems | built (proof to re-run) | CHR-01 |
+| 75 | SKL-01 | Skill queue editing | Core systems | built | CHR-01 |
 | 76 | SKL-02 | Training and skill points | Core systems | partly built | SKL-01, CLN-03 |
-| 77 | SKL-03 | Skill books | Core systems | built (proof to re-run) | SKL-01, CHR-13 |
-| 78 | SKL-04 | Alpha training cap | Core systems | built (proof to re-run) | SKL-02, ACC-03 |
+| 77 | SKL-03 | Skill books | Core systems | built | SKL-01, CHR-13 |
+| 78 | SKL-04 | Alpha training cap | Core systems | built | SKL-02, ACC-03 |
 | 79 | SKL-05 | Free skill points | Core systems | partly built | SKL-01, SKL-02, SKL-04 |
 | 80 | SKL-06 | Skill injectors and extractors | Core systems | partly built | SKL-02, SKL-04 |
 | 81 | SKL-07 | Multi-character training | Core systems | partly built | SKL-02, ACC-03 |
 | 82 | SKL-08 | Expert systems | Core systems | not started | SKL-02, SKL-04, FND-09 |
 | 83 | SKL-09 | Skill plans and certificates | Core systems | not started | SKL-01, FND-06 |
 | 84 | SKL-10 | Skill history | Core systems | partly built | SKL-02 |
-| 85 | SPC-01 | Scenes and the ballpark | Core systems | built (proof to re-run) | FND-08 |
+| 85 | SPC-01 | Scenes and the ballpark | Core systems | built | FND-08 |
 | 86 | CMB-01 | Targeting | Core systems | partly built | SPC-01, SHP-02 |
 | 87 | CMB-07 | Electronic warfare | Core systems | partly built | CMB-01 |
-| 88 | CMB-08 | Capacitor warfare | Core systems | built (proof to re-run) | CMB-01 |
+| 88 | CMB-08 | Capacitor warfare | Core systems | built | CMB-01 |
 | 89 | CMB-09 | Remote assistance | Core systems | partly built | CMB-01 |
 | 90 | NAV-04 | Personal bookmarks | Core systems | partly built | SPC-01 |
 | 91 | NAV-05 | Shared bookmark folders | Core systems | not started | NAV-04, CRP-11 |
@@ -183,7 +184,7 @@ foundation, core systems, economy and territory, and PvE content. Status is upda
 | 104 | CMB-06 | Fighters | Core systems | partly built | CMB-05 |
 | 105 | CMB-10 | Command bursts | Core systems | partly built | SHP-06, FLT-01 |
 | 106 | CMB-11 | Area weapons | Core systems | partly built | CMB-04 |
-| 107 | CMB-15 | Breacher pods | Core systems | built (proof to re-run) | CMB-03 |
+| 107 | CMB-15 | Breacher pods | Core systems | built | CMB-03 |
 | 108 | LAW-05 | Killmails | Core systems | not started | CMB-04, FND-04 |
 | 109 | LAW-06 | Kill rights | Core systems | not started | LAW-05, FND-04 |
 | 110 | LAW-07 | Player bounties | Core systems | partly built | LAW-05, CHR-13 |
@@ -204,15 +205,15 @@ foundation, core systems, economy and territory, and PvE content. Status is upda
 | 125 | SHP-12 | Self-destruct and eject | Core systems | partly built | SHP-01, FND-09, LAW-05 |
 | 126 | SHP-15 | Ship kill counter | Core systems | not started | SHP-01, LAW-05 |
 | 127 | SPC-02 | Undock and dock | Core systems | partly built | SPC-01, SHP-01 |
-| 128 | SPC-03 | Piloting | Core systems | built (proof to re-run) | SPC-01 |
-| 129 | SPC-04 | Warp | Core systems | built (proof to re-run) | SPC-03 |
+| 128 | SPC-03 | Piloting | Core systems | built | SPC-01 |
+| 129 | SPC-04 | Warp | Core systems | built | SPC-03 |
 | 130 | CMB-12 | Interdiction | Core systems | partly built | SPC-04, FW-05 |
 | 131 | FLT-02 | Fleet warp and broadcasts | Core systems | partly built | FLT-01, SPC-04 |
-| 132 | SPC-05 | Stargate jumps | Core systems | built (proof to re-run) | SPC-04 |
+| 132 | SPC-05 | Stargate jumps | Core systems | built | SPC-04 |
 | 133 | NAV-02 | Route planning and autopilot | Core systems | partly built | NAV-01, SPC-05, NAV-03 |
-| 134 | SPC-06 | Grids and visibility | Core systems | built (proof to re-run) | SPC-01 |
-| 135 | CMB-13 | Cloaking | Core systems | built (proof to re-run) | SPC-06 |
-| 136 | SPC-07 | Time dilation | Core systems | built (proof to re-run) | SPC-01, FND-09 |
+| 134 | SPC-06 | Grids and visibility | Core systems | built | SPC-01 |
+| 135 | CMB-13 | Cloaking | Core systems | built | SPC-06 |
+| 136 | SPC-07 | Time dilation | Core systems | built | SPC-01, FND-09 |
 | 137 | SPC-08 | Celestials | Core systems | partly built | SPC-01 |
 | 138 | SPC-09 | Capital jump drives | Core systems | not started | SPC-05, CMB-01, FLT-01 |
 | 139 | SPC-10 | Jettison, wrecks and salvage | Core systems | partly built | SPC-01, INV-01, LAW-01 |
@@ -296,7 +297,7 @@ foundation, core systems, economy and territory, and PvE content. Status is upda
 | 217 | EXP-02 | Anomalies and signatures | PvE content and events | partly built | EXP-01 |
 | 218 | AGT-09 | Agency | PvE content and events | not started | AGT-01, EXP-02, EXP-01 |
 | 219 | EXP-03 | Probe scanning | PvE content and events | partly built | EXP-02, SHP-06 |
-| 220 | EXP-04 | Directional scanner | PvE content and events | built (proof to re-run) | SPC-06 |
+| 220 | EXP-04 | Directional scanner | PvE content and events | built | SPC-06 |
 | 221 | EXP-05 | Hacking | PvE content and events | not started | EXP-02 |
 | 222 | EXP-06 | Escalations | PvE content and events | not started | EXP-01 |
 | 223 | EXP-07 | Wormholes | PvE content and events | not started | EXP-02, SPC-05 |
