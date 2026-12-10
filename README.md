@@ -93,15 +93,15 @@ foundation, core systems, economy and territory, and PvE content. Status is upda
 | 13 | ACC-03 | Clone state and licenses | Foundation | built | ACC-01, FND-06, FND-09 |
 | 14 | FND-10 | Client telemetry stubs | Foundation | built | FND-02 |
 | 15 | FND-11 | Localization and word filter | Foundation | built | FND-02 |
-| 16 | CHR-01 | Character creation | Core systems | partly built | ACC-02 |
-| 17 | CHR-02 | Character selection and docked entry | Core systems | partly built | CHR-01 |
-| 18 | CHR-04 | Portraits | Core systems | partly built | CHR-01, FND-05 |
-| 19 | CHR-05 | Appearance resculpt | Core systems | partly built | CHR-01 |
-| 20 | CHR-06 | Attributes and remaps | Core systems | not started | CHR-01 |
-| 21 | CHR-08 | Standings | Core systems | partly built | CHR-01 |
-| 22 | CHR-11 | Character titles | Core systems | not started | CHR-01, FND-06 |
-| 23 | CHR-13 | Personal wallet | Core systems | partly built | CHR-01 |
-| 24 | CHR-14 | Character deletion and biomass | Core systems | partly built | CHR-01, CHR-02, CHR-13, FND-09 |
+| 16 | CHR-01 | Character creation | Core systems | built | ACC-02 |
+| 17 | CHR-02 | Character selection and docked entry | Core systems | built | CHR-01 |
+| 18 | CHR-04 | Portraits | Core systems | built | CHR-01, FND-05 |
+| 19 | CHR-05 | Appearance resculpt | Core systems | built | CHR-01 |
+| 20 | CHR-06 | Attributes and remaps | Core systems | built | CHR-01 |
+| 21 | CHR-08 | Standings | Core systems | built | CHR-01 |
+| 22 | CHR-11 | Character titles | Core systems | built | CHR-01, FND-06 |
+| 23 | CHR-13 | Personal wallet | Core systems | built | CHR-01 |
+| 24 | CHR-14 | Character deletion and biomass | Core systems | built | CHR-01, CHR-02, CHR-13, FND-09 |
 | 25 | CLN-01 | Medical clone and home station | Core systems | partly built | CHR-02 |
 | 26 | COM-01 | Chat channels | Core systems | partly built | ACC-01, FND-06 |
 | 27 | COM-02 | Chat moderation | Core systems | partly built | COM-01, FND-11 |
