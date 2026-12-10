@@ -80,19 +80,19 @@ foundation, core systems, economy and territory, and PvE content. Status is upda
 | --- | --- | --- | --- | --- | --- |
 | 1 | FND-01 | Marshal and Macho transport | Foundation | built |  |
 | 2 | FND-02 | Sessions and bound objects | Foundation | built | FND-01 |
-| 3 | FND-03 | RPC errors | Foundation | built (proof to re-run) | FND-01 |
-| 4 | FND-04 | Notification routing | Foundation | built (proof to re-run) | FND-02 |
+| 3 | FND-03 | RPC errors | Foundation | built | FND-01 |
+| 4 | FND-04 | Notification routing | Foundation | built | FND-02 |
 | 5 | FND-05 | HTTP proxy, CDN and images | Foundation | built |  |
 | 6 | FND-06 | Public gateway | Foundation | built | FND-05 |
-| 7 | ACC-01 | Login and handshake | Foundation | built (proof to re-run) | FND-02, FND-06 |
-| 8 | ACC-02 | Account roster | Foundation | built (proof to re-run) | ACC-01 |
-| 9 | ACC-04 | Account settings | Foundation | built (proof to re-run) | ACC-01 |
-| 10 | FND-07 | Game store and static data | Foundation | built (proof to re-run) |  |
-| 11 | FND-08 | Owners, queues and transactions | Foundation | built (proof to re-run) | FND-07 |
-| 12 | FND-09 | Time and durable jobs | Foundation | built (proof to re-run) | FND-08 |
-| 13 | ACC-03 | Clone state and licenses | Foundation | built (proof to re-run) | ACC-01, FND-06, FND-09 |
-| 14 | FND-10 | Client telemetry stubs | Foundation | built (proof to re-run) | FND-02 |
-| 15 | FND-11 | Localization and word filter | Foundation | built (proof to re-run) | FND-02 |
+| 7 | ACC-01 | Login and handshake | Foundation | built | FND-02, FND-06 |
+| 8 | ACC-02 | Account roster | Foundation | built | ACC-01 |
+| 9 | ACC-04 | Account settings | Foundation | built | ACC-01 |
+| 10 | FND-07 | Game store and static data | Foundation | built |  |
+| 11 | FND-08 | Owners, queues and transactions | Foundation | built | FND-07 |
+| 12 | FND-09 | Time and durable jobs | Foundation | built | FND-08 |
+| 13 | ACC-03 | Clone state and licenses | Foundation | built | ACC-01, FND-06, FND-09 |
+| 14 | FND-10 | Client telemetry stubs | Foundation | built | FND-02 |
+| 15 | FND-11 | Localization and word filter | Foundation | built | FND-02 |
 | 16 | CHR-01 | Character creation | Core systems | partly built | ACC-02 |
 | 17 | CHR-02 | Character selection and docked entry | Core systems | partly built | CHR-01 |
 | 18 | CHR-04 | Portraits | Core systems | partly built | CHR-01, FND-05 |
