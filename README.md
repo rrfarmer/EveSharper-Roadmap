@@ -221,7 +221,7 @@ feature marked built still has its proof to run.
 | 157 | MIN-04 | Survey scanning | Economy and territory | partly built | MIN-02, MKT-02 |
 | 158 | MIN-06 | Compression | Economy and territory | not started | MIN-01, FLT-01 |
 | 159 | MIN-07 | Reprocessing | Economy and territory | not started | INV-01, STN-03, MKT-02 |
-| 160 | MKT-03 | Direct trade | Economy and territory | not started | INV-01, CHR-13 |
+| 160 | MKT-03 | Direct trade | Economy and territory | built | INV-01, CHR-13 |
 | 161 | MKT-04 | Item exchange contracts | Economy and territory | not started | INV-05, CHR-13 |
 | 162 | MKT-05 | Auction contracts | Economy and territory | not started | MKT-04, FND-09 |
 | 163 | MKT-06 | Courier contracts | Economy and territory | not started | MKT-04 |
