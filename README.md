@@ -233,7 +233,7 @@ feature marked built still has its proof to run.
 | 169 | POS-01 | Control towers | Economy and territory | not started | SPC-01, CRP-01 |
 | 170 | POS-03 | Starbase reinforcement | Economy and territory | not started | POS-01, CMB-04 |
 | 171 | SOV-06 | Encounter surveillance system | Economy and territory | not started | NPC-04 |
-| 172 | STR-01 | Deployment and anchoring | Economy and territory | not started | SPC-01, CRP-01, CRP-03 |
+| 172 | STR-01 | Deployment and anchoring | Economy and territory | built | SPC-01, CRP-01, CRP-03 |
 | 173 | SOV-01 | Sovereignty hubs and claims | Economy and territory | not started | STR-01, CRP-10, CRP-11, FND-06 |
 | 174 | SOV-02 | Hub upgrades | Economy and territory | not started | SOV-01, FND-06 |
 | 175 | SOV-03 | Capture campaigns | Economy and territory | not started | SOV-01, FND-09 |
