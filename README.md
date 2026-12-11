@@ -148,7 +148,7 @@ feature marked built still has its proof to run.
 | 84 | SKL-10 | Skill history | Core systems | built | SKL-02 |
 | 85 | SPC-01 | Scenes and the ballpark | Core systems | built | FND-08 |
 | 86 | CMB-01 | Targeting | Core systems | built | SPC-01, SHP-02 |
-| 87 | CMB-07 | Electronic warfare | Core systems | partly built | CMB-01 |
+| 87 | CMB-07 | Electronic warfare | Core systems | built | CMB-01 |
 | 88 | CMB-08 | Capacitor warfare | Core systems | built | CMB-01 |
 | 89 | CMB-09 | Remote assistance | Core systems | partly built | CMB-01 |
 | 90 | NAV-04 | Personal bookmarks | Core systems | built | SPC-01 |
