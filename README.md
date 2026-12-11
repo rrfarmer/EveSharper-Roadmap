@@ -184,7 +184,7 @@ feature marked built still has its proof to run.
 | 120 | NPC-04 | NPC bounties | Core systems | not started | NPC-02, CHR-13, LAW-05, CRP-04 |
 | 121 | SHP-07 | Overheating | Core systems | partly built | SHP-06 |
 | 122 | SHP-08 | Tactical modes | Core systems | partly built | SHP-06 |
-| 123 | SHP-09 | Ship holds and transfers | Core systems | partly built | SHP-01, SPC-01, FLT-01, CRP-02 |
+| 123 | SHP-09 | Ship holds and transfers | Core systems | built | SHP-01, SPC-01, FLT-01, CRP-02 |
 | 124 | SHP-11 | Insurance | Core systems | not started | SHP-01, CHR-13, LAW-05, CRP-04 |
 | 125 | SHP-12 | Self-destruct and eject | Core systems | partly built | SHP-01, FND-09, LAW-05 |
 | 126 | SHP-15 | Ship kill counter | Core systems | not started | SHP-01, LAW-05 |
