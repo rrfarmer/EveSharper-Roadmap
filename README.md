@@ -123,7 +123,7 @@ feature marked built still has its proof to run.
 | 59 | NAV-06 | Overview presets | Core systems | built | CHR-01 |
 | 60 | NAV-07 | Search | Core systems | built | FND-07 |
 | 61 | RWD-06 | Loyalty points and LP stores | Core systems | built | CHR-13, INV-01 |
-| 62 | SHP-01 | Active ship and boarding | Core systems | partly built | INV-01 |
+| 62 | SHP-01 | Active ship and boarding | Core systems | built | INV-01 |
 | 63 | SHP-02 | Dogma evaluator | Core systems | partly built | FND-07 |
 | 64 | CLN-03 | Implants | Core systems | built | CHR-01, SHP-02 |
 | 65 | CLN-02 | Jump clones | Core systems | not started | CLN-01, CLN-03 |
@@ -142,7 +142,7 @@ feature marked built still has its proof to run.
 | 78 | SKL-04 | Alpha training cap | Core systems | built | SKL-02, ACC-03 |
 | 79 | SKL-05 | Free skill points | Core systems | built | SKL-01, SKL-02, SKL-04 |
 | 80 | SKL-06 | Skill injectors and extractors | Core systems | partly built | SKL-02, SKL-04 |
-| 81 | SKL-07 | Multi-character training | Core systems | partly built | SKL-02, ACC-03 |
+| 81 | SKL-07 | Multi-character training | Core systems | built | SKL-02, ACC-03 |
 | 82 | SKL-08 | Expert systems | Core systems | not started | SKL-02, SKL-04, FND-09 |
 | 83 | SKL-09 | Skill plans and certificates | Core systems | built | SKL-01, FND-06 |
 | 84 | SKL-10 | Skill history | Core systems | built | SKL-02 |
@@ -205,7 +205,7 @@ feature marked built still has its proof to run.
 | 141 | SPC-12 | Shipcasters | Core systems | not started | SPC-05, FW-01, FW-03, FW-05, RWD-06 |
 | 142 | SPC-13 | Restricted stargates | Core systems | built | SPC-05 |
 | 143 | STN-01 | Station services and info | Core systems | built | CHR-02 |
-| 144 | STN-02 | Station guests | Core systems | partly built | STN-01 |
+| 144 | STN-02 | Station guests | Core systems | built | STN-01 |
 | 145 | STN-03 | Station taxes by standing | Core systems | not started | STN-01, CHR-08 |
 | 146 | MKT-01 | Market orders | Core systems | partly built | CHR-13, INV-01, STN-03 |
 | 147 | MKT-02 | Market history and prices | Core systems | partly built | MKT-01 |
