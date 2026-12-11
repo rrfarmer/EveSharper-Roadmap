@@ -214,7 +214,7 @@ feature marked built still has its proof to run.
 | 150 | CRP-08 | Bills | Economy and territory | built | CRP-04, FND-09 |
 | 151 | CRP-09 | Corporation projects | Economy and territory | built | CRP-04, FND-06 |
 | 152 | CRP-13 | Member tracking and audit | Economy and territory | built | CRP-03 |
-| 153 | IND-01 | Blueprints | Economy and territory | not started | INV-01 |
+| 153 | IND-01 | Blueprints | Economy and territory | built | INV-01 |
 | 154 | MIN-01 | Mining cycles | Economy and territory | partly built | SHP-06, SPC-08 |
 | 155 | MIN-02 | Belts and ore sites | Economy and territory | partly built | SPC-08 |
 | 156 | MIN-03 | Mining ledgers | Economy and territory | partly built | MIN-01, MKT-02, CRP-03 |
