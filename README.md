@@ -126,7 +126,7 @@ feature marked built still has its proof to run.
 | 62 | SHP-01 | Active ship and boarding | Core systems | built | INV-01 |
 | 63 | SHP-02 | Dogma evaluator | Core systems | built | FND-07 |
 | 64 | CLN-03 | Implants | Core systems | built | CHR-01, SHP-02 |
-| 65 | CLN-02 | Jump clones | Core systems | not started | CLN-01, CLN-03 |
+| 65 | CLN-02 | Jump clones | Core systems | built | CLN-01, CLN-03 |
 | 66 | CLN-04 | Boosters | Core systems | built | CLN-03 |
 | 67 | CLN-05 | Capsule death and clone wake-up | Core systems | not started | CLN-01, CLN-03, CLN-04, SHP-01, CLN-02 |
 | 68 | INV-06 | Mutated items | Core systems | partly built | INV-01, SHP-02 |
