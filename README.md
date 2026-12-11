@@ -174,7 +174,7 @@ feature marked built still has its proof to run.
 | 110 | LAW-07 | Player bounties | Core systems | partly built | LAW-05, CHR-13 |
 | 111 | NPC-02 | NPC behaviour | Core systems | partly built | NPC-01, CMB-02 |
 | 112 | CHR-07 | Security status | Core systems | built | CHR-01, NPC-02 |
-| 113 | LAW-01 | Crimewatch flags and timers | Core systems | partly built | CMB-01, CHR-07 |
+| 113 | LAW-01 | Crimewatch flags and timers | Core systems | built | CMB-01, CHR-07 |
 | 114 | CMB-14 | Siege, triage and bastion modes | Core systems | partly built | SHP-06, LAW-01 |
 | 115 | LAW-02 | Limited engagements and duels | Core systems | partly built | LAW-01 |
 | 116 | LAW-03 | CONCORD response | Core systems | partly built | LAW-01, NPC-02 |
