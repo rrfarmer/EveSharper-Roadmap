@@ -133,7 +133,7 @@ feature marked built still has its proof to run.
 | 69 | SHP-03 | Docked fitting | Core systems | partly built | SHP-01, SHP-02 |
 | 70 | SHP-04 | Saved fittings | Core systems | partly built | SHP-03, CRP-03, CRP-10 |
 | 71 | SHP-05 | Module grouping | Core systems | partly built | SHP-03 |
-| 72 | SHP-10 | Repair | Core systems | not started | SHP-01, CHR-13 |
+| 72 | SHP-10 | Repair | Core systems | built | SHP-01, CHR-13 |
 | 73 | SHP-13 | Ship SKINs | Core systems | built | SHP-01, FND-06 |
 | 74 | SHP-14 | SKINR | Core systems | not started | SHP-13, FND-09, FND-06 |
 | 75 | SKL-01 | Skill queue editing | Core systems | built | CHR-01 |
