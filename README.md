@@ -143,7 +143,7 @@ feature marked built still has its proof to run.
 | 79 | SKL-05 | Free skill points | Core systems | built | SKL-01, SKL-02, SKL-04 |
 | 80 | SKL-06 | Skill injectors and extractors | Core systems | built | SKL-02, SKL-04 |
 | 81 | SKL-07 | Multi-character training | Core systems | built | SKL-02, ACC-03 |
-| 82 | SKL-08 | Expert systems | Core systems | not started | SKL-02, SKL-04, FND-09 |
+| 82 | SKL-08 | Expert systems | Core systems | built | SKL-02, SKL-04, FND-09 |
 | 83 | SKL-09 | Skill plans and certificates | Core systems | built | SKL-01, FND-06 |
 | 84 | SKL-10 | Skill history | Core systems | built | SKL-02 |
 | 85 | SPC-01 | Scenes and the ballpark | Core systems | built | FND-08 |
