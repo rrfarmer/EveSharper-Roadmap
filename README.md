@@ -188,7 +188,7 @@ feature marked built still has its proof to run.
 | 124 | SHP-11 | Insurance | Core systems | not started | SHP-01, CHR-13, LAW-05, CRP-04 |
 | 125 | SHP-12 | Self-destruct and eject | Core systems | partly built | SHP-01, FND-09, LAW-05 |
 | 126 | SHP-15 | Ship kill counter | Core systems | not started | SHP-01, LAW-05 |
-| 127 | SPC-02 | Undock and dock | Core systems | partly built | SPC-01, SHP-01 |
+| 127 | SPC-02 | Undock and dock | Core systems | built | SPC-01, SHP-01 |
 | 128 | SPC-03 | Piloting | Core systems | built | SPC-01 |
 | 129 | SPC-04 | Warp | Core systems | built | SPC-03 |
 | 130 | CMB-12 | Interdiction | Core systems | partly built | SPC-04, FW-05 |
