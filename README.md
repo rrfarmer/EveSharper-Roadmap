@@ -115,7 +115,7 @@ feature marked built still has its proof to run.
 | 51 | INV-01 | Item moves and stacks | Core systems | built | FND-07 |
 | 52 | CRP-05 | Corporation hangars | Core systems | built | CRP-03, INV-01 |
 | 53 | INV-02 | Containers | Core systems | built | INV-01 |
-| 54 | INV-03 | Repackaging | Core systems | not started | INV-01, INV-02 |
+| 54 | INV-03 | Repackaging | Core systems | built | INV-01, INV-02 |
 | 55 | INV-05 | Item locking | Core systems | built | INV-01, CRP-05, CRP-07 |
 | 56 | INV-07 | Trashing items | Core systems | not started | INV-01, INV-02, INV-05 |
 | 57 | NAV-01 | Star map data | Core systems | partly built | FND-07 |
