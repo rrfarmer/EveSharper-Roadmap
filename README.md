@@ -209,7 +209,7 @@ feature marked built still has its proof to run.
 | 145 | STN-03 | Station taxes by standing | Core systems | built | STN-01, CHR-08 |
 | 146 | MKT-01 | Market orders | Core systems | built | CHR-13, INV-01, STN-03 |
 | 147 | MKT-02 | Market history and prices | Core systems | built | MKT-01 |
-| 148 | INV-04 | Asset browser | Core systems | not started | INV-01, MKT-02 |
+| 148 | INV-04 | Asset browser | Core systems | built | INV-01, MKT-02 |
 | 149 | CRP-06 | Offices | Economy and territory | built | CRP-05, FND-09 |
 | 150 | CRP-08 | Bills | Economy and territory | built | CRP-04, FND-09 |
 | 151 | CRP-09 | Corporation projects | Economy and territory | built | CRP-04, FND-06 |
