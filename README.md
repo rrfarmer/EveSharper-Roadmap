@@ -257,7 +257,7 @@ feature marked built still has its proof to run.
 | 193 | STR-08 | Jump bridges | Economy and territory | not started | STR-03, SPC-05, STR-04 |
 | 194 | STR-09 | Cyno beacons and jammers | Economy and territory | not started | STR-03, SPC-09, STR-04 |
 | 195 | STR-10 | Directory and guests | Economy and territory | partly built | STR-02, STR-04, CRP-11 |
-| 196 | STR-11 | Structure paintwork | Economy and territory | not started | STR-01, FND-06 |
+| 196 | STR-11 | Structure paintwork | Economy and territory | built | STR-01, FND-06 |
 | 197 | STR-12 | Structure combat | Economy and territory | partly built | STR-03, CMB-02, STR-04 |
 | 198 | WAR-01 | War declarations | Economy and territory | not started | CRP-10, CRP-04, STR-05 |
 | 199 | WAR-02 | Allies and mutual wars | Economy and territory | not started | WAR-01 |
