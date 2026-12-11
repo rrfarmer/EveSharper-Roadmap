@@ -105,8 +105,8 @@ feature marked built still has its proof to run.
 | 41 | CRP-11 | Access groups | Core systems | built | CRP-01 |
 | 42 | CRP-12 | Corporation standings and contacts | Core systems | built | CRP-03, CHR-09 |
 | 43 | FLT-01 | Fleet membership | Core systems | built | CHR-02 |
-| 44 | FLT-03 | Fleet finder | Core systems | partly built | FLT-01 |
-| 45 | FLT-04 | Fleet administration | Core systems | partly built | FLT-01 |
+| 44 | FLT-03 | Fleet finder | Core systems | built | FLT-01 |
+| 45 | FLT-04 | Fleet administration | Core systems | built | FLT-01 |
 | 46 | FW-01 | Enlistment | Core systems | built | CHR-08, CRP-10, CRP-12 |
 | 47 | CHR-03 | Character sheet and info | Core systems | built | CHR-01, CRP-02, FW-01 |
 | 48 | GM-01 | Slash command framework | Core systems | built | COM-01 |
@@ -114,7 +114,7 @@ feature marked built still has its proof to run.
 | 50 | GM-04 | Debug and QA services | Core systems | built | FND-02 |
 | 51 | INV-01 | Item moves and stacks | Core systems | built | FND-07 |
 | 52 | CRP-05 | Corporation hangars | Core systems | built | CRP-03, INV-01 |
-| 53 | INV-02 | Containers | Core systems | partly built | INV-01 |
+| 53 | INV-02 | Containers | Core systems | built | INV-01 |
 | 54 | INV-03 | Repackaging | Core systems | not started | INV-01, INV-02 |
 | 55 | INV-05 | Item locking | Core systems | built | INV-01, CRP-05, CRP-07 |
 | 56 | INV-07 | Trashing items | Core systems | not started | INV-01, INV-02, INV-05 |
@@ -122,7 +122,7 @@ feature marked built still has its proof to run.
 | 58 | NAV-03 | Map statistics | Core systems | not started | NAV-01 |
 | 59 | NAV-06 | Overview presets | Core systems | built | CHR-01 |
 | 60 | NAV-07 | Search | Core systems | built | FND-07 |
-| 61 | RWD-06 | Loyalty points and LP stores | Core systems | not started | CHR-13, INV-01 |
+| 61 | RWD-06 | Loyalty points and LP stores | Core systems | built | CHR-13, INV-01 |
 | 62 | SHP-01 | Active ship and boarding | Core systems | partly built | INV-01 |
 | 63 | SHP-02 | Dogma evaluator | Core systems | partly built | FND-07 |
 | 64 | CLN-03 | Implants | Core systems | built | CHR-01, SHP-02 |
@@ -140,12 +140,12 @@ feature marked built still has its proof to run.
 | 76 | SKL-02 | Training and skill points | Core systems | built | SKL-01, CLN-03 |
 | 77 | SKL-03 | Skill books | Core systems | built | SKL-01, CHR-13 |
 | 78 | SKL-04 | Alpha training cap | Core systems | built | SKL-02, ACC-03 |
-| 79 | SKL-05 | Free skill points | Core systems | partly built | SKL-01, SKL-02, SKL-04 |
+| 79 | SKL-05 | Free skill points | Core systems | built | SKL-01, SKL-02, SKL-04 |
 | 80 | SKL-06 | Skill injectors and extractors | Core systems | partly built | SKL-02, SKL-04 |
 | 81 | SKL-07 | Multi-character training | Core systems | partly built | SKL-02, ACC-03 |
 | 82 | SKL-08 | Expert systems | Core systems | not started | SKL-02, SKL-04, FND-09 |
 | 83 | SKL-09 | Skill plans and certificates | Core systems | built | SKL-01, FND-06 |
-| 84 | SKL-10 | Skill history | Core systems | partly built | SKL-02 |
+| 84 | SKL-10 | Skill history | Core systems | built | SKL-02 |
 | 85 | SPC-01 | Scenes and the ballpark | Core systems | built | FND-08 |
 | 86 | CMB-01 | Targeting | Core systems | partly built | SPC-01, SHP-02 |
 | 87 | CMB-07 | Electronic warfare | Core systems | partly built | CMB-01 |
