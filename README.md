@@ -31,7 +31,7 @@ flowchart LR
     C["Character login<br/>roster, creation,<br/>docked entry"]:::done
     D["Destiny, Dogma<br/>and the combat core"]:::done
     E["Architecture"]:::done
-    F["Now, feature by feature<br/>foundation built,<br/>core systems next"]:::now
+    F["Now, feature by feature<br/>foundation and corporations built,<br/>core systems under way"]:::now
     G["Economy and<br/>territory"]:::later
     H["PvE content<br/>and events"]:::later
     I["Wishlist"]:::later
@@ -48,33 +48,16 @@ flowchart LR
 | Character login | Account roster, character creation, docked entry, relog and restart | Done |
 | Destiny, Dogma and the combat core | Space simulation, modules in space, NPC combat, crimewatch, mining cycles, fleets | Done |
 | Architecture | Clear ownership of game state, crash safety, many players at once | Done |
-| Features, one at a time | Every feature in the build order below; the foundation features are built | Now |
+| Features, one at a time | Every feature in the build order below; the foundation and corporation features are built | [Now](#feature-build-order) |
 | Economy and territory | Mining, industry, market, planets, corporations, structures, sovereignty, wars | Planned; corporations are built and some other pieces already work |
 | PvE content and events | Missions, exploration, wormholes, Abyssal, events, rewards | Planned |
 | Wishlist | Load harness, mods and bots | Wishlist |
 
-## Where the project is
-
-The early phases and the architecture work are finished. The native 3724492 client logs in,
-creates a character, enters a station, fits a ship, undocks, flies, warps, jumps gates, fights
-and docks again against EveSharper, with chat working. Pilots, ships, cargo and fittings are
-saved in PostgreSQL and survive a restart.
-
-Work now goes one feature at a time. Each feature has its own spec sheet, and it is built and
-proved against the real client. All 15 foundation features and the corporation features are built, and
-the rest of the core systems are under way. A feature marked built still has its proof to
-run. Much of the game already works in part; the build order below shows the state of
-each feature.
-
-## What is next
-
-Features are built in the order of the table below, foundation first, then core systems,
-economy and territory, and PvE content.
-
 ## Feature build order
 
 Every feature, in the order it is being built: the features it needs come first, then
-foundation, core systems, economy and territory, and PvE content. Status is updated as work lands.
+foundation, core systems, economy and territory, and PvE content. Status is updated as work lands. A
+feature marked built still has its proof to run.
 
 <!-- feature-queue:start -->
 | # | ID | Feature | Group | Status | Needs |
@@ -122,7 +105,7 @@ foundation, core systems, economy and territory, and PvE content. Status is upda
 | 41 | CRP-11 | Access groups | Core systems | built | CRP-01 |
 | 42 | CRP-12 | Corporation standings and contacts | Core systems | built | CRP-03, CHR-09 |
 | 43 | FLT-01 | Fleet membership | Core systems | built | CHR-02 |
-| 44 | FLT-03 | Fleet finder | Core systems | not started | FLT-01 |
+| 44 | FLT-03 | Fleet finder | Core systems | partly built | FLT-01 |
 | 45 | FLT-04 | Fleet administration | Core systems | partly built | FLT-01 |
 | 46 | FW-01 | Enlistment | Core systems | built | CHR-08, CRP-10, CRP-12 |
 | 47 | CHR-03 | Character sheet and info | Core systems | built | CHR-01, CRP-02, FW-01 |
@@ -169,7 +152,7 @@ foundation, core systems, economy and territory, and PvE content. Status is upda
 | 88 | CMB-08 | Capacitor warfare | Core systems | built | CMB-01 |
 | 89 | CMB-09 | Remote assistance | Core systems | partly built | CMB-01 |
 | 90 | NAV-04 | Personal bookmarks | Core systems | built | SPC-01 |
-| 91 | NAV-05 | Shared bookmark folders | Core systems | partly built | NAV-04, CRP-11 |
+| 91 | NAV-05 | Shared bookmark folders | Core systems | built | NAV-04, CRP-11 |
 | 92 | NPC-01 | NPC spawning | Core systems | partly built | SPC-01 |
 | 93 | EXP-01 | Dungeons | Core systems | partly built | SPC-01, NPC-01 |
 | 94 | FW-02 | Complexes and victory points | Core systems | not started | FW-01, EXP-01, RWD-06 |
@@ -318,32 +301,12 @@ foundation, core systems, economy and territory, and PvE content. Status is upda
 | 237 | RWD-08 | New Eden Store | PvE content and events | not started | RWD-07, RWD-05, FND-06 |
 <!-- feature-queue:end -->
 
-## Later phases
-
-The economy, territory and PvE features are all in the build order above. In broad strokes:
-
-- **Economy and territory:** mining, industry, market and contracts, planetary interaction,
-  corporations and alliances, Upwell structures, sovereignty, starbases and wars.
-- **PvE content and events:** agents and missions, exploration, wormholes, Abyssal,
-  incursions, faction warfare and other events, rewards and achievements.
-
-### Wishlist
-
-- **Load harness:** many headless pilots connecting at once, with a web page to watch and
-  direct the run.
-- **Open platform:** mods and bots as supported features. They would use
-  the same game calls as the EVE client and pass the same checks, so they can do only what a
-  player could.
-
-Web Companion, the browser client, is already a supported client. It uses the same game port as
-the EVE client, logs in with the account's real password and makes the same service calls.
-Login, character selection and docked entry work today; the rest follows server feature coverage.
-
 ## How the architecture fits together
 
 ```mermaid
 flowchart TB
     Client["EVE client 3724492"]
+    Companion["Web Companion"]
     subgraph Edge
         Gateway["Gateway<br/>proxy, CDN, images"]
         Chat["Chat"]
@@ -355,6 +318,7 @@ flowchart TB
     Store["Store<br/>PostgreSQL"]
     Data["Static game data"]
     Client --> Gateway & Chat & Protocol
+    Companion --> Protocol
     Protocol --> Services
     Chat --> Services
     Gateway --> Services
@@ -364,15 +328,3 @@ flowchart TB
     Simulation --> Data
     Authorities --> Data
 ```
-
-The main rules:
-
-- **One owner per piece of state.** Each solar system owns everything in space in it; domain
-  authorities own station-side state such as hangars, wallets and skills. Each owner does its
-  work in order, and different owners run in parallel, so one player's action never holds up
-  an unrelated player.
-- **Crash safe.** A change that has been acknowledged survives a crash, and an item is never
-  left with two owners or with none.
-- **Repeatable testing.** A virtual clock and seeded randomness make every test run repeatable.
-- **Proof against the real client.** Features are proved with the harness, the client oracle,
-  Gridcheck and the real client.
