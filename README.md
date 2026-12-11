@@ -150,7 +150,7 @@ feature marked built still has its proof to run.
 | 86 | CMB-01 | Targeting | Core systems | built | SPC-01, SHP-02 |
 | 87 | CMB-07 | Electronic warfare | Core systems | built | CMB-01 |
 | 88 | CMB-08 | Capacitor warfare | Core systems | built | CMB-01 |
-| 89 | CMB-09 | Remote assistance | Core systems | partly built | CMB-01 |
+| 89 | CMB-09 | Remote assistance | Core systems | built | CMB-01 |
 | 90 | NAV-04 | Personal bookmarks | Core systems | built | SPC-01 |
 | 91 | NAV-05 | Shared bookmark folders | Core systems | built | NAV-04, CRP-11 |
 | 92 | NPC-01 | NPC spawning | Core systems | partly built | SPC-01 |
