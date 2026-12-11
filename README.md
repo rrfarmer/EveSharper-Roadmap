@@ -192,7 +192,7 @@ feature marked built still has its proof to run.
 | 128 | SPC-03 | Piloting | Core systems | built | SPC-01 |
 | 129 | SPC-04 | Warp | Core systems | built | SPC-03 |
 | 130 | CMB-12 | Interdiction | Core systems | partly built | SPC-04, FW-05 |
-| 131 | FLT-02 | Fleet warp and broadcasts | Core systems | partly built | FLT-01, SPC-04 |
+| 131 | FLT-02 | Fleet warp and broadcasts | Core systems | built | FLT-01, SPC-04 |
 | 132 | SPC-05 | Stargate jumps | Core systems | built | SPC-04 |
 | 133 | NAV-02 | Route planning and autopilot | Core systems | partly built | NAV-01, SPC-05, NAV-03 |
 | 134 | SPC-06 | Grids and visibility | Core systems | built | SPC-01 |
