@@ -201,7 +201,7 @@ feature marked built still has its proof to run.
 | 137 | SPC-08 | Celestials | Core systems | built | SPC-01 |
 | 138 | SPC-09 | Capital jump drives | Core systems | built | SPC-05, CMB-01, FLT-01 |
 | 139 | SPC-10 | Jettison, wrecks and salvage | Core systems | partly built | SPC-01, INV-01, LAW-01 |
-| 140 | SPC-11 | Deployables | Core systems | partly built | SPC-01, INV-02, SPC-09 |
+| 140 | SPC-11 | Deployables | Core systems | built | SPC-01, INV-02, SPC-09 |
 | 141 | SPC-12 | Shipcasters | Core systems | not started | SPC-05, FW-01, FW-03, FW-05, RWD-06 |
 | 142 | SPC-13 | Restricted stargates | Core systems | built | SPC-05 |
 | 143 | STN-01 | Station services and info | Core systems | built | CHR-02 |
