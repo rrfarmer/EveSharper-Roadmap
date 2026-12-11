@@ -223,7 +223,7 @@ feature marked built still has its proof to run.
 | 159 | MIN-07 | Reprocessing | Economy and territory | not started | INV-01, STN-03, MKT-02 |
 | 160 | MKT-03 | Direct trade | Economy and territory | built | INV-01, CHR-13 |
 | 161 | MKT-04 | Item exchange contracts | Economy and territory | built | INV-05, CHR-13 |
-| 162 | MKT-05 | Auction contracts | Economy and territory | not started | MKT-04, FND-09 |
+| 162 | MKT-05 | Auction contracts | Economy and territory | built | MKT-04, FND-09 |
 | 163 | MKT-06 | Courier contracts | Economy and territory | built | MKT-04 |
 | 164 | PI-01 | Colonies | Economy and territory | built | SPC-08 |
 | 165 | PI-02 | Resource scanning | Economy and territory | built | PI-01 |
