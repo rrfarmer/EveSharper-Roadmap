@@ -130,7 +130,7 @@ feature marked built still has its proof to run.
 | 66 | CLN-04 | Boosters | Core systems | built | CLN-03 |
 | 67 | CLN-05 | Capsule death and clone wake-up | Core systems | not started | CLN-01, CLN-03, CLN-04, SHP-01, CLN-02 |
 | 68 | INV-06 | Mutated items | Core systems | built | INV-01, SHP-02 |
-| 69 | SHP-03 | Docked fitting | Core systems | partly built | SHP-01, SHP-02 |
+| 69 | SHP-03 | Docked fitting | Core systems | built | SHP-01, SHP-02 |
 | 70 | SHP-04 | Saved fittings | Core systems | partly built | SHP-03, CRP-03, CRP-10 |
 | 71 | SHP-05 | Module grouping | Core systems | partly built | SHP-03 |
 | 72 | SHP-10 | Repair | Core systems | built | SHP-01, CHR-13 |
