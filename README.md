@@ -141,7 +141,7 @@ feature marked built still has its proof to run.
 | 77 | SKL-03 | Skill books | Core systems | built | SKL-01, CHR-13 |
 | 78 | SKL-04 | Alpha training cap | Core systems | built | SKL-02, ACC-03 |
 | 79 | SKL-05 | Free skill points | Core systems | built | SKL-01, SKL-02, SKL-04 |
-| 80 | SKL-06 | Skill injectors and extractors | Core systems | partly built | SKL-02, SKL-04 |
+| 80 | SKL-06 | Skill injectors and extractors | Core systems | built | SKL-02, SKL-04 |
 | 81 | SKL-07 | Multi-character training | Core systems | built | SKL-02, ACC-03 |
 | 82 | SKL-08 | Expert systems | Core systems | not started | SKL-02, SKL-04, FND-09 |
 | 83 | SKL-09 | Skill plans and certificates | Core systems | built | SKL-01, FND-06 |
