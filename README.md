@@ -297,7 +297,7 @@ feature marked built still has its proof to run.
 | 233 | RWD-02 | Daily goals and EverMarks | PvE content and events | not started | RWD-05, RWD-06, FND-06 |
 | 234 | RWD-03 | Achievements and milestones | PvE content and events | not started | RWD-05, FND-06 |
 | 235 | RWD-04 | Career program | PvE content and events | not started | RWD-03, RWD-05 |
-| 236 | RWD-07 | PLEX vault | PvE content and events | partly built | INV-01, FND-06 |
+| 236 | RWD-07 | PLEX vault | PvE content and events | built | INV-01, FND-06 |
 | 237 | RWD-08 | New Eden Store | PvE content and events | not started | RWD-07, RWD-05, FND-06 |
 <!-- feature-queue:end -->
 
