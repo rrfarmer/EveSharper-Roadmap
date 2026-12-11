@@ -236,7 +236,7 @@ feature marked built still has its proof to run.
 | 172 | STR-01 | Deployment and anchoring | Economy and territory | built | SPC-01, CRP-01, CRP-03 |
 | 173 | SOV-01 | Sovereignty hubs and claims | Economy and territory | built | STR-01, CRP-10, CRP-11, FND-06 |
 | 174 | SOV-02 | Hub upgrades | Economy and territory | built | SOV-01, FND-06 |
-| 175 | SOV-03 | Capture campaigns | Economy and territory | not started | SOV-01, FND-09 |
+| 175 | SOV-03 | Capture campaigns | Economy and territory | built | SOV-01, FND-09 |
 | 176 | SOV-04 | Development indices | Economy and territory | not started | SOV-01, NPC-04, MIN-01 |
 | 177 | SOV-05 | Skyhooks and raids | Economy and territory | not started | SOV-01, SOV-02, PI-05, FND-06 |
 | 178 | SOV-07 | Mercenary dens | Economy and territory | not started | SOV-01, SOV-05, FND-06, EXP-01 |
