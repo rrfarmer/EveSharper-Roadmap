@@ -227,7 +227,7 @@ feature marked built still has its proof to run.
 | 163 | MKT-06 | Courier contracts | Economy and territory | not started | MKT-04 |
 | 164 | PI-01 | Colonies | Economy and territory | built | SPC-08 |
 | 165 | PI-02 | Resource scanning | Economy and territory | built | PI-01 |
-| 166 | PI-03 | Extraction | Economy and territory | not started | PI-02 |
+| 166 | PI-03 | Extraction | Economy and territory | built | PI-02 |
 | 167 | PI-04 | Production | Economy and territory | not started | PI-01 |
 | 168 | PI-05 | Launches, customs offices and skyhooks | Economy and territory | not started | PI-01 |
 | 169 | POS-01 | Control towers | Economy and territory | built | SPC-01, CRP-01 |
