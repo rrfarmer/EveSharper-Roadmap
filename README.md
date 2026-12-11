@@ -334,6 +334,10 @@ The economy, territory and PvE features are all in the build order above. In bro
   the same game calls as the EVE client and pass the same checks, so they can do only what a
   player could.
 
+Web Companion, the browser client, is already a supported client. It uses the same game port as
+the EVE client, logs in with the account's real password and makes the same service calls.
+Login, character selection and docked entry work today; the rest follows server feature coverage.
+
 ## How the architecture fits together
 
 ```mermaid
