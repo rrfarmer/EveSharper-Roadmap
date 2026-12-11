@@ -124,7 +124,7 @@ feature marked built still has its proof to run.
 | 60 | NAV-07 | Search | Core systems | built | FND-07 |
 | 61 | RWD-06 | Loyalty points and LP stores | Core systems | built | CHR-13, INV-01 |
 | 62 | SHP-01 | Active ship and boarding | Core systems | built | INV-01 |
-| 63 | SHP-02 | Dogma evaluator | Core systems | partly built | FND-07 |
+| 63 | SHP-02 | Dogma evaluator | Core systems | built | FND-07 |
 | 64 | CLN-03 | Implants | Core systems | built | CHR-01, SHP-02 |
 | 65 | CLN-02 | Jump clones | Core systems | not started | CLN-01, CLN-03 |
 | 66 | CLN-04 | Boosters | Core systems | built | CLN-03 |
