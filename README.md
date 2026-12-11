@@ -169,7 +169,7 @@ feature marked built still has its proof to run.
 | 105 | CMB-10 | Command bursts | Core systems | partly built | SHP-06, FLT-01 |
 | 106 | CMB-11 | Area weapons | Core systems | partly built | CMB-04 |
 | 107 | CMB-15 | Breacher pods | Core systems | built | CMB-03 |
-| 108 | LAW-05 | Killmails | Core systems | not started | CMB-04, FND-04 |
+| 108 | LAW-05 | Killmails | Core systems | built | CMB-04, FND-04 |
 | 109 | LAW-06 | Kill rights | Core systems | not started | LAW-05, FND-04 |
 | 110 | LAW-07 | Player bounties | Core systems | partly built | LAW-05, CHR-13 |
 | 111 | NPC-02 | NPC behaviour | Core systems | partly built | NPC-01, CMB-02 |
