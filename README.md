@@ -231,7 +231,7 @@ feature marked built still has its proof to run.
 | 167 | PI-04 | Production | Economy and territory | built | PI-01 |
 | 168 | PI-05 | Launches, customs offices and skyhooks | Economy and territory | partly built | PI-01 |
 | 169 | POS-01 | Control towers | Economy and territory | built | SPC-01, CRP-01 |
-| 170 | POS-03 | Starbase reinforcement | Economy and territory | not started | POS-01, CMB-04 |
+| 170 | POS-03 | Starbase reinforcement | Economy and territory | partly built | POS-01, CMB-04 |
 | 171 | SOV-06 | Encounter surveillance system | Economy and territory | not started | NPC-04 |
 | 172 | STR-01 | Deployment and anchoring | Economy and territory | built | SPC-01, CRP-01, CRP-03 |
 | 173 | SOV-01 | Sovereignty hubs and claims | Economy and territory | built | STR-01, CRP-10, CRP-11, FND-06 |
