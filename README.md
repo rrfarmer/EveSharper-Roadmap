@@ -86,7 +86,7 @@ feature marked built still has its proof to run.
 | 22 | CHR-11 | Character titles | Core systems | built | CHR-01, FND-06 |
 | 23 | CHR-13 | Personal wallet | Core systems | built | CHR-01 |
 | 24 | CHR-14 | Character deletion and biomass | Core systems | built | CHR-01, CHR-02, CHR-13, FND-09 |
-| 25 | CLN-01 | Medical clone and home station | Core systems | partly built | CHR-02 |
+| 25 | CLN-01 | Medical clone and home station | Core systems | built | CHR-02 |
 | 26 | COM-01 | Chat channels | Core systems | built | ACC-01, FND-06 |
 | 27 | COM-02 | Chat moderation | Core systems | built | COM-01, FND-11 |
 | 28 | COM-03 | Mail | Core systems | built | CHR-01, FND-11 |
