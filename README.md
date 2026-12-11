@@ -51,7 +51,7 @@ flowchart LR
 | Features, one at a time | Every feature in the build order below; the foundation features are built | Now |
 | Economy and territory | Mining, industry, market, planets, corporations, structures, sovereignty, wars | Planned; some pieces already work |
 | PvE content and events | Missions, exploration, wormholes, Abyssal, events, rewards | Planned |
-| Wishlist | Load harness, mods, bots and a browser client | Wishlist |
+| Wishlist | Load harness, mods and bots | Wishlist |
 
 ## Where the project is
 
@@ -330,7 +330,7 @@ The economy, territory and PvE features are all in the build order above. In bro
 
 - **Load harness:** many headless pilots connecting at once, with a web page to watch and
   direct the run.
-- **Open platform:** mods, bots and a browser client as supported features. They would use
+- **Open platform:** mods and bots as supported features. They would use
   the same game calls as the EVE client and pass the same checks, so they can do only what a
   player could.
 
