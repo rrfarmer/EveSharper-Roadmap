@@ -240,7 +240,7 @@ feature marked built still has its proof to run.
 | 176 | SOV-04 | Development indices | Economy and territory | not started | SOV-01, NPC-04, MIN-01 |
 | 177 | SOV-05 | Skyhooks and raids | Economy and territory | not started | SOV-01, SOV-02, PI-05, FND-06 |
 | 178 | SOV-07 | Mercenary dens | Economy and territory | not started | SOV-01, SOV-05, FND-06, EXP-01 |
-| 179 | STR-02 | Docking and tethering | Economy and territory | not started | STR-01, SPC-02, CRP-11 |
+| 179 | STR-02 | Docking and tethering | Economy and territory | built | STR-01, SPC-02, CRP-11 |
 | 180 | STR-03 | Service modules and fuel | Economy and territory | not started | STR-01, SHP-03 |
 | 181 | IND-02 | Facilities and cost indices | Economy and territory | not started | NAV-01, STR-03, MKT-02 |
 | 182 | IND-03 | Manufacturing | Economy and territory | not started | IND-01, IND-02 |
