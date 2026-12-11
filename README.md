@@ -119,7 +119,7 @@ feature marked built still has its proof to run.
 | 55 | INV-05 | Item locking | Core systems | built | INV-01, CRP-05, CRP-07 |
 | 56 | INV-07 | Trashing items | Core systems | built | INV-01, INV-02, INV-05 |
 | 57 | NAV-01 | Star map data | Core systems | built | FND-07 |
-| 58 | NAV-03 | Map statistics | Core systems | not started | NAV-01 |
+| 58 | NAV-03 | Map statistics | Core systems | built | NAV-01 |
 | 59 | NAV-06 | Overview presets | Core systems | built | CHR-01 |
 | 60 | NAV-07 | Search | Core systems | built | FND-07 |
 | 61 | RWD-06 | Loyalty points and LP stores | Core systems | built | CHR-13, INV-01 |
