@@ -161,7 +161,7 @@ feature marked built still has its proof to run.
 | 97 | GM-03 | Dungeon editor | Core systems | not started | EXP-01 |
 | 98 | NPC-05 | Ambient NPCs | Core systems | not started | NPC-01 |
 | 99 | SHP-06 | Module activation and cycles | Core systems | built | SHP-03, SHP-05, SPC-01 |
-| 100 | CMB-02 | Turrets | Core systems | partly built | CMB-01, SHP-06 |
+| 100 | CMB-02 | Turrets | Core systems | built | CMB-01, SHP-06 |
 | 101 | CMB-03 | Missiles | Core systems | built | CMB-01, SHP-06 |
 | 102 | CMB-05 | Drones | Core systems | partly built | SHP-06, CMB-01 |
 | 103 | CMB-10 | Command bursts | Core systems | partly built | SHP-06, FLT-01 |
@@ -253,7 +253,7 @@ feature marked built still has its proof to run.
 | 189 | STR-07 | Deliveries | Economy and territory | built | STR-03, LAW-01, INV-01, CRP-05, STR-02, COM-05 |
 | 190 | STR-09 | Cyno beacons and jammers | Economy and territory | partly built | STR-03, SPC-09, STR-04, STR-01, SOV-02 |
 | 191 | STR-10 | Directory and guests | Economy and territory | partly built | STR-02, STR-04, CRP-11, STR-03, STR-05, NAV-01 |
-| 192 | STR-06 | Asset safety | Economy and territory | partly built | STR-05, FND-09, STR-02, STR-04, STR-10, INV-04, MKT-02, CHR-13, CHR-14 |
+| 192 | STR-06 | Asset safety | Economy and territory | built | STR-05, FND-09, STR-02, STR-04, STR-10, INV-04, MKT-02, CHR-13, CHR-14 |
 | 193 | IND-07 | Job management | Economy and territory | not started | IND-03, FND-09, IND-04, IND-05, IND-06, STR-03, STR-06 |
 | 194 | STR-11 | Structure paintwork | Economy and territory | built | STR-01, FND-06 |
 | 195 | STR-12 | Structure combat | Economy and territory | partly built | STR-03, CMB-02, STR-04 |
