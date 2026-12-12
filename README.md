@@ -163,40 +163,40 @@ feature marked built still has its proof to run.
 | 99 | SHP-06 | Module activation and cycles | Core systems | built | SHP-03, SHP-05, SPC-01 |
 | 100 | CMB-02 | Turrets | Core systems | partly built | CMB-01, SHP-06 |
 | 101 | CMB-03 | Missiles | Core systems | partly built | CMB-01, SHP-06 |
-| 102 | CMB-04 | Damage and destruction | Core systems | partly built | CMB-02 |
-| 103 | CMB-05 | Drones | Core systems | partly built | SHP-06, CMB-01 |
-| 104 | CMB-06 | Fighters | Core systems | partly built | CMB-05 |
-| 105 | CMB-10 | Command bursts | Core systems | partly built | SHP-06, FLT-01 |
-| 106 | CMB-11 | Area weapons | Core systems | partly built | CMB-04 |
-| 107 | CMB-15 | Breacher pods | Core systems | built | CMB-03 |
-| 108 | LAW-05 | Killmails | Core systems | built | CMB-04, FND-04 |
-| 109 | LAW-07 | Player bounties | Core systems | partly built | LAW-05, CHR-13, FLT-01 |
-| 110 | NPC-02 | NPC behaviour | Core systems | partly built | NPC-01, CMB-02 |
-| 111 | CHR-07 | Security status | Core systems | built | CHR-01, NPC-02 |
-| 112 | LAW-01 | Crimewatch flags and timers | Core systems | built | CMB-01, CHR-07 |
-| 113 | CMB-14 | Siege, triage and bastion modes | Core systems | partly built | SHP-06, LAW-01 |
-| 114 | LAW-02 | Limited engagements and duels | Core systems | built | LAW-01, CHR-09, FND-09 |
-| 115 | LAW-03 | CONCORD response | Core systems | partly built | LAW-01, NPC-02 |
-| 116 | LAW-04 | Faction police | Core systems | not started | CHR-07, NPC-02 |
-| 117 | LAW-06 | Kill rights | Core systems | partly built | LAW-01, LAW-05, FND-04, CHR-13, COM-05 |
-| 118 | LAW-08 | Customs inspection | Core systems | not started | LAW-01, NPC-02, FND-04 |
-| 119 | NPC-03 | Faction behaviours | Core systems | not started | NPC-02 |
-| 120 | NPC-04 | NPC bounties | Core systems | not started | NPC-02, CHR-13, LAW-05, CRP-04 |
-| 121 | SHP-07 | Overheating | Core systems | partly built | SHP-06, SHP-02, SHP-10 |
-| 122 | SHP-09 | Ship holds and transfers | Core systems | built | SHP-01, SPC-01, FLT-01, CRP-02 |
-| 123 | SHP-15 | Ship kill counter | Core systems | partly built | SHP-01, INV-03, LAW-05 |
-| 124 | SPC-02 | Undock and dock | Core systems | built | SPC-01, SHP-01 |
-| 125 | SPC-03 | Piloting | Core systems | built | SPC-01 |
-| 126 | SPC-04 | Warp | Core systems | built | SPC-03 |
-| 127 | CMB-12 | Interdiction | Core systems | partly built | SPC-04, FW-05 |
-| 128 | FLT-02 | Fleet warp and broadcasts | Core systems | built | FLT-01, SPC-04 |
-| 129 | SPC-05 | Stargate jumps | Core systems | built | SPC-04 |
-| 130 | SPC-06 | Grids and visibility | Core systems | built | SPC-01 |
-| 131 | CMB-13 | Cloaking | Core systems | built | SPC-06 |
-| 132 | SPC-07 | Time dilation | Core systems | built | SPC-01, FND-09 |
-| 133 | SPC-08 | Celestials | Core systems | built | SPC-01 |
-| 134 | SPC-09 | Capital jump drives | Core systems | built | SPC-05, CMB-01, FLT-01 |
-| 135 | SPC-10 | Jettison, wrecks and salvage | Core systems | partly built | SPC-01, INV-01, LAW-01, INV-02, SHP-06, FLT-01, CRP-02, LAW-02, SHP-01 |
+| 102 | CMB-05 | Drones | Core systems | partly built | SHP-06, CMB-01 |
+| 103 | CMB-10 | Command bursts | Core systems | partly built | SHP-06, FLT-01 |
+| 104 | CMB-15 | Breacher pods | Core systems | built | CMB-03 |
+| 105 | NPC-02 | NPC behaviour | Core systems | partly built | NPC-01, CMB-02 |
+| 106 | CHR-07 | Security status | Core systems | built | CHR-01, NPC-02 |
+| 107 | LAW-01 | Crimewatch flags and timers | Core systems | built | CMB-01, CHR-07 |
+| 108 | LAW-02 | Limited engagements and duels | Core systems | built | LAW-01, CHR-09, FND-09 |
+| 109 | LAW-03 | CONCORD response | Core systems | partly built | LAW-01, NPC-02 |
+| 110 | LAW-04 | Faction police | Core systems | not started | CHR-07, NPC-02 |
+| 111 | LAW-08 | Customs inspection | Core systems | not started | LAW-01, NPC-02, FND-04 |
+| 112 | NPC-03 | Faction behaviours | Core systems | not started | NPC-02 |
+| 113 | SHP-07 | Overheating | Core systems | partly built | SHP-06, SHP-02, SHP-10 |
+| 114 | SHP-09 | Ship holds and transfers | Core systems | built | SHP-01, SPC-01, FLT-01, CRP-02 |
+| 115 | SPC-02 | Undock and dock | Core systems | built | SPC-01, SHP-01 |
+| 116 | SPC-03 | Piloting | Core systems | built | SPC-01 |
+| 117 | SPC-04 | Warp | Core systems | built | SPC-03 |
+| 118 | CMB-12 | Interdiction | Core systems | partly built | SPC-04, FW-05 |
+| 119 | CMB-14 | Siege, triage and bastion modes | Core systems | partly built | SHP-06, LAW-01, SPC-04 |
+| 120 | FLT-02 | Fleet warp and broadcasts | Core systems | built | FLT-01, SPC-04 |
+| 121 | SPC-05 | Stargate jumps | Core systems | built | SPC-04 |
+| 122 | SPC-06 | Grids and visibility | Core systems | built | SPC-01 |
+| 123 | CMB-13 | Cloaking | Core systems | built | SPC-06 |
+| 124 | SPC-07 | Time dilation | Core systems | built | SPC-01, FND-09 |
+| 125 | SPC-08 | Celestials | Core systems | built | SPC-01 |
+| 126 | SPC-09 | Capital jump drives | Core systems | built | SPC-05, CMB-01, FLT-01 |
+| 127 | SPC-10 | Jettison, wrecks and salvage | Core systems | partly built | SPC-01, INV-01, LAW-01, INV-02, SHP-06, FLT-01, CRP-02, LAW-02, SHP-01 |
+| 128 | CMB-04 | Damage and destruction | Core systems | partly built | CMB-02, CMB-03, SPC-10, SHP-09, CLN-05 |
+| 129 | CMB-06 | Fighters | Core systems | partly built | CMB-05, CMB-04 |
+| 130 | CMB-11 | Area weapons | Core systems | partly built | CMB-04, CMB-03, CMB-08, CMB-14 |
+| 131 | LAW-05 | Killmails | Core systems | built | CMB-04, FND-04 |
+| 132 | LAW-06 | Kill rights | Core systems | partly built | LAW-01, LAW-05, FND-04, CHR-13, COM-05 |
+| 133 | LAW-07 | Player bounties | Core systems | partly built | LAW-05, CHR-13, FLT-01 |
+| 134 | NPC-04 | NPC bounties | Core systems | not started | NPC-02, CHR-13, LAW-05, CRP-04 |
+| 135 | SHP-15 | Ship kill counter | Core systems | partly built | SHP-01, INV-03, LAW-05 |
 | 136 | SPC-11 | Deployables | Core systems | built | SPC-01, INV-02, SPC-09 |
 | 137 | SPC-12 | Shipcasters | Core systems | not started | SPC-05, FW-01, FW-03, FW-05, RWD-06 |
 | 138 | SPC-13 | Restricted stargates | Core systems | built | SPC-05 |
@@ -214,7 +214,7 @@ feature marked built still has its proof to run.
 | 150 | STR-04 | Access profiles and settings | Core systems | built | STR-02, STR-03, CRP-11 |
 | 151 | SHP-08 | Tactical modes | Core systems | built | SHP-01, SHP-02, SHP-06, STR-02, STR-04 |
 | 152 | SHP-11 | Insurance | Core systems | partly built | SHP-01, CHR-13, INV-03, MKT-02, FND-09, LAW-03, CMB-04, CRP-04, CRP-05, STR-04 |
-| 153 | SHP-12 | Self-destruct and eject | Core systems | partly built | SHP-01, FND-09, LAW-05, LAW-01, SHP-11, CLN-05 |
+| 153 | SHP-12 | Self-destruct and eject | Core systems | partly built | SHP-01, FND-09, LAW-05, LAW-01, SHP-11, CLN-05, CMB-04 |
 | 154 | STR-08 | Jump bridges | Core systems | partly built | STR-03, SPC-05, STR-04, SOV-01, SOV-02 |
 | 155 | NAV-02 | Route planning and autopilot | Core systems | partly built | NAV-01, SPC-05, NAV-03, SPC-04, SPC-13, STR-08 |
 | 156 | CRP-06 | Offices | Economy and territory | built | CRP-05, FND-09 |
