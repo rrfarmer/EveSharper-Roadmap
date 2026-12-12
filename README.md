@@ -230,7 +230,7 @@ feature marked built still has its proof to run.
 | 166 | MIN-01 | Mining cycles | Economy and territory | built | SHP-06, SPC-08, SHP-02, INV-01, CMB-10 |
 | 167 | MIN-02 | Belts and ore sites | Economy and territory | partly built | SPC-08, MIN-01, SPC-04, NAV-01, FND-09 |
 | 168 | MIN-04 | Survey scanning | Economy and territory | built | MIN-02, MIN-01, MKT-02 |
-| 169 | MIN-05 | Moon mining | Economy and territory | not started | STR-01, MIN-01, STR-03, STR-04, COM-06 |
+| 169 | MIN-05 | Moon mining | Economy and territory | partly built | STR-01, MIN-01, STR-03, STR-04, COM-06 |
 | 170 | MIN-03 | Mining ledgers | Economy and territory | partly built | MIN-01, MIN-05, MKT-02, CRP-03 |
 | 171 | MIN-06 | Compression | Economy and territory | partly built | MIN-01, FLT-01, CRP-05, STR-03, STR-04 |
 | 172 | MIN-07 | Reprocessing | Economy and territory | partly built | INV-01, STN-03, MKT-02, CRP-05, STR-03, STR-04, SHP-02, SKL-02, CLN-03, CHR-08, CHR-13, FND-07, CRP-04 |
