@@ -162,7 +162,7 @@ feature marked built still has its proof to run.
 | 98 | NPC-05 | Ambient NPCs | Core systems | not started | NPC-01 |
 | 99 | SHP-06 | Module activation and cycles | Core systems | built | SHP-03, SHP-05, SPC-01 |
 | 100 | CMB-02 | Turrets | Core systems | partly built | CMB-01, SHP-06 |
-| 101 | CMB-03 | Missiles | Core systems | partly built | CMB-01, SHP-06 |
+| 101 | CMB-03 | Missiles | Core systems | built | CMB-01, SHP-06 |
 | 102 | CMB-05 | Drones | Core systems | partly built | SHP-06, CMB-01 |
 | 103 | CMB-10 | Command bursts | Core systems | partly built | SHP-06, FLT-01 |
 | 104 | CMB-15 | Breacher pods | Core systems | built | CMB-03 |
@@ -230,7 +230,7 @@ feature marked built still has its proof to run.
 | 166 | MIN-01 | Mining cycles | Economy and territory | built | SHP-06, SPC-08, SHP-02, INV-01, CMB-10 |
 | 167 | MIN-02 | Belts and ore sites | Economy and territory | partly built | SPC-08, MIN-01, SPC-04, NAV-01, FND-09, SPC-01 |
 | 168 | MIN-04 | Survey scanning | Economy and territory | built | MIN-02, MIN-01, MKT-02 |
-| 169 | MIN-06 | Compression | Economy and territory | partly built | MIN-01, FLT-01, CRP-05, STR-03, STR-04 |
+| 169 | MIN-06 | Compression | Economy and territory | built | MIN-01, FLT-01, CRP-05, STR-03, STR-04 |
 | 170 | MIN-07 | Reprocessing | Economy and territory | partly built | INV-01, STN-03, MKT-02, CRP-05, STR-03, STR-04, SHP-02, SKL-02, CLN-03, CHR-08, CHR-13, FND-07, CRP-04 |
 | 171 | MKT-03 | Direct trade | Economy and territory | built | INV-01, CHR-13 |
 | 172 | MKT-04 | Item exchange contracts | Economy and territory | built | INV-05, CHR-13 |
