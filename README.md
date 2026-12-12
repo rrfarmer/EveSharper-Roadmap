@@ -212,7 +212,7 @@ feature marked built still has its proof to run.
 | 148 | STR-01 | Deployment and anchoring | Core systems | built | SPC-01, CRP-01, CRP-03 |
 | 149 | STR-02 | Docking and tethering | Core systems | built | STR-01, SPC-02, CRP-11 |
 | 150 | STR-03 | Service modules and fuel | Core systems | built | STR-01, SHP-03 |
-| 151 | STR-04 | Access profiles and settings | Core systems | partly built | STR-02, STR-03, CRP-11 |
+| 151 | STR-04 | Access profiles and settings | Core systems | built | STR-02, STR-03, CRP-11 |
 | 152 | SHP-11 | Insurance | Core systems | not started | SHP-01, CHR-13, INV-03, MKT-02, FND-09, LAW-03, LAW-05, CRP-04, CRP-05, STR-04 |
 | 153 | CRP-06 | Offices | Economy and territory | built | CRP-05, FND-09 |
 | 154 | CRP-08 | Bills | Economy and territory | built | CRP-04, FND-09 |
