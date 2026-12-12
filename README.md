@@ -193,68 +193,68 @@ feature marked built still has its proof to run.
 | 129 | CMB-12 | Interdiction | Core systems | partly built | SPC-04, FW-05 |
 | 130 | FLT-02 | Fleet warp and broadcasts | Core systems | built | FLT-01, SPC-04 |
 | 131 | SPC-05 | Stargate jumps | Core systems | built | SPC-04 |
-| 132 | NAV-02 | Route planning and autopilot | Core systems | partly built | NAV-01, SPC-05, NAV-03 |
-| 133 | SPC-06 | Grids and visibility | Core systems | built | SPC-01 |
-| 134 | CMB-13 | Cloaking | Core systems | built | SPC-06 |
-| 135 | SPC-07 | Time dilation | Core systems | built | SPC-01, FND-09 |
-| 136 | SPC-08 | Celestials | Core systems | built | SPC-01 |
-| 137 | SPC-09 | Capital jump drives | Core systems | built | SPC-05, CMB-01, FLT-01 |
-| 138 | SPC-10 | Jettison, wrecks and salvage | Core systems | partly built | SPC-01, INV-01, LAW-01 |
-| 139 | SPC-11 | Deployables | Core systems | built | SPC-01, INV-02, SPC-09 |
-| 140 | SPC-12 | Shipcasters | Core systems | not started | SPC-05, FW-01, FW-03, FW-05, RWD-06 |
-| 141 | SPC-13 | Restricted stargates | Core systems | built | SPC-05 |
-| 142 | STN-01 | Station services and info | Core systems | built | CHR-02 |
-| 143 | STN-02 | Station guests | Core systems | built | STN-01 |
-| 144 | STN-03 | Station taxes by standing | Core systems | built | STN-01, CHR-08 |
-| 145 | MKT-01 | Market orders | Core systems | built | CHR-13, INV-01, STN-03 |
-| 146 | MKT-02 | Market history and prices | Core systems | built | MKT-01 |
-| 147 | INV-04 | Asset browser | Core systems | built | INV-01, MKT-02 |
-| 148 | STR-01 | Deployment and anchoring | Core systems | built | SPC-01, CRP-01, CRP-03 |
-| 149 | STR-02 | Docking and tethering | Core systems | built | STR-01, SPC-02, CRP-11 |
-| 150 | STR-03 | Service modules and fuel | Core systems | built | STR-01, SHP-03 |
-| 151 | STR-04 | Access profiles and settings | Core systems | built | STR-02, STR-03, CRP-11 |
-| 152 | SHP-11 | Insurance | Core systems | partly built | SHP-01, CHR-13, INV-03, MKT-02, FND-09, LAW-03, CMB-04, CRP-04, CRP-05, STR-04 |
-| 153 | CRP-06 | Offices | Economy and territory | built | CRP-05, FND-09 |
-| 154 | CRP-08 | Bills | Economy and territory | built | CRP-04, FND-09 |
-| 155 | CRP-09 | Corporation projects | Economy and territory | built | CRP-04, FND-06 |
-| 156 | CRP-13 | Member tracking and audit | Economy and territory | built | CRP-03 |
-| 157 | IND-01 | Blueprints | Economy and territory | built | INV-01 |
-| 158 | IND-02 | Facilities and cost indices | Economy and territory | not started | NAV-01, STR-03, MKT-02 |
-| 159 | IND-03 | Manufacturing | Economy and territory | not started | IND-01, IND-02 |
-| 160 | IND-04 | Research and copying | Economy and territory | not started | IND-03 |
-| 161 | IND-05 | Invention | Economy and territory | not started | IND-04 |
-| 162 | IND-06 | Reactions | Economy and territory | not started | IND-03, STR-03 |
-| 163 | IND-07 | Job management | Economy and territory | not started | IND-03, FND-09 |
-| 164 | MIN-01 | Mining cycles | Economy and territory | partly built | SHP-06, SPC-08 |
-| 165 | MIN-02 | Belts and ore sites | Economy and territory | partly built | SPC-08 |
-| 166 | MIN-03 | Mining ledgers | Economy and territory | partly built | MIN-01, MKT-02, CRP-03 |
-| 167 | MIN-04 | Survey scanning | Economy and territory | partly built | MIN-02, MKT-02 |
-| 168 | MIN-05 | Moon mining | Economy and territory | not started | STR-01, MIN-01, STR-03 |
-| 169 | MIN-06 | Compression | Economy and territory | partly built | MIN-01, FLT-01, CRP-05, STR-03, STR-04 |
-| 170 | MIN-07 | Reprocessing | Economy and territory | partly built | INV-01, STN-03, MKT-02, CRP-05, STR-03, STR-04 |
-| 171 | MKT-03 | Direct trade | Economy and territory | built | INV-01, CHR-13 |
-| 172 | MKT-04 | Item exchange contracts | Economy and territory | built | INV-05, CHR-13 |
-| 173 | MKT-05 | Auction contracts | Economy and territory | built | MKT-04, FND-09 |
-| 174 | MKT-06 | Courier contracts | Economy and territory | built | MKT-04 |
-| 175 | PI-01 | Colonies | Economy and territory | built | SPC-08 |
-| 176 | PI-02 | Resource scanning | Economy and territory | built | PI-01 |
-| 177 | PI-03 | Extraction | Economy and territory | built | PI-02 |
-| 178 | PI-04 | Production | Economy and territory | built | PI-01 |
-| 179 | PI-05 | Launches, customs offices and skyhooks | Economy and territory | partly built | PI-01 |
-| 180 | POS-01 | Control towers | Economy and territory | built | SPC-01, CRP-01 |
-| 181 | POS-02 | Starbase modules | Economy and territory | not started | POS-01, IND-02, CMB-01 |
-| 182 | POS-03 | Starbase reinforcement | Economy and territory | partly built | POS-01, CMB-04 |
-| 183 | SOV-01 | Sovereignty hubs and claims | Economy and territory | built | STR-01, CRP-10, CRP-11, FND-06 |
-| 184 | SOV-02 | Hub upgrades | Economy and territory | built | SOV-01, FND-06 |
-| 185 | SOV-03 | Capture campaigns | Economy and territory | built | SOV-01, FND-09 |
-| 186 | SOV-04 | Development indices | Economy and territory | not started | SOV-01, NPC-04, MIN-01 |
-| 187 | SOV-05 | Skyhooks and raids | Economy and territory | not started | SOV-01, SOV-02, PI-05, FND-06 |
-| 188 | SOV-06 | Encounter surveillance system | Economy and territory | not started | NPC-04 |
-| 189 | SOV-07 | Mercenary dens | Economy and territory | not started | SOV-01, SOV-05, FND-06, EXP-01 |
-| 190 | STR-05 | Vulnerability and reinforcement | Economy and territory | not started | STR-01, CMB-04 |
-| 191 | STR-06 | Asset safety | Economy and territory | not started | STR-05, FND-09 |
-| 192 | STR-07 | Deliveries | Economy and territory | built | STR-03, LAW-01, INV-01, CRP-05, STR-02, COM-05 |
-| 193 | STR-08 | Jump bridges | Economy and territory | not started | STR-03, SPC-05, STR-04 |
+| 132 | SPC-06 | Grids and visibility | Core systems | built | SPC-01 |
+| 133 | CMB-13 | Cloaking | Core systems | built | SPC-06 |
+| 134 | SPC-07 | Time dilation | Core systems | built | SPC-01, FND-09 |
+| 135 | SPC-08 | Celestials | Core systems | built | SPC-01 |
+| 136 | SPC-09 | Capital jump drives | Core systems | built | SPC-05, CMB-01, FLT-01 |
+| 137 | SPC-10 | Jettison, wrecks and salvage | Core systems | partly built | SPC-01, INV-01, LAW-01 |
+| 138 | SPC-11 | Deployables | Core systems | built | SPC-01, INV-02, SPC-09 |
+| 139 | SPC-12 | Shipcasters | Core systems | not started | SPC-05, FW-01, FW-03, FW-05, RWD-06 |
+| 140 | SPC-13 | Restricted stargates | Core systems | built | SPC-05 |
+| 141 | STN-01 | Station services and info | Core systems | built | CHR-02 |
+| 142 | STN-02 | Station guests | Core systems | built | STN-01 |
+| 143 | STN-03 | Station taxes by standing | Core systems | built | STN-01, CHR-08 |
+| 144 | MKT-01 | Market orders | Core systems | built | CHR-13, INV-01, STN-03 |
+| 145 | MKT-02 | Market history and prices | Core systems | built | MKT-01 |
+| 146 | INV-04 | Asset browser | Core systems | built | INV-01, MKT-02 |
+| 147 | STR-01 | Deployment and anchoring | Core systems | built | SPC-01, CRP-01, CRP-03 |
+| 148 | SOV-01 | Sovereignty hubs and claims | Core systems | built | STR-01, CRP-10, CRP-11, FND-06 |
+| 149 | SOV-02 | Hub upgrades | Core systems | built | SOV-01, FND-06 |
+| 150 | STR-02 | Docking and tethering | Core systems | built | STR-01, SPC-02, CRP-11 |
+| 151 | STR-03 | Service modules and fuel | Core systems | built | STR-01, SHP-03 |
+| 152 | STR-04 | Access profiles and settings | Core systems | built | STR-02, STR-03, CRP-11 |
+| 153 | SHP-11 | Insurance | Core systems | partly built | SHP-01, CHR-13, INV-03, MKT-02, FND-09, LAW-03, CMB-04, CRP-04, CRP-05, STR-04 |
+| 154 | STR-08 | Jump bridges | Core systems | partly built | STR-03, SPC-05, STR-04, SOV-01, SOV-02 |
+| 155 | NAV-02 | Route planning and autopilot | Core systems | partly built | NAV-01, SPC-05, NAV-03, SPC-04, SPC-13, STR-08 |
+| 156 | CRP-06 | Offices | Economy and territory | built | CRP-05, FND-09 |
+| 157 | CRP-08 | Bills | Economy and territory | built | CRP-04, FND-09 |
+| 158 | CRP-09 | Corporation projects | Economy and territory | built | CRP-04, FND-06 |
+| 159 | CRP-13 | Member tracking and audit | Economy and territory | built | CRP-03 |
+| 160 | IND-01 | Blueprints | Economy and territory | built | INV-01 |
+| 161 | IND-02 | Facilities and cost indices | Economy and territory | not started | NAV-01, STR-03, MKT-02 |
+| 162 | IND-03 | Manufacturing | Economy and territory | not started | IND-01, IND-02 |
+| 163 | IND-04 | Research and copying | Economy and territory | not started | IND-03 |
+| 164 | IND-05 | Invention | Economy and territory | not started | IND-04 |
+| 165 | IND-06 | Reactions | Economy and territory | not started | IND-03, STR-03 |
+| 166 | IND-07 | Job management | Economy and territory | not started | IND-03, FND-09 |
+| 167 | MIN-01 | Mining cycles | Economy and territory | partly built | SHP-06, SPC-08 |
+| 168 | MIN-02 | Belts and ore sites | Economy and territory | partly built | SPC-08 |
+| 169 | MIN-03 | Mining ledgers | Economy and territory | partly built | MIN-01, MKT-02, CRP-03 |
+| 170 | MIN-04 | Survey scanning | Economy and territory | partly built | MIN-02, MKT-02 |
+| 171 | MIN-05 | Moon mining | Economy and territory | not started | STR-01, MIN-01, STR-03 |
+| 172 | MIN-06 | Compression | Economy and territory | partly built | MIN-01, FLT-01, CRP-05, STR-03, STR-04 |
+| 173 | MIN-07 | Reprocessing | Economy and territory | partly built | INV-01, STN-03, MKT-02, CRP-05, STR-03, STR-04 |
+| 174 | MKT-03 | Direct trade | Economy and territory | built | INV-01, CHR-13 |
+| 175 | MKT-04 | Item exchange contracts | Economy and territory | built | INV-05, CHR-13 |
+| 176 | MKT-05 | Auction contracts | Economy and territory | built | MKT-04, FND-09 |
+| 177 | MKT-06 | Courier contracts | Economy and territory | built | MKT-04 |
+| 178 | PI-01 | Colonies | Economy and territory | built | SPC-08 |
+| 179 | PI-02 | Resource scanning | Economy and territory | built | PI-01 |
+| 180 | PI-03 | Extraction | Economy and territory | built | PI-02 |
+| 181 | PI-04 | Production | Economy and territory | built | PI-01 |
+| 182 | PI-05 | Launches, customs offices and skyhooks | Economy and territory | partly built | PI-01 |
+| 183 | POS-01 | Control towers | Economy and territory | built | SPC-01, CRP-01 |
+| 184 | POS-02 | Starbase modules | Economy and territory | not started | POS-01, IND-02, CMB-01 |
+| 185 | POS-03 | Starbase reinforcement | Economy and territory | partly built | POS-01, CMB-04 |
+| 186 | SOV-03 | Capture campaigns | Economy and territory | built | SOV-01, FND-09 |
+| 187 | SOV-04 | Development indices | Economy and territory | not started | SOV-01, NPC-04, MIN-01 |
+| 188 | SOV-05 | Skyhooks and raids | Economy and territory | not started | SOV-01, SOV-02, PI-05, FND-06 |
+| 189 | SOV-06 | Encounter surveillance system | Economy and territory | not started | NPC-04 |
+| 190 | SOV-07 | Mercenary dens | Economy and territory | not started | SOV-01, SOV-05, FND-06, EXP-01 |
+| 191 | STR-05 | Vulnerability and reinforcement | Economy and territory | not started | STR-01, CMB-04 |
+| 192 | STR-06 | Asset safety | Economy and territory | not started | STR-05, FND-09 |
+| 193 | STR-07 | Deliveries | Economy and territory | built | STR-03, LAW-01, INV-01, CRP-05, STR-02, COM-05 |
 | 194 | STR-09 | Cyno beacons and jammers | Economy and territory | not started | STR-03, SPC-09, STR-04 |
 | 195 | STR-10 | Directory and guests | Economy and territory | partly built | STR-02, STR-04, CRP-11 |
 | 196 | STR-11 | Structure paintwork | Economy and territory | built | STR-01, FND-06 |
