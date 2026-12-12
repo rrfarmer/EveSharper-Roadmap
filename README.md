@@ -294,7 +294,7 @@ feature marked built still has its proof to run.
 | 230 | RWD-05 | Reward delivery | PvE content and events | partly built | INV-01, ACC-03, CHR-13, SKL-07, RWD-06 |
 | 231 | EVT-05 | Seasons and seasonal events | PvE content and events | not started | RWD-05 |
 | 232 | EVT-08 | Project Discovery | PvE content and events | partly built | RWD-05, ACC-03, CHR-13, SKL-02, SKL-07 |
-| 233 | RWD-01 | Login campaigns | PvE content and events | not started | RWD-05 |
+| 233 | RWD-01 | Login campaigns | PvE content and events | partly built | RWD-05, ACC-03, ACC-01, FND-06 |
 | 234 | RWD-02 | Daily goals and EverMarks | PvE content and events | not started | RWD-05, RWD-06, FND-06 |
 | 235 | RWD-03 | Achievements and milestones | PvE content and events | not started | RWD-05, FND-06 |
 | 236 | RWD-04 | Career program | PvE content and events | not started | RWD-03, RWD-05 |
