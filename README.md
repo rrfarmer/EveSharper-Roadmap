@@ -186,7 +186,7 @@ feature marked built still has its proof to run.
 | 122 | SHP-08 | Tactical modes | Core systems | partly built | SHP-06 |
 | 123 | SHP-09 | Ship holds and transfers | Core systems | built | SHP-01, SPC-01, FLT-01, CRP-02 |
 | 124 | SHP-12 | Self-destruct and eject | Core systems | partly built | SHP-01, FND-09, LAW-05 |
-| 125 | SHP-15 | Ship kill counter | Core systems | not started | SHP-01, LAW-05 |
+| 125 | SHP-15 | Ship kill counter | Core systems | partly built | SHP-01, INV-03, LAW-05 |
 | 126 | SPC-02 | Undock and dock | Core systems | built | SPC-01, SHP-01 |
 | 127 | SPC-03 | Piloting | Core systems | built | SPC-01 |
 | 128 | SPC-04 | Warp | Core systems | built | SPC-03 |
