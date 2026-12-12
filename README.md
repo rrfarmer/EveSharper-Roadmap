@@ -244,7 +244,7 @@ feature marked built still has its proof to run.
 | 180 | PI-04 | Production | Economy and territory | built | PI-01 |
 | 181 | PI-05 | Launches, customs offices and skyhooks | Economy and territory | partly built | PI-01 |
 | 182 | POS-01 | Control towers | Economy and territory | built | SPC-01, CRP-01 |
-| 183 | POS-02 | Starbase modules | Economy and territory | not started | POS-01, IND-02, CMB-01, INV-01 |
+| 183 | POS-02 | Starbase modules | Economy and territory | partly built | POS-01, IND-02, CMB-01, INV-01 |
 | 184 | POS-03 | Starbase reinforcement | Economy and territory | partly built | POS-01, CMB-04 |
 | 185 | SOV-03 | Capture campaigns | Economy and territory | built | SOV-01, FND-09 |
 | 186 | SOV-04 | Development indices | Economy and territory | not started | SOV-01, NPC-04, MIN-01 |
