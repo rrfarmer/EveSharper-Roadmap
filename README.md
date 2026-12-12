@@ -234,7 +234,7 @@ feature marked built still has its proof to run.
 | 170 | MIN-03 | Mining ledgers | Economy and territory | built | MIN-01, MIN-05, MKT-02, CRP-03 |
 | 171 | MIN-06 | Compression | Economy and territory | partly built | MIN-01, FLT-01, CRP-05, STR-03, STR-04 |
 | 172 | MIN-07 | Reprocessing | Economy and territory | partly built | INV-01, STN-03, MKT-02, CRP-05, STR-03, STR-04, SHP-02, SKL-02, CLN-03, CHR-08, CHR-13, FND-07, CRP-04 |
-| 173 | MIN-08 | Moon resources and survey probes | Economy and territory | not started | FND-07, FND-09, SPC-08, SHP-06, MIN-05 |
+| 173 | MIN-08 | Moon resources and survey probes | Economy and territory | built | FND-07, FND-09, SPC-08, SHP-06, MIN-05 |
 | 174 | MKT-03 | Direct trade | Economy and territory | built | INV-01, CHR-13 |
 | 175 | MKT-04 | Item exchange contracts | Economy and territory | built | INV-05, CHR-13 |
 | 176 | MKT-05 | Auction contracts | Economy and territory | built | MKT-04, FND-09 |
