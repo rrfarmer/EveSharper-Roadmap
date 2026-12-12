@@ -183,37 +183,37 @@ feature marked built still has its proof to run.
 | 119 | NPC-03 | Faction behaviours | Core systems | not started | NPC-02 |
 | 120 | NPC-04 | NPC bounties | Core systems | not started | NPC-02, CHR-13, LAW-05, CRP-04 |
 | 121 | SHP-07 | Overheating | Core systems | partly built | SHP-06, SHP-02, SHP-10 |
-| 122 | SHP-08 | Tactical modes | Core systems | partly built | SHP-06 |
-| 123 | SHP-09 | Ship holds and transfers | Core systems | built | SHP-01, SPC-01, FLT-01, CRP-02 |
-| 124 | SHP-12 | Self-destruct and eject | Core systems | partly built | SHP-01, FND-09, LAW-05 |
-| 125 | SHP-15 | Ship kill counter | Core systems | partly built | SHP-01, INV-03, LAW-05 |
-| 126 | SPC-02 | Undock and dock | Core systems | built | SPC-01, SHP-01 |
-| 127 | SPC-03 | Piloting | Core systems | built | SPC-01 |
-| 128 | SPC-04 | Warp | Core systems | built | SPC-03 |
-| 129 | CMB-12 | Interdiction | Core systems | partly built | SPC-04, FW-05 |
-| 130 | FLT-02 | Fleet warp and broadcasts | Core systems | built | FLT-01, SPC-04 |
-| 131 | SPC-05 | Stargate jumps | Core systems | built | SPC-04 |
-| 132 | SPC-06 | Grids and visibility | Core systems | built | SPC-01 |
-| 133 | CMB-13 | Cloaking | Core systems | built | SPC-06 |
-| 134 | SPC-07 | Time dilation | Core systems | built | SPC-01, FND-09 |
-| 135 | SPC-08 | Celestials | Core systems | built | SPC-01 |
-| 136 | SPC-09 | Capital jump drives | Core systems | built | SPC-05, CMB-01, FLT-01 |
-| 137 | SPC-10 | Jettison, wrecks and salvage | Core systems | partly built | SPC-01, INV-01, LAW-01 |
-| 138 | SPC-11 | Deployables | Core systems | built | SPC-01, INV-02, SPC-09 |
-| 139 | SPC-12 | Shipcasters | Core systems | not started | SPC-05, FW-01, FW-03, FW-05, RWD-06 |
-| 140 | SPC-13 | Restricted stargates | Core systems | built | SPC-05 |
-| 141 | STN-01 | Station services and info | Core systems | built | CHR-02 |
-| 142 | STN-02 | Station guests | Core systems | built | STN-01 |
-| 143 | STN-03 | Station taxes by standing | Core systems | built | STN-01, CHR-08 |
-| 144 | MKT-01 | Market orders | Core systems | built | CHR-13, INV-01, STN-03 |
-| 145 | MKT-02 | Market history and prices | Core systems | built | MKT-01 |
-| 146 | INV-04 | Asset browser | Core systems | built | INV-01, MKT-02 |
-| 147 | STR-01 | Deployment and anchoring | Core systems | built | SPC-01, CRP-01, CRP-03 |
-| 148 | SOV-01 | Sovereignty hubs and claims | Core systems | built | STR-01, CRP-10, CRP-11, FND-06 |
-| 149 | SOV-02 | Hub upgrades | Core systems | built | SOV-01, FND-06 |
-| 150 | STR-02 | Docking and tethering | Core systems | built | STR-01, SPC-02, CRP-11 |
-| 151 | STR-03 | Service modules and fuel | Core systems | built | STR-01, SHP-03 |
-| 152 | STR-04 | Access profiles and settings | Core systems | built | STR-02, STR-03, CRP-11 |
+| 122 | SHP-09 | Ship holds and transfers | Core systems | built | SHP-01, SPC-01, FLT-01, CRP-02 |
+| 123 | SHP-12 | Self-destruct and eject | Core systems | partly built | SHP-01, FND-09, LAW-05 |
+| 124 | SHP-15 | Ship kill counter | Core systems | partly built | SHP-01, INV-03, LAW-05 |
+| 125 | SPC-02 | Undock and dock | Core systems | built | SPC-01, SHP-01 |
+| 126 | SPC-03 | Piloting | Core systems | built | SPC-01 |
+| 127 | SPC-04 | Warp | Core systems | built | SPC-03 |
+| 128 | CMB-12 | Interdiction | Core systems | partly built | SPC-04, FW-05 |
+| 129 | FLT-02 | Fleet warp and broadcasts | Core systems | built | FLT-01, SPC-04 |
+| 130 | SPC-05 | Stargate jumps | Core systems | built | SPC-04 |
+| 131 | SPC-06 | Grids and visibility | Core systems | built | SPC-01 |
+| 132 | CMB-13 | Cloaking | Core systems | built | SPC-06 |
+| 133 | SPC-07 | Time dilation | Core systems | built | SPC-01, FND-09 |
+| 134 | SPC-08 | Celestials | Core systems | built | SPC-01 |
+| 135 | SPC-09 | Capital jump drives | Core systems | built | SPC-05, CMB-01, FLT-01 |
+| 136 | SPC-10 | Jettison, wrecks and salvage | Core systems | partly built | SPC-01, INV-01, LAW-01 |
+| 137 | SPC-11 | Deployables | Core systems | built | SPC-01, INV-02, SPC-09 |
+| 138 | SPC-12 | Shipcasters | Core systems | not started | SPC-05, FW-01, FW-03, FW-05, RWD-06 |
+| 139 | SPC-13 | Restricted stargates | Core systems | built | SPC-05 |
+| 140 | STN-01 | Station services and info | Core systems | built | CHR-02 |
+| 141 | STN-02 | Station guests | Core systems | built | STN-01 |
+| 142 | STN-03 | Station taxes by standing | Core systems | built | STN-01, CHR-08 |
+| 143 | MKT-01 | Market orders | Core systems | built | CHR-13, INV-01, STN-03 |
+| 144 | MKT-02 | Market history and prices | Core systems | built | MKT-01 |
+| 145 | INV-04 | Asset browser | Core systems | built | INV-01, MKT-02 |
+| 146 | STR-01 | Deployment and anchoring | Core systems | built | SPC-01, CRP-01, CRP-03 |
+| 147 | SOV-01 | Sovereignty hubs and claims | Core systems | built | STR-01, CRP-10, CRP-11, FND-06 |
+| 148 | SOV-02 | Hub upgrades | Core systems | built | SOV-01, FND-06 |
+| 149 | STR-02 | Docking and tethering | Core systems | built | STR-01, SPC-02, CRP-11 |
+| 150 | STR-03 | Service modules and fuel | Core systems | built | STR-01, SHP-03 |
+| 151 | STR-04 | Access profiles and settings | Core systems | built | STR-02, STR-03, CRP-11 |
+| 152 | SHP-08 | Tactical modes | Core systems | built | SHP-01, SHP-02, SHP-06, STR-02, STR-04 |
 | 153 | SHP-11 | Insurance | Core systems | partly built | SHP-01, CHR-13, INV-03, MKT-02, FND-09, LAW-03, CMB-04, CRP-04, CRP-05, STR-04 |
 | 154 | STR-08 | Jump bridges | Core systems | partly built | STR-03, SPC-05, STR-04, SOV-01, SOV-02 |
 | 155 | NAV-02 | Route planning and autopilot | Core systems | partly built | NAV-01, SPC-05, NAV-03, SPC-04, SPC-13, STR-08 |
