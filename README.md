@@ -252,7 +252,7 @@ feature marked built still has its proof to run.
 | 188 | SOV-05 | Skyhooks and raids | Economy and territory | partly built | SOV-01, SOV-02, PI-05, FND-06, CRP-11, INV-01 |
 | 189 | SOV-06 | Encounter surveillance system | Economy and territory | not started | NPC-04 |
 | 190 | SOV-07 | Mercenary dens | Economy and territory | not started | SOV-01, SOV-05, FND-06, EXP-01 |
-| 191 | STR-05 | Vulnerability and reinforcement | Economy and territory | not started | STR-01, STR-03, CMB-04, LAW-01 |
+| 191 | STR-05 | Vulnerability and reinforcement | Economy and territory | partly built | STR-01, STR-03, CMB-04, LAW-01 |
 | 192 | STR-06 | Asset safety | Economy and territory | not started | STR-05, FND-09 |
 | 193 | IND-07 | Job management | Economy and territory | not started | IND-03, FND-09, IND-04, IND-05, IND-06, STR-03, STR-06 |
 | 194 | STR-07 | Deliveries | Economy and territory | built | STR-03, LAW-01, INV-01, CRP-05, STR-02, COM-05 |
