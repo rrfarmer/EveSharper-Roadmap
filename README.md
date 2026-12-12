@@ -224,7 +224,7 @@ feature marked built still has its proof to run.
 | 160 | IND-01 | Blueprints | Economy and territory | built | INV-01 |
 | 161 | IND-02 | Facilities and cost indices | Economy and territory | built | NAV-01, STR-03, MKT-02, STN-03, STR-04, IND-01, CRP-05, FND-09 |
 | 162 | IND-03 | Manufacturing | Economy and territory | built | IND-01, IND-02, INV-01, FND-09, CRP-04, CRP-05, CHR-13, SKL-02, CLN-03, SHP-02, MKT-02 |
-| 163 | IND-04 | Research and copying | Economy and territory | not started | IND-03, IND-01, IND-02, INV-05 |
+| 163 | IND-04 | Research and copying | Economy and territory | built | IND-03, IND-01, IND-02, INV-05 |
 | 164 | IND-05 | Invention | Economy and territory | not started | IND-04, IND-01, IND-02, IND-03 |
 | 165 | IND-06 | Reactions | Economy and territory | not started | IND-03, STR-03, IND-01, IND-02 |
 | 166 | MIN-01 | Mining cycles | Economy and territory | partly built | SHP-06, SPC-08, SHP-02, INV-01, CMB-10 |
