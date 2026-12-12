@@ -175,7 +175,7 @@ feature marked built still has its proof to run.
 | 111 | CHR-07 | Security status | Core systems | built | CHR-01, NPC-02 |
 | 112 | LAW-01 | Crimewatch flags and timers | Core systems | built | CMB-01, CHR-07 |
 | 113 | CMB-14 | Siege, triage and bastion modes | Core systems | partly built | SHP-06, LAW-01 |
-| 114 | LAW-02 | Limited engagements and duels | Core systems | partly built | LAW-01 |
+| 114 | LAW-02 | Limited engagements and duels | Core systems | built | LAW-01, CHR-09, FND-09 |
 | 115 | LAW-03 | CONCORD response | Core systems | partly built | LAW-01, NPC-02 |
 | 116 | LAW-04 | Faction police | Core systems | not started | CHR-07, NPC-02 |
 | 117 | LAW-06 | Kill rights | Core systems | partly built | LAW-01, LAW-05, FND-04, CHR-13, COM-05 |
