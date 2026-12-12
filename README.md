@@ -277,7 +277,7 @@ feature marked built still has its proof to run.
 | 213 | EVT-03 | Homefront operations | PvE content and events | not started | EXP-01 |
 | 214 | EVT-04 | Resource wars | PvE content and events | not started | EXP-01, RWD-06 |
 | 215 | EVT-06 | HyperNet raffles | PvE content and events | partly built | INV-05, CHR-13 |
-| 216 | EVT-07 | Freelance projects | PvE content and events | not started | CRP-09 |
+| 216 | EVT-07 | Freelance projects | PvE content and events | partly built | CRP-09, CRP-06, CRP-11, STR-04, SKL-02, INV-01, FND-06, COM-03 |
 | 217 | EVT-09 | Tournaments | PvE content and events | built | SPC-01 |
 | 218 | EXP-02 | Anomalies and signatures | PvE content and events | partly built | EXP-01 |
 | 219 | AGT-09 | Agency | PvE content and events | not started | AGT-01, EXP-02, EXP-01 |
