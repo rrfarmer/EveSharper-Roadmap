@@ -227,7 +227,7 @@ feature marked built still has its proof to run.
 | 163 | IND-04 | Research and copying | Economy and territory | built | IND-03, IND-01, IND-02, INV-05 |
 | 164 | IND-05 | Invention | Economy and territory | built | IND-04, IND-01, IND-02, IND-03 |
 | 165 | IND-06 | Reactions | Economy and territory | partly built | IND-03, STR-03, IND-01, IND-02 |
-| 166 | MIN-01 | Mining cycles | Economy and territory | partly built | SHP-06, SPC-08, SHP-02, INV-01, CMB-10 |
+| 166 | MIN-01 | Mining cycles | Economy and territory | built | SHP-06, SPC-08, SHP-02, INV-01, CMB-10 |
 | 167 | MIN-02 | Belts and ore sites | Economy and territory | partly built | SPC-08 |
 | 168 | MIN-04 | Survey scanning | Economy and territory | partly built | MIN-02, MIN-01, MKT-02 |
 | 169 | MIN-05 | Moon mining | Economy and territory | not started | STR-01, MIN-01, STR-03, STR-04, COM-06 |
