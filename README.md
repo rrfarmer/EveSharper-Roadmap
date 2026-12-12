@@ -269,7 +269,7 @@ feature marked built still has its proof to run.
 | 205 | AGT-03 | Mission content | PvE content and events | not started | AGT-02, EXP-01 |
 | 206 | AGT-04 | Mission rewards | PvE content and events | not started | AGT-03, RWD-06 |
 | 207 | AGT-05 | Storylines and epic arcs | PvE content and events | not started | AGT-04, CHR-08 |
-| 208 | AGT-06 | Research and locator agents | PvE content and events | not started | AGT-01 |
+| 208 | AGT-06 | Research and locator agents | PvE content and events | partly built | AGT-01, ACC-03, CHR-08, CHR-13, INV-01, COM-03 |
 | 209 | AGT-07 | New player experience | PvE content and events | partly built | AGT-03 |
 | 210 | AGT-08 | Aura guidance and operations | PvE content and events | not started | AGT-07, FND-06, EXP-01 |
 | 211 | EVT-01 | Incursions | PvE content and events | not started | EXP-01, NPC-03, RWD-06 |
