@@ -291,7 +291,7 @@ feature marked built still has its proof to run.
 | 227 | EXP-10 | Abyssal deadspace | PvE content and events | not started | EXP-01, NPC-03 |
 | 228 | EXP-11 | PvP filaments | PvE content and events | not started | EXP-09 |
 | 229 | FW-04 | Militia ranks and rewards | PvE content and events | not started | FW-02, RWD-06, CRP-04, CHR-08 |
-| 230 | RWD-05 | Reward delivery | PvE content and events | partly built | INV-01 |
+| 230 | RWD-05 | Reward delivery | PvE content and events | partly built | INV-01, ACC-03, CHR-13, SKL-07, RWD-06 |
 | 231 | EVT-05 | Seasons and seasonal events | PvE content and events | not started | RWD-05 |
 | 232 | EVT-08 | Project Discovery | PvE content and events | not started | RWD-05 |
 | 233 | RWD-01 | Login campaigns | PvE content and events | not started | RWD-05 |
