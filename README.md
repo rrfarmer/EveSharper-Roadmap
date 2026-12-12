@@ -228,7 +228,7 @@ feature marked built still has its proof to run.
 | 164 | IND-05 | Invention | Economy and territory | built | IND-04, IND-01, IND-02, IND-03 |
 | 165 | IND-06 | Reactions | Economy and territory | partly built | IND-03, STR-03, IND-01, IND-02 |
 | 166 | MIN-01 | Mining cycles | Economy and territory | built | SHP-06, SPC-08, SHP-02, INV-01, CMB-10 |
-| 167 | MIN-02 | Belts and ore sites | Economy and territory | partly built | SPC-08, MIN-01, SPC-04, NAV-01, FND-09 |
+| 167 | MIN-02 | Belts and ore sites | Economy and territory | not started | SPC-08, MIN-01, SPC-04, NAV-01, FND-09 |
 | 168 | MIN-04 | Survey scanning | Economy and territory | built | MIN-02, MIN-01, MKT-02 |
 | 169 | MIN-06 | Compression | Economy and territory | partly built | MIN-01, FLT-01, CRP-05, STR-03, STR-04 |
 | 170 | MIN-07 | Reprocessing | Economy and territory | partly built | INV-01, STN-03, MKT-02, CRP-05, STR-03, STR-04, SHP-02, SKL-02, CLN-03, CHR-08, CHR-13, FND-07, CRP-04 |
@@ -250,11 +250,11 @@ feature marked built still has its proof to run.
 | 186 | SOV-06 | Encounter surveillance system | Economy and territory | not started | NPC-04 |
 | 187 | SOV-07 | Mercenary dens | Economy and territory | not started | SOV-01, SOV-05, FND-06, EXP-01 |
 | 188 | STR-05 | Vulnerability and reinforcement | Economy and territory | partly built | STR-01, STR-03, CMB-04, LAW-01 |
-| 189 | STR-06 | Asset safety | Economy and territory | not started | STR-05, FND-09 |
-| 190 | IND-07 | Job management | Economy and territory | not started | IND-03, FND-09, IND-04, IND-05, IND-06, STR-03, STR-06 |
-| 191 | STR-07 | Deliveries | Economy and territory | built | STR-03, LAW-01, INV-01, CRP-05, STR-02, COM-05 |
-| 192 | STR-09 | Cyno beacons and jammers | Economy and territory | partly built | STR-03, SPC-09, STR-04, STR-01, SOV-02 |
-| 193 | STR-10 | Directory and guests | Economy and territory | partly built | STR-02, STR-04, CRP-11, STR-03, STR-05, NAV-01 |
+| 189 | STR-07 | Deliveries | Economy and territory | built | STR-03, LAW-01, INV-01, CRP-05, STR-02, COM-05 |
+| 190 | STR-09 | Cyno beacons and jammers | Economy and territory | partly built | STR-03, SPC-09, STR-04, STR-01, SOV-02 |
+| 191 | STR-10 | Directory and guests | Economy and territory | partly built | STR-02, STR-04, CRP-11, STR-03, STR-05, NAV-01 |
+| 192 | STR-06 | Asset safety | Economy and territory | partly built | STR-05, FND-09, STR-02, STR-04, STR-10, INV-04, MKT-02, CHR-13, CHR-14 |
+| 193 | IND-07 | Job management | Economy and territory | not started | IND-03, FND-09, IND-04, IND-05, IND-06, STR-03, STR-06 |
 | 194 | STR-11 | Structure paintwork | Economy and territory | built | STR-01, FND-06 |
 | 195 | STR-12 | Structure combat | Economy and territory | partly built | STR-03, CMB-02, STR-04 |
 | 196 | MIN-05 | Moon mining | Economy and territory | partly built | STR-01, MIN-01, STR-03, STR-04, COM-06, STR-12 |
