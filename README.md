@@ -178,7 +178,7 @@ feature marked built still has its proof to run.
 | 114 | LAW-02 | Limited engagements and duels | Core systems | partly built | LAW-01 |
 | 115 | LAW-03 | CONCORD response | Core systems | partly built | LAW-01, NPC-02 |
 | 116 | LAW-04 | Faction police | Core systems | not started | CHR-07, NPC-02 |
-| 117 | LAW-06 | Kill rights | Core systems | not started | LAW-01, LAW-05, FND-04, CHR-13, COM-05 |
+| 117 | LAW-06 | Kill rights | Core systems | partly built | LAW-01, LAW-05, FND-04, CHR-13, COM-05 |
 | 118 | LAW-08 | Customs inspection | Core systems | not started | LAW-01, NPC-02, FND-04 |
 | 119 | NPC-03 | Faction behaviours | Core systems | not started | NPC-02 |
 | 120 | NPC-04 | NPC bounties | Core systems | not started | NPC-02, CHR-13, LAW-05, CRP-04 |
