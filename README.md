@@ -285,7 +285,7 @@ feature marked built still has its proof to run.
 | 221 | EXP-04 | Directional scanner | PvE content and events | built | SPC-06 |
 | 222 | EXP-05 | Hacking | PvE content and events | not started | EXP-02 |
 | 223 | EXP-06 | Escalations | PvE content and events | not started | EXP-01 |
-| 224 | EXP-07 | Wormholes | PvE content and events | not started | EXP-02, SPC-05 |
+| 224 | EXP-07 | Wormholes | PvE content and events | partly built | EXP-02, SPC-05 |
 | 225 | EXP-08 | Wormhole space | PvE content and events | partly built | EXP-07, NPC-03 |
 | 226 | EXP-09 | Filament travel | PvE content and events | built | SPC-05 |
 | 227 | EXP-10 | Abyssal deadspace | PvE content and events | not started | EXP-01, NPC-03 |
