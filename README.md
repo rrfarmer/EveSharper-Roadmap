@@ -182,7 +182,7 @@ feature marked built still has its proof to run.
 | 118 | LAW-08 | Customs inspection | Core systems | not started | LAW-01, NPC-02, FND-04 |
 | 119 | NPC-03 | Faction behaviours | Core systems | not started | NPC-02 |
 | 120 | NPC-04 | NPC bounties | Core systems | not started | NPC-02, CHR-13, LAW-05, CRP-04 |
-| 121 | SHP-07 | Overheating | Core systems | partly built | SHP-06 |
+| 121 | SHP-07 | Overheating | Core systems | partly built | SHP-06, SHP-02, SHP-10 |
 | 122 | SHP-08 | Tactical modes | Core systems | partly built | SHP-06 |
 | 123 | SHP-09 | Ship holds and transfers | Core systems | built | SHP-01, SPC-01, FLT-01, CRP-02 |
 | 124 | SHP-12 | Self-destruct and eject | Core systems | partly built | SHP-01, FND-09, LAW-05 |
