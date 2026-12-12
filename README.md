@@ -253,7 +253,7 @@ feature marked built still has its proof to run.
 | 189 | SOV-07 | Mercenary dens | Economy and territory | not started | SOV-01, SOV-05, FND-06, EXP-01 |
 | 190 | STR-05 | Vulnerability and reinforcement | Economy and territory | not started | STR-01, CMB-04 |
 | 191 | STR-06 | Asset safety | Economy and territory | not started | STR-05, FND-09 |
-| 192 | STR-07 | Deliveries | Economy and territory | not started | STR-03, LAW-01, INV-01, CRP-05, STR-02, COM-05 |
+| 192 | STR-07 | Deliveries | Economy and territory | built | STR-03, LAW-01, INV-01, CRP-05, STR-02, COM-05 |
 | 193 | STR-08 | Jump bridges | Economy and territory | not started | STR-03, SPC-05, STR-04 |
 | 194 | STR-09 | Cyno beacons and jammers | Economy and territory | not started | STR-03, SPC-09, STR-04 |
 | 195 | STR-10 | Directory and guests | Economy and territory | partly built | STR-02, STR-04, CRP-11 |
