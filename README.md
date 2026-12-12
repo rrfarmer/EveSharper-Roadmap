@@ -255,7 +255,7 @@ feature marked built still has its proof to run.
 | 191 | STR-06 | Asset safety | Economy and territory | not started | STR-05, FND-09 |
 | 192 | IND-07 | Job management | Economy and territory | not started | IND-03, FND-09, IND-04, IND-05, IND-06, STR-03, STR-06 |
 | 193 | STR-07 | Deliveries | Economy and territory | built | STR-03, LAW-01, INV-01, CRP-05, STR-02, COM-05 |
-| 194 | STR-09 | Cyno beacons and jammers | Economy and territory | not started | STR-03, SPC-09, STR-04, STR-01, SOV-02 |
+| 194 | STR-09 | Cyno beacons and jammers | Economy and territory | partly built | STR-03, SPC-09, STR-04, STR-01, SOV-02 |
 | 195 | STR-10 | Directory and guests | Economy and territory | partly built | STR-02, STR-04, CRP-11, STR-03, STR-05, NAV-01 |
 | 196 | STR-11 | Structure paintwork | Economy and territory | built | STR-01, FND-06 |
 | 197 | STR-12 | Structure combat | Economy and territory | partly built | STR-03, CMB-02, STR-04 |
