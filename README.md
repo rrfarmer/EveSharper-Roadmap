@@ -195,7 +195,7 @@ feature marked built still has its proof to run.
 | 131 | LAW-05 | Killmails | Core systems | built | CMB-04, FND-04 |
 | 132 | LAW-06 | Kill rights | Core systems | partly built | LAW-01, LAW-05, FND-04, CHR-13, COM-05 |
 | 133 | LAW-07 | Player bounties | Core systems | partly built | LAW-05, CHR-13, FLT-01 |
-| 134 | NPC-04 | NPC bounties | Core systems | not started | NPC-02, CHR-13, LAW-05, CRP-04 |
+| 134 | NPC-04 | NPC bounties | Core systems | partly built | NPC-02, CHR-13, LAW-05, CRP-04, FLT-01, FND-09 |
 | 135 | SHP-15 | Ship kill counter | Core systems | built | SHP-01, INV-03, LAW-05 |
 | 136 | SPC-11 | Deployables | Core systems | built | SPC-01, INV-02, SPC-09 |
 | 137 | SPC-12 | Shipcasters | Core systems | not started | SPC-05, FW-01, FW-03, FW-05, RWD-06 |
