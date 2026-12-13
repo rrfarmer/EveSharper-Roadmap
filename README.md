@@ -171,7 +171,7 @@ feature marked built still has its proof to run.
 | 107 | LAW-01 | Crimewatch flags and timers | Core systems | built | CMB-01, CHR-07 |
 | 108 | LAW-02 | Limited engagements and duels | Core systems | built | LAW-01, CHR-09, FND-09 |
 | 109 | LAW-03 | CONCORD response | Core systems | partly built | LAW-01, NPC-02 |
-| 110 | LAW-04 | Faction police | Core systems | not started | CHR-07, NPC-02 |
+| 110 | LAW-04 | Faction police | Core systems | partly built | CHR-07, NPC-02 |
 | 111 | LAW-08 | Customs inspection | Core systems | not started | LAW-01, NPC-02, FND-04 |
 | 112 | NPC-03 | Faction behaviours | Core systems | not started | NPC-02 |
 | 113 | SHP-07 | Overheating | Core systems | built | SHP-06, SHP-02, SHP-10 |
