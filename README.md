@@ -51,6 +51,7 @@ flowchart LR
 | Features, one at a time | Every feature in the build order below; the foundation and corporation features are built | [Now](#feature-build-order) |
 | Economy and territory | Mining, industry, market, planets, corporations, structures, sovereignty, wars | Planned; corporations are built and some other pieces already work |
 | PvE content and events | Missions, exploration, wormholes, Abyssal, events, rewards | Planned |
+| Owner tools | Character transfer between accounts in the web admin, and in-game operator commands (give items or ISK, set skills, teleport, spawn ships) | Planned |
 | Wishlist | Load harness, mods and bots | Wishlist |
 
 ## Feature build order
