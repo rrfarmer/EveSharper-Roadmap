@@ -159,7 +159,7 @@ feature marked built still has its proof to run.
 | 95 | FW-03 | Warzone control | Core systems | not started | FW-02, FND-06 |
 | 96 | FW-05 | Pirate insurgencies | Core systems | partly built | FW-03, EXP-01, RWD-06 |
 | 97 | GM-03 | Dungeon editor | Core systems | not started | EXP-01 |
-| 98 | NPC-05 | Ambient NPCs | Core systems | not started | NPC-01 |
+| 98 | NPC-05 | Ambient NPCs | Core systems | partly built | NPC-01 |
 | 99 | SHP-06 | Module activation and cycles | Core systems | built | SHP-03, SHP-05, SPC-01 |
 | 100 | CMB-02 | Turrets | Core systems | built | CMB-01, SHP-06 |
 | 101 | CMB-03 | Missiles | Core systems | built | CMB-01, SHP-06 |
