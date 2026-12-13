@@ -198,7 +198,7 @@ feature marked built still has its proof to run.
 | 134 | NPC-04 | NPC bounties | Core systems | partly built | NPC-02, CHR-13, LAW-05, CRP-04, FLT-01, FND-09 |
 | 135 | SHP-15 | Ship kill counter | Core systems | built | SHP-01, INV-03, LAW-05 |
 | 136 | SPC-11 | Deployables | Core systems | built | SPC-01, INV-02, SPC-09 |
-| 137 | SPC-12 | Shipcasters | Core systems | not started | SPC-05, FW-01, FW-03, FW-05, RWD-06 |
+| 137 | SPC-12 | Shipcasters | Core systems | partly built | SPC-05, SPC-08, FND-09, FW-01, FW-03, FW-05, RWD-06 |
 | 138 | SPC-13 | Restricted stargates | Core systems | built | SPC-05 |
 | 139 | STN-01 | Station services and info | Core systems | built | CHR-02 |
 | 140 | STN-02 | Station guests | Core systems | built | STN-01 |
