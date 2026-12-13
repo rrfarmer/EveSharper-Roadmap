@@ -156,7 +156,7 @@ feature marked built still has its proof to run.
 | 92 | NPC-01 | NPC spawning | Core systems | partly built | SPC-01 |
 | 93 | EXP-01 | Dungeons | Core systems | partly built | SPC-01, NPC-01 |
 | 94 | FW-02 | Complexes and victory points | Core systems | not started | FW-01, EXP-01, RWD-06 |
-| 95 | FW-03 | Warzone control | Core systems | partly built | FW-02, FND-06 |
+| 95 | FW-03 | Warzone control | Core systems | partly built | FW-01, FW-02, NAV-01, FND-06, RWD-06 |
 | 96 | FW-05 | Pirate insurgencies | Core systems | partly built | FW-03, EXP-01, RWD-06 |
 | 97 | GM-03 | Dungeon editor | Core systems | not started | EXP-01 |
 | 98 | NPC-05 | Ambient NPCs | Core systems | partly built | NPC-01 |
