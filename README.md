@@ -247,7 +247,7 @@ feature marked built still has its proof to run.
 | 183 | SOV-03 | Capture campaigns | Economy and territory | built | SOV-01, FND-09 |
 | 184 | SOV-04 | Development indices | Economy and territory | partly built | SOV-01, NPC-04, MIN-01 |
 | 185 | SOV-05 | Skyhooks and raids | Economy and territory | partly built | SOV-01, SOV-02, PI-05, FND-06, CRP-11, INV-01 |
-| 186 | SOV-06 | Encounter surveillance system | Economy and territory | not started | NPC-04 |
+| 186 | SOV-06 | Encounter surveillance system | Economy and territory | partly built | NPC-04, FND-09, EXP-01 |
 | 187 | SOV-07 | Mercenary dens | Economy and territory | not started | SOV-01, SOV-05, FND-06, EXP-01 |
 | 188 | STR-05 | Vulnerability and reinforcement | Economy and territory | partly built | STR-01, STR-03, CMB-04, LAW-01 |
 | 189 | STR-07 | Deliveries | Economy and territory | built | STR-03, LAW-01, INV-01, CRP-05, STR-02, COM-05 |
