@@ -174,7 +174,7 @@ feature marked built still has its proof to run.
 | 110 | LAW-04 | Faction police | Core systems | not started | CHR-07, NPC-02 |
 | 111 | LAW-08 | Customs inspection | Core systems | not started | LAW-01, NPC-02, FND-04 |
 | 112 | NPC-03 | Faction behaviours | Core systems | not started | NPC-02 |
-| 113 | SHP-07 | Overheating | Core systems | partly built | SHP-06, SHP-02, SHP-10 |
+| 113 | SHP-07 | Overheating | Core systems | built | SHP-06, SHP-02, SHP-10 |
 | 114 | SHP-09 | Ship holds and transfers | Core systems | built | SHP-01, SPC-01, FLT-01, CRP-02 |
 | 115 | SPC-02 | Undock and dock | Core systems | built | SPC-01, SHP-01 |
 | 116 | SPC-03 | Piloting | Core systems | built | SPC-01 |
