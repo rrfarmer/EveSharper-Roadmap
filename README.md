@@ -63,17 +63,17 @@ feature marked built still has its proof to run.
 | # | ID | Feature | Group | Status | Needs |
 | --- | --- | --- | --- | --- | --- |
 | 1 | FND-01 | Marshal and Macho transport | Foundation | built |  |
-| 2 | FND-02 | Sessions and bound objects | Foundation | built | FND-01 |
+| 2 | FND-02 | Sessions and bound objects | Foundation | partly built | FND-01 |
 | 3 | FND-03 | RPC errors | Foundation | built | FND-01 |
 | 4 | FND-04 | Notification routing | Foundation | built | FND-02 |
 | 5 | FND-05 | HTTP proxy, CDN and images | Foundation | built |  |
-| 6 | FND-06 | Public gateway | Foundation | built | FND-05 |
+| 6 | FND-06 | Public gateway | Foundation | partly built | FND-05 |
 | 7 | ACC-01 | Login and handshake | Foundation | built | FND-02, FND-06 |
 | 8 | ACC-02 | Account roster | Foundation | built | ACC-01 |
 | 9 | ACC-04 | Account settings | Foundation | built | ACC-01 |
 | 10 | FND-07 | Game store and static data | Foundation | built |  |
 | 11 | FND-08 | Owners, queues and transactions | Foundation | built | FND-07 |
-| 12 | FND-09 | Time and durable jobs | Foundation | built | FND-08 |
+| 12 | FND-09 | Time and durable jobs | Foundation | partly built | FND-08 |
 | 13 | ACC-03 | Clone state and licenses | Foundation | built | ACC-01, FND-06, FND-09 |
 | 14 | FND-10 | Client telemetry stubs | Foundation | built | FND-02 |
 | 15 | FND-11 | Localization and word filter | Foundation | built | FND-02 |
@@ -109,7 +109,7 @@ feature marked built still has its proof to run.
 | 45 | FLT-04 | Fleet administration | Core systems | built | FLT-01 |
 | 46 | FW-01 | Enlistment | Core systems | built | CHR-08, CRP-10, CRP-12 |
 | 47 | CHR-03 | Character sheet and info | Core systems | partly built | CHR-01, CRP-02, FW-01 |
-| 48 | GM-01 | Slash command framework | Core systems | built | COM-01 |
+| 48 | GM-01 | Slash command framework | Core systems | partly built | COM-01 |
 | 49 | GM-02 | Petitions and reports | Core systems | built | CHR-01 |
 | 50 | GM-04 | Debug and QA services | Core systems | partly built | FND-02 |
 | 51 | INV-01 | Item moves and stacks | Core systems | built | FND-07 |
@@ -293,7 +293,7 @@ feature marked built still has its proof to run.
 | 229 | FW-04 | Militia ranks and rewards | PvE content and events | not started | FW-02, RWD-06, CRP-04, CHR-08 |
 | 230 | RWD-05 | Reward delivery | PvE content and events | built | INV-01, ACC-03, CHR-13, SKL-07, RWD-06 |
 | 231 | EVT-05 | Seasons and seasonal events | PvE content and events | built | RWD-05, ACC-03, MIN-01 |
-| 232 | EVT-08 | Project Discovery | PvE content and events | partly built | RWD-05, ACC-03, CHR-13, SKL-02, SKL-07 |
+| 232 | EVT-08 | Project Discovery | PvE content and events | built | RWD-05, ACC-03, CHR-13, SKL-02, SKL-07 |
 | 233 | RWD-01 | Login campaigns | PvE content and events | built | RWD-05, ACC-03, ACC-01, FND-06 |
 | 234 | RWD-02 | Daily goals and EverMarks | PvE content and events | built | RWD-05, RWD-06, FND-06, ACC-03, SPC-05 |
 | 235 | RWD-03 | Achievements and milestones | PvE content and events | built | RWD-05, FND-06, CHR-11, ACC-03, NAV-04 |
