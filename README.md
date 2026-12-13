@@ -260,7 +260,7 @@ feature marked built still has its proof to run.
 | 196 | MIN-05 | Moon mining | Economy and territory | partly built | STR-01, MIN-01, STR-03, STR-04, COM-06, STR-12 |
 | 197 | MIN-03 | Mining ledgers | Economy and territory | built | MIN-01, MIN-05, MKT-02, CRP-03 |
 | 198 | MIN-08 | Moon resources and survey probes | Economy and territory | built | FND-07, FND-09, SPC-08, SHP-06, MIN-05 |
-| 199 | WAR-01 | War declarations | Economy and territory | partly built | CRP-10, CRP-04, STR-05 |
+| 199 | WAR-01 | War declarations | Economy and territory | built | CRP-10, CRP-04, STR-05 |
 | 200 | WAR-02 | Allies and mutual wars | Economy and territory | not started | WAR-01 |
 | 201 | WAR-03 | War negotiation and peace | Economy and territory | not started | WAR-01 |
 | 202 | WAR-04 | War reports | Economy and territory | not started | WAR-01, LAW-05 |
