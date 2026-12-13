@@ -164,7 +164,7 @@ feature marked built still has its proof to run.
 | 100 | CMB-02 | Turrets | Core systems | built | CMB-01, SHP-06 |
 | 101 | CMB-03 | Missiles | Core systems | built | CMB-01, SHP-06 |
 | 102 | CMB-05 | Drones | Core systems | built | SHP-06, CMB-01 |
-| 103 | CMB-10 | Command bursts | Core systems | partly built | SHP-06, FLT-01 |
+| 103 | CMB-10 | Command bursts | Core systems | built | SHP-06, FLT-01 |
 | 104 | CMB-15 | Breacher pods | Core systems | built | CMB-03 |
 | 105 | NPC-02 | NPC behaviour | Core systems | partly built | NPC-01, CMB-02 |
 | 106 | CHR-07 | Security status | Core systems | built | CHR-01, NPC-02 |
