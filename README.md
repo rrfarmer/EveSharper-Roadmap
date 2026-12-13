@@ -190,7 +190,7 @@ feature marked built still has its proof to run.
 | 126 | SPC-09 | Capital jump drives | Core systems | built | SPC-05, CMB-01, FLT-01 |
 | 127 | SPC-10 | Jettison, wrecks and salvage | Core systems | partly built | SPC-01, INV-01, LAW-01, INV-02, SHP-06, FLT-01, CRP-02, LAW-02, SHP-01 |
 | 128 | CMB-04 | Damage and destruction | Core systems | partly built | CMB-02, CMB-03, SPC-10, SHP-09, CLN-05 |
-| 129 | CMB-06 | Fighters | Core systems | partly built | CMB-05, CMB-04 |
+| 129 | CMB-06 | Fighters | Core systems | built | CMB-05, CMB-04 |
 | 130 | CMB-11 | Area weapons | Core systems | partly built | CMB-04, CMB-03, CMB-08, CMB-14 |
 | 131 | LAW-05 | Killmails | Core systems | built | CMB-04, FND-04 |
 | 132 | LAW-06 | Kill rights | Core systems | partly built | LAW-01, LAW-05, FND-04, CHR-13, COM-05 |
