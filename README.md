@@ -172,7 +172,7 @@ feature marked built still has its proof to run.
 | 108 | LAW-02 | Limited engagements and duels | Core systems | built | LAW-01, CHR-09, FND-09 |
 | 109 | LAW-03 | CONCORD response | Core systems | partly built | LAW-01, NPC-02 |
 | 110 | LAW-04 | Faction police | Core systems | partly built | CHR-07, NPC-02 |
-| 111 | LAW-08 | Customs inspection | Core systems | not started | LAW-01, NPC-02, FND-04 |
+| 111 | LAW-08 | Customs inspection | Core systems | partly built | LAW-01, NPC-02, FND-04, CHR-08, CHR-13, INV-01, INV-02 |
 | 112 | NPC-03 | Faction behaviours | Core systems | not started | NPC-02 |
 | 113 | SHP-07 | Overheating | Core systems | built | SHP-06, SHP-02, SHP-10 |
 | 114 | SHP-09 | Ship holds and transfers | Core systems | built | SHP-01, SPC-01, FLT-01, CRP-02 |
