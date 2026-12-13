@@ -85,10 +85,10 @@ feature marked built still has its proof to run.
 | 21 | CHR-08 | Standings | Core systems | built | CHR-01 |
 | 22 | CHR-11 | Character titles | Core systems | built | CHR-01, FND-06 |
 | 23 | CHR-13 | Personal wallet | Core systems | built | CHR-01 |
-| 24 | CHR-14 | Character deletion and biomass | Core systems | built | CHR-01, CHR-02, CHR-13, FND-09 |
-| 25 | CLN-01 | Medical clone and home station | Core systems | built | CHR-02 |
-| 26 | COM-01 | Chat channels | Core systems | built | ACC-01, FND-06 |
-| 27 | COM-02 | Chat moderation | Core systems | built | COM-01, FND-11 |
+| 24 | CHR-14 | Character deletion and biomass | Core systems | partly built | CHR-01, CHR-02, CHR-13, FND-09 |
+| 25 | CLN-01 | Medical clone and home station | Core systems | partly built | CHR-02 |
+| 26 | COM-01 | Chat channels | Core systems | partly built | ACC-01, FND-06 |
+| 27 | COM-02 | Chat moderation | Core systems | partly built | COM-01, FND-11 |
 | 28 | COM-03 | Mail | Core systems | built | CHR-01, FND-11 |
 | 29 | COM-04 | Mailing lists | Core systems | built | COM-03, FND-11, FND-04 |
 | 30 | COM-05 | Player notifications | Core systems | built | FND-04 |
@@ -100,58 +100,58 @@ feature marked built still has its proof to run.
 | 36 | CRP-04 | Corporation wallets | Core systems | built | CRP-03 |
 | 37 | CHR-10 | Medals and decorations | Core systems | built | CHR-01, CRP-01, CRP-03, CRP-04 |
 | 38 | CRP-07 | Shares and votes | Core systems | built | CRP-04 |
-| 39 | CRP-10 | Alliances | Core systems | built | CRP-03 |
+| 39 | CRP-10 | Alliances | Core systems | partly built | CRP-03 |
 | 40 | COM-06 | Calendar | Core systems | built | CHR-01, COM-03, CRP-10, FND-04 |
 | 41 | CRP-11 | Access groups | Core systems | built | CRP-01 |
 | 42 | CRP-12 | Corporation standings and contacts | Core systems | built | CRP-03, CHR-09 |
 | 43 | FLT-01 | Fleet membership | Core systems | built | CHR-02 |
-| 44 | FLT-03 | Fleet finder | Core systems | built | FLT-01 |
+| 44 | FLT-03 | Fleet finder | Core systems | partly built | FLT-01 |
 | 45 | FLT-04 | Fleet administration | Core systems | built | FLT-01 |
 | 46 | FW-01 | Enlistment | Core systems | built | CHR-08, CRP-10, CRP-12 |
-| 47 | CHR-03 | Character sheet and info | Core systems | built | CHR-01, CRP-02, FW-01 |
+| 47 | CHR-03 | Character sheet and info | Core systems | partly built | CHR-01, CRP-02, FW-01 |
 | 48 | GM-01 | Slash command framework | Core systems | built | COM-01 |
 | 49 | GM-02 | Petitions and reports | Core systems | built | CHR-01 |
-| 50 | GM-04 | Debug and QA services | Core systems | built | FND-02 |
+| 50 | GM-04 | Debug and QA services | Core systems | partly built | FND-02 |
 | 51 | INV-01 | Item moves and stacks | Core systems | built | FND-07 |
-| 52 | CRP-05 | Corporation hangars | Core systems | built | CRP-03, INV-01 |
-| 53 | INV-02 | Containers | Core systems | built | INV-01 |
-| 54 | INV-03 | Repackaging | Core systems | built | INV-01, INV-02 |
+| 52 | CRP-05 | Corporation hangars | Core systems | partly built | CRP-03, INV-01 |
+| 53 | INV-02 | Containers | Core systems | partly built | INV-01 |
+| 54 | INV-03 | Repackaging | Core systems | partly built | INV-01, INV-02 |
 | 55 | INV-05 | Item locking | Core systems | built | INV-01, CRP-05, CRP-07 |
-| 56 | INV-07 | Trashing items | Core systems | built | INV-01, INV-02, INV-05 |
+| 56 | INV-07 | Trashing items | Core systems | partly built | INV-01, INV-02, INV-05 |
 | 57 | NAV-01 | Star map data | Core systems | built | FND-07 |
 | 58 | NAV-03 | Map statistics | Core systems | built | NAV-01 |
 | 59 | NAV-06 | Overview presets | Core systems | built | CHR-01 |
-| 60 | NAV-07 | Search | Core systems | built | FND-07 |
-| 61 | RWD-06 | Loyalty points and LP stores | Core systems | built | CHR-13, INV-01 |
-| 62 | SHP-01 | Active ship and boarding | Core systems | built | INV-01 |
+| 60 | NAV-07 | Search | Core systems | partly built | FND-07 |
+| 61 | RWD-06 | Loyalty points and LP stores | Core systems | partly built | CHR-13, INV-01 |
+| 62 | SHP-01 | Active ship and boarding | Core systems | partly built | INV-01 |
 | 63 | SHP-02 | Dogma evaluator | Core systems | built | FND-07 |
-| 64 | CLN-03 | Implants | Core systems | built | CHR-01, SHP-02 |
-| 65 | CLN-02 | Jump clones | Core systems | built | CLN-01, CLN-03 |
-| 66 | CLN-04 | Boosters | Core systems | built | CLN-03 |
+| 64 | CLN-03 | Implants | Core systems | partly built | CHR-01, SHP-02 |
+| 65 | CLN-02 | Jump clones | Core systems | partly built | CLN-01, CLN-03 |
+| 66 | CLN-04 | Boosters | Core systems | partly built | CLN-03 |
 | 67 | CLN-05 | Capsule death and clone wake-up | Core systems | built | CLN-01, CLN-03, CLN-04, SHP-01, CLN-02 |
-| 68 | INV-06 | Mutated items | Core systems | built | INV-01, SHP-02 |
+| 68 | INV-06 | Mutated items | Core systems | partly built | INV-01, SHP-02 |
 | 69 | SHP-03 | Docked fitting | Core systems | built | SHP-01, SHP-02 |
 | 70 | SHP-04 | Saved fittings | Core systems | built | SHP-03, CRP-03, CRP-10 |
 | 71 | SHP-05 | Module grouping | Core systems | built | SHP-03 |
 | 72 | SHP-10 | Repair | Core systems | built | SHP-01, CHR-13 |
-| 73 | SHP-13 | Ship SKINs | Core systems | built | SHP-01, FND-06 |
-| 74 | SHP-14 | SKINR | Core systems | built | SHP-13, FND-09, FND-06 |
+| 73 | SHP-13 | Ship SKINs | Core systems | partly built | SHP-01, FND-06 |
+| 74 | SHP-14 | SKINR | Core systems | partly built | SHP-13, FND-09, FND-06 |
 | 75 | SKL-01 | Skill queue editing | Core systems | built | CHR-01 |
 | 76 | SKL-02 | Training and skill points | Core systems | built | SKL-01, CLN-03 |
 | 77 | SKL-03 | Skill books | Core systems | built | SKL-01, CHR-13 |
-| 78 | SKL-04 | Alpha training cap | Core systems | built | SKL-02, ACC-03 |
+| 78 | SKL-04 | Alpha training cap | Core systems | partly built | SKL-02, ACC-03 |
 | 79 | SKL-05 | Free skill points | Core systems | built | SKL-01, SKL-02, SKL-04 |
 | 80 | SKL-06 | Skill injectors and extractors | Core systems | built | SKL-02, SKL-04 |
 | 81 | SKL-07 | Multi-character training | Core systems | built | SKL-02, ACC-03 |
-| 82 | SKL-08 | Expert systems | Core systems | built | SKL-02, SKL-04, FND-09 |
+| 82 | SKL-08 | Expert systems | Core systems | partly built | SKL-02, SKL-04, FND-09 |
 | 83 | SKL-09 | Skill plans and certificates | Core systems | built | SKL-01, FND-06 |
 | 84 | SKL-10 | Skill history | Core systems | built | SKL-02 |
 | 85 | SPC-01 | Scenes and the ballpark | Core systems | built | FND-08, FND-09 |
-| 86 | CMB-01 | Targeting | Core systems | built | SPC-01, SHP-02 |
+| 86 | CMB-01 | Targeting | Core systems | partly built | SPC-01, SHP-02 |
 | 87 | CMB-07 | Electronic warfare | Core systems | built | CMB-01 |
-| 88 | CMB-08 | Capacitor warfare | Core systems | built | CMB-01 |
-| 89 | CMB-09 | Remote assistance | Core systems | built | CMB-01 |
-| 90 | NAV-04 | Personal bookmarks | Core systems | built | SPC-01 |
+| 88 | CMB-08 | Capacitor warfare | Core systems | partly built | CMB-01 |
+| 89 | CMB-09 | Remote assistance | Core systems | partly built | CMB-01 |
+| 90 | NAV-04 | Personal bookmarks | Core systems | partly built | SPC-01 |
 | 91 | NAV-05 | Shared bookmark folders | Core systems | built | NAV-04, CRP-11 |
 | 92 | NPC-01 | NPC spawning | Core systems | partly built | SPC-01 |
 | 93 | EXP-01 | Dungeons | Core systems | partly built | SPC-01, NPC-01 |
@@ -165,7 +165,7 @@ feature marked built still has its proof to run.
 | 101 | CMB-03 | Missiles | Core systems | built | CMB-01, SHP-06 |
 | 102 | CMB-05 | Drones | Core systems | built | SHP-06, CMB-01 |
 | 103 | CMB-10 | Command bursts | Core systems | built | SHP-06, FLT-01 |
-| 104 | CMB-15 | Breacher pods | Core systems | built | CMB-03 |
+| 104 | CMB-15 | Breacher pods | Core systems | partly built | CMB-03 |
 | 105 | NPC-02 | NPC behaviour | Core systems | partly built | NPC-01, CMB-02 |
 | 106 | CHR-07 | Security status | Core systems | built | CHR-01, NPC-02 |
 | 107 | LAW-01 | Crimewatch flags and timers | Core systems | built | CMB-01, CHR-07 |
@@ -184,7 +184,7 @@ feature marked built still has its proof to run.
 | 120 | FLT-02 | Fleet warp and broadcasts | Core systems | built | FLT-01, SPC-04 |
 | 121 | SPC-05 | Stargate jumps | Core systems | built | SPC-04 |
 | 122 | SPC-06 | Grids and visibility | Core systems | built | SPC-01 |
-| 123 | CMB-13 | Cloaking | Core systems | built | SPC-06 |
+| 123 | CMB-13 | Cloaking | Core systems | partly built | SPC-06 |
 | 124 | SPC-07 | Time dilation | Core systems | built | SPC-01, FND-09 |
 | 125 | SPC-08 | Celestials | Core systems | built | SPC-01 |
 | 126 | SPC-09 | Capital jump drives | Core systems | built | SPC-05, CMB-01, FLT-01 |
@@ -199,28 +199,28 @@ feature marked built still has its proof to run.
 | 135 | SHP-15 | Ship kill counter | Core systems | built | SHP-01, INV-03, LAW-05 |
 | 136 | SPC-11 | Deployables | Core systems | built | SPC-01, INV-02, SPC-09 |
 | 137 | SPC-12 | Shipcasters | Core systems | partly built | SPC-05, SPC-08, FND-09, FW-01, FW-03, FW-05, RWD-06 |
-| 138 | SPC-13 | Restricted stargates | Core systems | built | SPC-05 |
-| 139 | STN-01 | Station services and info | Core systems | built | CHR-02 |
+| 138 | SPC-13 | Restricted stargates | Core systems | partly built | SPC-05 |
+| 139 | STN-01 | Station services and info | Core systems | partly built | CHR-02 |
 | 140 | STN-02 | Station guests | Core systems | built | STN-01 |
 | 141 | STN-03 | Station taxes by standing | Core systems | built | STN-01, CHR-08 |
-| 142 | MKT-01 | Market orders | Core systems | built | CHR-13, INV-01, STN-03 |
+| 142 | MKT-01 | Market orders | Core systems | partly built | CHR-13, INV-01, STN-03 |
 | 143 | MKT-02 | Market history and prices | Core systems | built | MKT-01 |
 | 144 | INV-04 | Asset browser | Core systems | built | INV-01, MKT-02 |
 | 145 | STR-01 | Deployment and anchoring | Core systems | partly built | SPC-01, CRP-01, CRP-03 |
-| 146 | SOV-01 | Sovereignty hubs and claims | Core systems | built | STR-01, CRP-10, CRP-11, FND-06 |
-| 147 | SOV-02 | Hub upgrades | Core systems | built | SOV-01, FND-06 |
-| 148 | STR-02 | Docking and tethering | Core systems | built | STR-01, SPC-02, CRP-11 |
-| 149 | STR-03 | Service modules and fuel | Core systems | built | STR-01, SHP-03 |
+| 146 | SOV-01 | Sovereignty hubs and claims | Core systems | partly built | STR-01, CRP-10, CRP-11, FND-06 |
+| 147 | SOV-02 | Hub upgrades | Core systems | partly built | SOV-01, FND-06 |
+| 148 | STR-02 | Docking and tethering | Core systems | partly built | STR-01, SPC-02, CRP-11 |
+| 149 | STR-03 | Service modules and fuel | Core systems | partly built | STR-01, SHP-03 |
 | 150 | STR-04 | Access profiles and settings | Core systems | built | STR-02, STR-03, CRP-11 |
 | 151 | SHP-08 | Tactical modes | Core systems | built | SHP-01, SHP-02, SHP-06, STR-02, STR-04 |
 | 152 | SHP-11 | Insurance | Core systems | built | SHP-01, CHR-13, INV-03, MKT-02, FND-09, LAW-03, CMB-04, CRP-04, CRP-05, STR-04 |
 | 153 | SHP-12 | Self-destruct and eject | Core systems | built | SHP-01, FND-09, LAW-05, LAW-01, SHP-11, CLN-05, CMB-04 |
 | 154 | STR-08 | Jump bridges | Core systems | partly built | STR-03, SPC-05, STR-04, SOV-01, SOV-02 |
 | 155 | NAV-02 | Route planning and autopilot | Core systems | partly built | NAV-01, SPC-05, NAV-03, SPC-04, SPC-13, STR-08 |
-| 156 | CRP-06 | Offices | Economy and territory | built | CRP-05, FND-09 |
+| 156 | CRP-06 | Offices | Economy and territory | partly built | CRP-05, FND-09 |
 | 157 | CRP-08 | Bills | Economy and territory | built | CRP-04, FND-09 |
-| 158 | CRP-09 | Corporation projects | Economy and territory | built | CRP-04, FND-06 |
-| 159 | CRP-13 | Member tracking and audit | Economy and territory | built | CRP-03 |
+| 158 | CRP-09 | Corporation projects | Economy and territory | partly built | CRP-04, FND-06 |
+| 159 | CRP-13 | Member tracking and audit | Economy and territory | partly built | CRP-03 |
 | 160 | IND-01 | Blueprints | Economy and territory | built | INV-01 |
 | 161 | IND-02 | Facilities and cost indices | Economy and territory | built | NAV-01, STR-03, MKT-02, STN-03, STR-04, IND-01, CRP-05, FND-09 |
 | 162 | IND-03 | Manufacturing | Economy and territory | built | IND-01, IND-02, INV-01, FND-09, CRP-04, CRP-05, CHR-13, SKL-02, CLN-03, SHP-02, MKT-02 |
@@ -233,9 +233,9 @@ feature marked built still has its proof to run.
 | 169 | MIN-06 | Compression | Economy and territory | built | MIN-01, FLT-01, CRP-05, STR-03, STR-04 |
 | 170 | MIN-07 | Reprocessing | Economy and territory | partly built | INV-01, STN-03, MKT-02, CRP-05, STR-03, STR-04, SHP-02, SKL-02, CLN-03, CHR-08, CHR-13, FND-07, CRP-04 |
 | 171 | MKT-03 | Direct trade | Economy and territory | built | INV-01, CHR-13 |
-| 172 | MKT-04 | Item exchange contracts | Economy and territory | built | INV-05, CHR-13 |
+| 172 | MKT-04 | Item exchange contracts | Economy and territory | partly built | INV-05, CHR-13 |
 | 173 | MKT-05 | Auction contracts | Economy and territory | built | MKT-04, FND-09 |
-| 174 | MKT-06 | Courier contracts | Economy and territory | built | MKT-04 |
+| 174 | MKT-06 | Courier contracts | Economy and territory | partly built | MKT-04 |
 | 175 | PI-01 | Colonies | Economy and territory | built | SPC-08 |
 | 176 | PI-02 | Resource scanning | Economy and territory | built | PI-01 |
 | 177 | PI-03 | Extraction | Economy and territory | built | PI-02 |
@@ -264,7 +264,7 @@ feature marked built still has its proof to run.
 | 200 | WAR-02 | Allies and mutual wars | Economy and territory | not started | WAR-01 |
 | 201 | WAR-03 | War negotiation and peace | Economy and territory | not started | WAR-01 |
 | 202 | WAR-04 | War reports | Economy and territory | not started | WAR-01, LAW-05 |
-| 203 | AGT-01 | Agent conversations | PvE content and events | built | CHR-08 |
+| 203 | AGT-01 | Agent conversations | PvE content and events | partly built | CHR-08 |
 | 204 | AGT-02 | Mission offers | PvE content and events | not started | AGT-01, CHR-08 |
 | 205 | AGT-03 | Mission content | PvE content and events | not started | AGT-02, EXP-01 |
 | 206 | AGT-04 | Mission rewards | PvE content and events | not started | AGT-03, RWD-06 |
@@ -276,7 +276,7 @@ feature marked built still has its proof to run.
 | 212 | EVT-02 | World events and tales | PvE content and events | not started | EXP-01 |
 | 213 | EVT-03 | Homefront operations | PvE content and events | not started | EXP-01 |
 | 214 | EVT-04 | Resource wars | PvE content and events | not started | EXP-01, RWD-06 |
-| 215 | EVT-06 | HyperNet raffles | PvE content and events | partly built | INV-05, CHR-13 |
+| 215 | EVT-06 | HyperNet raffles | PvE content and events | built | INV-05, CHR-13 |
 | 216 | EVT-07 | Freelance projects | PvE content and events | partly built | CRP-09, CRP-06, CRP-11, STR-04, SKL-02, INV-01, FND-06, COM-03 |
 | 217 | EVT-09 | Tournaments | PvE content and events | built | SPC-01 |
 | 218 | EXP-02 | Anomalies and signatures | PvE content and events | partly built | EXP-01, MIN-02, NAV-02 |
@@ -296,9 +296,9 @@ feature marked built still has its proof to run.
 | 232 | EVT-08 | Project Discovery | PvE content and events | partly built | RWD-05, ACC-03, CHR-13, SKL-02, SKL-07 |
 | 233 | RWD-01 | Login campaigns | PvE content and events | built | RWD-05, ACC-03, ACC-01, FND-06 |
 | 234 | RWD-02 | Daily goals and EverMarks | PvE content and events | built | RWD-05, RWD-06, FND-06, ACC-03, SPC-05 |
-| 235 | RWD-03 | Achievements and milestones | PvE content and events | partly built | RWD-05, FND-06, CHR-11, ACC-03, NAV-04 |
-| 236 | RWD-04 | Career program | PvE content and events | partly built | RWD-03, RWD-05 |
-| 237 | RWD-07 | PLEX vault | PvE content and events | built | INV-01, FND-06 |
+| 235 | RWD-03 | Achievements and milestones | PvE content and events | built | RWD-05, FND-06, CHR-11, ACC-03, NAV-04 |
+| 236 | RWD-04 | Career program | PvE content and events | built | RWD-03, RWD-05 |
+| 237 | RWD-07 | PLEX vault | PvE content and events | partly built | INV-01, FND-06 |
 | 238 | RWD-08 | New Eden Store | PvE content and events | built | RWD-07, RWD-05, FND-06, ACC-03 |
 <!-- feature-queue:end -->
 
