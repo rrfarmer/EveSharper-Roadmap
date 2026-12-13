@@ -146,7 +146,7 @@ feature marked built still has its proof to run.
 | 82 | SKL-08 | Expert systems | Core systems | built | SKL-02, SKL-04, FND-09 |
 | 83 | SKL-09 | Skill plans and certificates | Core systems | built | SKL-01, FND-06 |
 | 84 | SKL-10 | Skill history | Core systems | built | SKL-02 |
-| 85 | SPC-01 | Scenes and the ballpark | Core systems | partly built | FND-08, FND-09 |
+| 85 | SPC-01 | Scenes and the ballpark | Core systems | built | FND-08, FND-09 |
 | 86 | CMB-01 | Targeting | Core systems | built | SPC-01, SHP-02 |
 | 87 | CMB-07 | Electronic warfare | Core systems | built | CMB-01 |
 | 88 | CMB-08 | Capacitor warfare | Core systems | built | CMB-01 |
@@ -163,7 +163,7 @@ feature marked built still has its proof to run.
 | 99 | SHP-06 | Module activation and cycles | Core systems | built | SHP-03, SHP-05, SPC-01 |
 | 100 | CMB-02 | Turrets | Core systems | built | CMB-01, SHP-06 |
 | 101 | CMB-03 | Missiles | Core systems | built | CMB-01, SHP-06 |
-| 102 | CMB-05 | Drones | Core systems | partly built | SHP-06, CMB-01 |
+| 102 | CMB-05 | Drones | Core systems | built | SHP-06, CMB-01 |
 | 103 | CMB-10 | Command bursts | Core systems | partly built | SHP-06, FLT-01 |
 | 104 | CMB-15 | Breacher pods | Core systems | built | CMB-03 |
 | 105 | NPC-02 | NPC behaviour | Core systems | partly built | NPC-01, CMB-02 |
@@ -180,7 +180,7 @@ feature marked built still has its proof to run.
 | 116 | SPC-03 | Piloting | Core systems | built | SPC-01 |
 | 117 | SPC-04 | Warp | Core systems | built | SPC-03 |
 | 118 | CMB-12 | Interdiction | Core systems | partly built | SPC-04, FW-05 |
-| 119 | CMB-14 | Siege, triage and bastion modes | Core systems | partly built | SHP-06, LAW-01, SPC-04 |
+| 119 | CMB-14 | Siege, triage and bastion modes | Core systems | built | SHP-06, LAW-01, SPC-04 |
 | 120 | FLT-02 | Fleet warp and broadcasts | Core systems | built | FLT-01, SPC-04 |
 | 121 | SPC-05 | Stargate jumps | Core systems | built | SPC-04 |
 | 122 | SPC-06 | Grids and visibility | Core systems | built | SPC-01 |
