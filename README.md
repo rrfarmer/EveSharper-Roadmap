@@ -52,7 +52,7 @@ flowchart LR
 | Economy and territory | Mining, industry, market, planets, corporations, structures, sovereignty, wars | Planned; corporations are built and some other pieces already work |
 | PvE content and events | Missions, exploration, wormholes, Abyssal, events, rewards | Planned |
 | Player portal | Blazor account pages for game logins and passwords, with Razor Pages for sign-in, registration and sign-out | Implemented. Browser acceptance pending. |
-| Character transfer | Operator web page for offline account transfers and public transfer dates | Partly built. Browser and Gridcheck acceptance coverage is pending. |
+| ACC-06 Character transfer | Operator web page for offline account transfers and public transfer dates | Partly built. Browser and Gridcheck coverage is registered. Verification and other timing cases are pending. |
 | In-game operator tools | Give items or ISK, set skills, teleport and spawn ships | Planned |
 | Wishlist | Load harness, mods and bots | Wishlist |
 
