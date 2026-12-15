@@ -240,7 +240,7 @@ feature marked built still has its proof to run.
 | 174 | MKT-04 | Item exchange contracts | Economy and territory | partly built | INV-05, CHR-13 |
 | 175 | MKT-05 | Auction contracts | Economy and territory | built | MKT-04, FND-09 |
 | 176 | MKT-06 | Courier contracts | Economy and territory | partly built | MKT-04 |
-| 177 | MKT-07 | Market seeding | Economy and territory | not started | MKT-01, MKT-02, FND-07, INV-01, IND-01 |
+| 177 | MKT-07 | Market seeding | Economy and territory | partly built | MKT-01, MKT-02, FND-07, INV-01, IND-01 |
 | 178 | PI-01 | Colonies | Economy and territory | built | SPC-08 |
 | 179 | PI-02 | Resource scanning | Economy and territory | built | PI-01 |
 | 180 | PI-03 | Extraction | Economy and territory | built | PI-02 |
