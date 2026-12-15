@@ -224,7 +224,7 @@ feature marked built still has its proof to run.
 | 158 | CRP-06 | Offices | Economy and territory | partly built | CRP-05, FND-09 |
 | 159 | CRP-08 | Bills | Economy and territory | built | CRP-04, FND-09 |
 | 160 | CRP-09 | Corporation projects | Economy and territory | partly built | CRP-04, FND-06 |
-| 161 | CRP-13 | Member tracking and audit | Economy and territory | partly built | CRP-03 |
+| 161 | CRP-13 | Member tracking and audit | Economy and territory | partly built | CRP-03, LAW-05 |
 | 162 | IND-01 | Blueprints | Economy and territory | built | INV-01 |
 | 163 | IND-02 | Facilities and cost indices | Economy and territory | built | NAV-01, STR-03, MKT-02, STN-03, STR-04, IND-01, CRP-05, FND-09 |
 | 164 | IND-03 | Manufacturing | Economy and territory | built | IND-01, IND-02, INV-01, FND-09, CRP-04, CRP-05, CHR-13, SKL-02, CLN-03, SHP-02, MKT-02 |
