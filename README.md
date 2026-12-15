@@ -101,7 +101,7 @@ feature marked built still has its proof to run.
 | 35 | CLN-02 | Jump clones | Core systems | partly built | CLN-01, CLN-03 |
 | 36 | CLN-04 | Boosters | Core systems | partly built | CLN-03 |
 | 37 | COM-02 | Chat moderation | Core systems | partly built | COM-01, FND-11 |
-| 38 | COM-03 | Mail | Core systems | built | CHR-01, FND-11 |
+| 38 | COM-03 | Mail | Core systems | partly built | CHR-01, FND-11 |
 | 39 | COM-04 | Mailing lists | Core systems | built | COM-03, FND-11, FND-04 |
 | 40 | COM-05 | Player notifications | Core systems | built | FND-04 |
 | 41 | CHR-09 | Contacts | Core systems | built | CHR-01, COM-05 |
