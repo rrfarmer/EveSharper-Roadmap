@@ -106,7 +106,7 @@ feature marked built still has its proof to run.
 | 40 | COM-05 | Player notifications | Core systems | built | FND-04 |
 | 41 | CHR-09 | Contacts | Core systems | built | CHR-01, COM-05 |
 | 42 | CHR-12 | Online status | Core systems | built | CHR-02, CHR-09, FND-06 |
-| 43 | CRP-01 | Corporation founding and info | Core systems | built | CHR-13 |
+| 43 | CRP-01 | Corporation founding and info | Core systems | partly built | CHR-13 |
 | 44 | CRP-02 | Membership and recruitment | Core systems | built | CRP-01 |
 | 45 | CRP-03 | Roles and titles | Core systems | built | CRP-02 |
 | 46 | CRP-04 | Corporation wallets | Core systems | built | CRP-03 |
