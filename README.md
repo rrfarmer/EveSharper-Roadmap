@@ -71,7 +71,7 @@ feature marked built still has its proof to run.
 | 3 | FND-03 | RPC errors | Foundation | built | FND-01 |
 | 4 | FND-04 | Notification routing | Foundation | built | FND-02 |
 | 5 | FND-05 | HTTP proxy, CDN and images | Foundation | built |  |
-| 6 | FND-06 | Public gateway | Foundation | partly built | FND-05 |
+| 6 | FND-06 | Public gateway | Foundation | verified | FND-05 |
 | 7 | ACC-01 | Login and handshake | Foundation | built | FND-02, FND-06 |
 | 8 | ACC-02 | Account roster | Foundation | built | ACC-01 |
 | 9 | ACC-04 | Account settings | Foundation | built | ACC-01 |
@@ -82,7 +82,7 @@ feature marked built still has its proof to run.
 | 14 | FND-07 | Game store and static data | Foundation | built |  |
 | 15 | FND-08 | Owners, queues and transactions | Foundation | built | FND-07 |
 | 16 | ACC-05 | Account registration and passwords | Foundation | built | FND-07, FND-08, ACC-01, ACC-02 |
-| 17 | FND-09 | Time and durable jobs | Foundation | partly built | FND-08 |
+| 17 | FND-09 | Time and durable jobs | Foundation | verified | FND-08 |
 | 18 | ACC-03 | Clone state and licenses | Foundation | built | ACC-01, FND-06, FND-09 |
 | 19 | CHR-14 | Character deletion and biomass | Foundation | partly built | CHR-01, CHR-02, CHR-13, FND-09 |
 | 20 | FND-10 | Client telemetry stubs | Foundation | built | FND-02 |
@@ -153,7 +153,7 @@ feature marked built still has its proof to run.
 | 85 | SKL-09 | Skill plans and certificates | Core systems | built | SKL-01, FND-06 |
 | 86 | SKL-10 | Skill history | Core systems | built | SKL-02 |
 | 87 | SPC-01 | Scenes and the ballpark | Core systems | built | FND-08, FND-09 |
-| 88 | CMB-01 | Targeting | Core systems | built | SPC-01, SHP-02 |
+| 88 | CMB-01 | Targeting | Core systems | verified | SPC-01, SHP-02 |
 | 89 | CMB-07 | Electronic warfare | Core systems | built | CMB-01 |
 | 90 | CMB-08 | Capacitor warfare | Core systems | partly built | CMB-01 |
 | 91 | CMB-09 | Remote assistance | Core systems | partly built | CMB-01 |
