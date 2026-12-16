@@ -77,7 +77,7 @@ feature marked built still has its proof to run.
 | 9 | ACC-04 | Account settings | Foundation | built | ACC-01 |
 | 10 | CHR-01 | Character creation | Foundation | verified | ACC-02 |
 | 11 | CHR-02 | Character selection and docked entry | Foundation | built | CHR-01 |
-| 12 | CHR-13 | Personal wallet | Foundation | built | CHR-01 |
+| 12 | CHR-13 | Personal wallet | Foundation | verified | CHR-01 |
 | 13 | COM-01 | Chat channels | Foundation | partly built | ACC-01, FND-06 |
 | 14 | FND-07 | Game store and static data | Foundation | built |  |
 | 15 | FND-08 | Owners, queues and transactions | Foundation | built | FND-07 |
@@ -106,7 +106,7 @@ feature marked built still has its proof to run.
 | 38 | COM-03 | Mail | Core systems | partly built | CHR-01, FND-11 |
 | 39 | COM-04 | Mailing lists | Core systems | built | COM-03, FND-11, FND-04 |
 | 40 | COM-05 | Player notifications | Core systems | built | FND-04 |
-| 41 | CHR-09 | Contacts | Core systems | built | CHR-01, COM-05 |
+| 41 | CHR-09 | Contacts | Core systems | verified | CHR-01, COM-05 |
 | 42 | CHR-12 | Online status | Core systems | built | CHR-02, CHR-09, FND-06 |
 | 43 | CRP-01 | Corporation founding and info | Core systems | partly built | CHR-13 |
 | 44 | CRP-02 | Membership and recruitment | Core systems | built | CRP-01 |
