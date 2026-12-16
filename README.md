@@ -142,7 +142,7 @@ feature marked built still has its proof to run.
 | 74 | SHP-03 | Docked fitting | Core systems | built | SHP-01, SHP-02 |
 | 75 | SHP-04 | Saved fittings | Core systems | built | SHP-03, CRP-03, CRP-10 |
 | 76 | SHP-05 | Module grouping | Core systems | built | SHP-03 |
-| 77 | SHP-10 | Repair | Core systems | built | SHP-01, CHR-13 |
+| 77 | SHP-10 | Repair | Core systems | verified | SHP-01, CHR-13 |
 | 78 | SHP-13 | Ship SKINs | Core systems | partly built | SHP-01, FND-06 |
 | 79 | SHP-14 | SKINR | Core systems | partly built | SHP-13, FND-09, FND-06 |
 | 80 | SKL-03 | Skill books | Core systems | built | SKL-01, CHR-13 |
@@ -168,7 +168,7 @@ feature marked built still has its proof to run.
 | 100 | NPC-05 | Ambient NPCs | Core systems | partly built | NPC-01 |
 | 101 | SHP-06 | Module activation and cycles | Core systems | built | SHP-03, SHP-05, SPC-01 |
 | 102 | CMB-02 | Turrets | Core systems | verified | CMB-01, SHP-06 |
-| 103 | CMB-03 | Missiles | Core systems | built | CMB-01, SHP-06 |
+| 103 | CMB-03 | Missiles | Core systems | verified | CMB-01, SHP-06 |
 | 104 | CMB-05 | Drones | Core systems | built | SHP-06, CMB-01 |
 | 105 | CMB-10 | Command bursts | Core systems | built | SHP-06, FLT-01 |
 | 106 | CMB-15 | Breacher pods | Core systems | partly built | CMB-03 |
@@ -180,7 +180,7 @@ feature marked built still has its proof to run.
 | 112 | LAW-04 | Faction police | Core systems | partly built | CHR-07, NPC-02 |
 | 113 | LAW-08 | Customs inspection | Core systems | partly built | LAW-01, NPC-02, FND-04, CHR-08, CHR-13, INV-01, INV-02 |
 | 114 | NPC-03 | Faction behaviours | Core systems | partly built | NPC-02, CHR-08 |
-| 115 | SHP-07 | Overheating | Core systems | built | SHP-06, SHP-02, SHP-10 |
+| 115 | SHP-07 | Overheating | Core systems | verified | SHP-06, SHP-02, SHP-10 |
 | 116 | SHP-09 | Ship holds and transfers | Core systems | built | SHP-01, SPC-01, FLT-01, CRP-02 |
 | 117 | SPC-02 | Undock and dock | Core systems | built | SPC-01, SHP-01 |
 | 118 | SPC-03 | Piloting | Core systems | built | SPC-01 |
