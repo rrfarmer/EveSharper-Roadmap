@@ -53,6 +53,8 @@ flowchart LR
 | PvE content and events | Missions, exploration, wormholes, Abyssal, events, rewards | Planned |
 | Player portal | Blazor account pages for game logins and passwords, with Razor Pages for sign-in, registration and sign-out | Implemented. Browser acceptance pending. |
 | In-game operator tools | Give items or ISK, set skills, teleport and spawn ships | Planned |
+| Public gateway | Signed login, subscriptions and account or character reads | Signed login and recurring subscription reads pass over TLS in the native client. Account and character reads across a native character switch, plus HTTPS reads for titles, achievements and map tags, remain to verify. |
+| Overheating and paste repair | Rack heat and module repair | Native Play verified heat across a gate handoff, and paste repair and heat cooldown at normal and half speed. Grouped burnout parity remains open. |
 | Wishlist | Load harness, mods and bots | Wishlist |
 
 ## Feature build order
@@ -165,7 +167,7 @@ feature marked built still has its proof to run.
 | 99 | GM-03 | Dungeon editor | Core systems | not started | EXP-01 |
 | 100 | NPC-05 | Ambient NPCs | Core systems | partly built | NPC-01 |
 | 101 | SHP-06 | Module activation and cycles | Core systems | built | SHP-03, SHP-05, SPC-01 |
-| 102 | CMB-02 | Turrets | Core systems | built | CMB-01, SHP-06 |
+| 102 | CMB-02 | Turrets | Core systems | verified | CMB-01, SHP-06 |
 | 103 | CMB-03 | Missiles | Core systems | built | CMB-01, SHP-06 |
 | 104 | CMB-05 | Drones | Core systems | built | SHP-06, CMB-01 |
 | 105 | CMB-10 | Command bursts | Core systems | built | SHP-06, FLT-01 |
@@ -304,7 +306,7 @@ feature marked built still has its proof to run.
 | 238 | RWD-03 | Achievements and milestones | PvE content and events | built | RWD-05, FND-06, CHR-11, ACC-03, NAV-04 |
 | 239 | RWD-04 | Career program | PvE content and events | built | RWD-03, RWD-05 |
 | 240 | RWD-07 | PLEX vault | PvE content and events | partly built | INV-01, FND-06 |
-| 241 | RWD-08 | New Eden Store | PvE content and events | built | RWD-07, RWD-05, FND-06, ACC-03 |
+| 241 | RWD-08 | New Eden Store | PvE content and events | verified | RWD-07, RWD-05, FND-06, ACC-03 |
 <!-- feature-queue:end -->
 
 ## How the architecture fits together
