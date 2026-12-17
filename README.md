@@ -67,7 +67,7 @@ feature marked built still has its proof to run.
 | # | ID | Feature | Group | Status | Needs |
 | --- | --- | --- | --- | --- | --- |
 | 1 | FND-01 | Marshal and Macho transport | Foundation | built |  |
-| 2 | FND-02 | Sessions and bound objects | Foundation | partly built | FND-01 |
+| 2 | FND-02 | Sessions and bound objects | Foundation | built | FND-01 |
 | 3 | FND-03 | RPC errors | Foundation | built | FND-01 |
 | 4 | FND-04 | Notification routing | Foundation | built | FND-02 |
 | 5 | FND-05 | HTTP proxy, CDN and images | Foundation | built |  |
@@ -142,7 +142,7 @@ feature marked built still has its proof to run.
 | 74 | SHP-03 | Docked fitting | Core systems | built | SHP-01, SHP-02 |
 | 75 | SHP-04 | Saved fittings | Core systems | built | SHP-03, CRP-03, CRP-10 |
 | 76 | SHP-05 | Module grouping | Core systems | built | SHP-03 |
-| 77 | SHP-10 | Repair | Core systems | built | SHP-01, CHR-13 |
+| 77 | SHP-10 | Repair | Core systems | verified | SHP-01, CHR-13 |
 | 78 | SHP-13 | Ship SKINs | Core systems | partly built | SHP-01, FND-06 |
 | 79 | SHP-14 | SKINR | Core systems | partly built | SHP-13, FND-09, FND-06 |
 | 80 | SKL-03 | Skill books | Core systems | built | SKL-01, CHR-13 |
@@ -168,7 +168,7 @@ feature marked built still has its proof to run.
 | 100 | NPC-05 | Ambient NPCs | Core systems | partly built | NPC-01 |
 | 101 | SHP-06 | Module activation and cycles | Core systems | built | SHP-03, SHP-05, SPC-01 |
 | 102 | CMB-02 | Turrets | Core systems | verified | CMB-01, SHP-06 |
-| 103 | CMB-03 | Missiles | Core systems | built | CMB-01, SHP-06 |
+| 103 | CMB-03 | Missiles | Core systems | verified | CMB-01, SHP-06 |
 | 104 | CMB-05 | Drones | Core systems | built | SHP-06, CMB-01 |
 | 105 | CMB-10 | Command bursts | Core systems | built | SHP-06, FLT-01 |
 | 106 | CMB-15 | Breacher pods | Core systems | partly built | CMB-03 |
@@ -180,7 +180,7 @@ feature marked built still has its proof to run.
 | 112 | LAW-04 | Faction police | Core systems | partly built | CHR-07, NPC-02 |
 | 113 | LAW-08 | Customs inspection | Core systems | partly built | LAW-01, NPC-02, FND-04, CHR-08, CHR-13, INV-01, INV-02 |
 | 114 | NPC-03 | Faction behaviours | Core systems | partly built | NPC-02, CHR-08 |
-| 115 | SHP-07 | Overheating | Core systems | built | SHP-06, SHP-02, SHP-10 |
+| 115 | SHP-07 | Overheating | Core systems | verified | SHP-06, SHP-02, SHP-10 |
 | 116 | SHP-09 | Ship holds and transfers | Core systems | built | SHP-01, SPC-01, FLT-01, CRP-02 |
 | 117 | SPC-02 | Undock and dock | Core systems | built | SPC-01, SHP-01 |
 | 118 | SPC-03 | Piloting | Core systems | built | SPC-01 |
@@ -233,7 +233,7 @@ feature marked built still has its proof to run.
 | 165 | IND-04 | Research and copying | Economy and territory | built | IND-03, IND-01, IND-02, INV-05 |
 | 166 | IND-05 | Invention | Economy and territory | built | IND-04, IND-01, IND-02, IND-03 |
 | 167 | IND-06 | Reactions | Economy and territory | built | IND-03, STR-03, IND-01, IND-02 |
-| 168 | MIN-01 | Mining cycles | Economy and territory | built | SHP-06, SPC-08, SHP-02, INV-01, CMB-10 |
+| 168 | MIN-01 | Mining cycles | Economy and territory | verified | SHP-06, SPC-08, SHP-02, INV-01, CMB-10 |
 | 169 | MIN-02 | Belts and ore sites | Economy and territory | partly built | SPC-08, MIN-01, SPC-04, NAV-01, FND-09, SPC-01 |
 | 170 | MIN-04 | Survey scanning | Economy and territory | built | MIN-02, MIN-01, MKT-02 |
 | 171 | MIN-06 | Compression | Economy and territory | built | MIN-01, FLT-01, CRP-05, STR-03, STR-04 |
