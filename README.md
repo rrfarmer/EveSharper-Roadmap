@@ -263,7 +263,7 @@ feature marked built still has its proof to run.
 | 196 | IND-07 | Job management | Economy and territory | partly built | IND-03, FND-09, IND-04, IND-05, IND-06, STR-03, STR-06 |
 | 197 | STR-11 | Structure paintwork | Economy and territory | built | STR-01, FND-06 |
 | 198 | STR-12 | Structure combat | Economy and territory | partly built | STR-03, CMB-02, STR-04 |
-| 199 | MIN-05 | Moon mining | Economy and territory | partly built | STR-01, MIN-01, STR-03, STR-04, COM-06, STR-12 |
+| 199 | MIN-05 | Moon mining | Economy and territory | built | STR-01, MIN-01, STR-03, STR-04, COM-06, STR-12 |
 | 200 | MIN-03 | Mining ledgers | Economy and territory | built | MIN-01, MIN-05, MKT-02, CRP-03 |
 | 201 | MIN-08 | Moon resources and survey probes | Economy and territory | built | FND-07, FND-09, SPC-08, SHP-06, MIN-05 |
 | 202 | WAR-01 | War declarations | Economy and territory | built | CRP-10, CRP-04, STR-05 |
