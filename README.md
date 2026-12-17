@@ -128,7 +128,7 @@ feature marked built still has its proof to run.
 | 60 | INV-01 | Item moves and stacks | Core systems | built | FND-07 |
 | 61 | CRP-05 | Corporation hangars | Core systems | partly built | CRP-03, INV-01 |
 | 62 | INV-02 | Containers | Core systems | partly built | INV-01 |
-| 63 | INV-03 | Repackaging | Core systems | partly built | INV-01, INV-02 |
+| 63 | INV-03 | Repackaging | Core systems | built | INV-01, INV-02 |
 | 64 | INV-05 | Item locking | Core systems | built | INV-01, CRP-05, CRP-07 |
 | 65 | INV-06 | Mutated items | Core systems | partly built | INV-01, SHP-02 |
 | 66 | INV-07 | Trashing items | Core systems | partly built | INV-01, INV-02, INV-05 |
