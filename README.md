@@ -67,7 +67,7 @@ feature marked built still has its proof to run.
 | # | ID | Feature | Group | Status | Needs |
 | --- | --- | --- | --- | --- | --- |
 | 1 | FND-01 | Marshal and Macho transport | Foundation | built |  |
-| 2 | FND-02 | Sessions and bound objects | Foundation | partly built | FND-01 |
+| 2 | FND-02 | Sessions and bound objects | Foundation | built | FND-01 |
 | 3 | FND-03 | RPC errors | Foundation | built | FND-01 |
 | 4 | FND-04 | Notification routing | Foundation | built | FND-02 |
 | 5 | FND-05 | HTTP proxy, CDN and images | Foundation | built |  |
