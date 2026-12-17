@@ -99,7 +99,7 @@ feature marked built still has its proof to run.
 | 31 | CHR-06 | Attributes and remaps | Core systems | built | CHR-01 |
 | 32 | CHR-08 | Standings | Core systems | built | CHR-01 |
 | 33 | CHR-11 | Character titles | Core systems | built | CHR-01, FND-06 |
-| 34 | CLN-01 | Medical clone and home station | Core systems | partly built | CHR-02 |
+| 34 | CLN-01 | Medical clone and home station | Core systems | built | CHR-02 |
 | 35 | CLN-02 | Jump clones | Core systems | partly built | CLN-01, CLN-03 |
 | 36 | CLN-04 | Boosters | Core systems | partly built | CLN-03 |
 | 37 | COM-02 | Chat moderation | Core systems | built | COM-01, FND-11 |
@@ -209,7 +209,7 @@ feature marked built still has its proof to run.
 | 141 | STN-01 | Station services and info | Core systems | partly built | CHR-02 |
 | 142 | STN-02 | Station guests | Core systems | built | STN-01 |
 | 143 | STN-03 | Station taxes by standing | Core systems | built | STN-01, CHR-08 |
-| 144 | MKT-01 | Market orders | Core systems | partly built | CHR-13, INV-01, STN-03 |
+| 144 | MKT-01 | Market orders | Core systems | built | CHR-13, INV-01, STN-03 |
 | 145 | MKT-02 | Market history and prices | Core systems | built | MKT-01 |
 | 146 | INV-04 | Asset browser | Core systems | built | INV-01, MKT-02 |
 | 147 | STR-01 | Deployment and anchoring | Core systems | partly built | SPC-01, CRP-01, CRP-03 |
