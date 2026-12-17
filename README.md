@@ -54,7 +54,6 @@ flowchart LR
 | Player portal | Blazor account pages for game logins and passwords, with Razor Pages for sign-in, registration and sign-out | Implemented. Browser acceptance pending. |
 | In-game operator tools | Give items or ISK, set skills, teleport and spawn ships | Planned |
 | Public gateway | Signed login, subscriptions and account or character reads | Signed login and recurring subscription reads pass over TLS in the native client. Account and character reads across a native character switch, plus HTTPS reads for titles, achievements and map tags, remain to verify. |
-| Overheating and paste repair | Rack heat and module repair | Native Play verified heat across a gate handoff, and paste repair and heat cooldown at normal and half speed. Grouped burnout parity remains open. |
 | Wishlist | Load harness, mods and bots | Wishlist |
 
 ## Feature build order
