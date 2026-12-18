@@ -267,9 +267,9 @@ feature marked built still has its proof to run.
 | 200 | MIN-03 | Mining ledgers | Economy and territory | built | MIN-01, MIN-05, MKT-02, CRP-03 |
 | 201 | MIN-08 | Moon resources and survey probes | Economy and territory | built | FND-07, FND-09, SPC-08, SHP-06, MIN-05 |
 | 202 | WAR-01 | War declarations | Economy and territory | built | CRP-10, CRP-04, STR-05 |
-| 203 | WAR-02 | Allies and mutual wars | Economy and territory | not started | WAR-01 |
+| 203 | WAR-02 | Allies and mutual wars | Economy and territory | built | WAR-01 |
 | 204 | WAR-03 | War negotiation and peace | Economy and territory | not started | WAR-01 |
-| 205 | WAR-04 | War reports | Economy and territory | not started | WAR-01, LAW-05 |
+| 205 | WAR-04 | War reports | Economy and territory | built | WAR-01, LAW-05 |
 | 206 | AGT-01 | Agent conversations | PvE content and events | partly built | CHR-08 |
 | 207 | AGT-02 | Mission offers | PvE content and events | not started | AGT-01, CHR-08 |
 | 208 | AGT-03 | Mission content | PvE content and events | not started | AGT-02, EXP-01 |
