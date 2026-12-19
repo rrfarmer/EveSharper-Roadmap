@@ -238,9 +238,9 @@ feature marked built still has its proof to run.
 | 171 | MIN-06 | Compression | Economy and territory | built | MIN-01, FLT-01, CRP-05, STR-03, STR-04 |
 | 172 | MIN-07 | Reprocessing | Economy and territory | partly built | INV-01, STN-03, MKT-02, CRP-05, STR-03, STR-04, SHP-02, SKL-02, CLN-03, CHR-08, CHR-13, FND-07, CRP-04 |
 | 173 | MKT-03 | Direct trade | Economy and territory | built | INV-01, CHR-13 |
-| 174 | MKT-04 | Item exchange contracts | Economy and territory | partly built | INV-05, CHR-13 |
+| 174 | MKT-04 | Item exchange contracts | Economy and territory | built | INV-05, CHR-13 |
 | 175 | MKT-05 | Auction contracts | Economy and territory | built | MKT-04, FND-09 |
-| 176 | MKT-06 | Courier contracts | Economy and territory | partly built | MKT-04 |
+| 176 | MKT-06 | Courier contracts | Economy and territory | built | MKT-04 |
 | 177 | MKT-07 | Market seeding | Economy and territory | built | MKT-01, MKT-02, FND-07, INV-01, IND-01 |
 | 178 | PI-01 | Colonies | Economy and territory | built | SPC-08 |
 | 179 | PI-02 | Resource scanning | Economy and territory | built | PI-01 |
