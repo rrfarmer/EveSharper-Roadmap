@@ -271,9 +271,9 @@ feature marked built still has its proof to run.
 | 204 | WAR-03 | War negotiation and peace | Economy and territory | not started | WAR-01 |
 | 205 | WAR-04 | War reports | Economy and territory | built | WAR-01, LAW-05 |
 | 206 | AGT-01 | Agent conversations | PvE content and events | partly built | CHR-08 |
-| 207 | AGT-02 | Mission offers | PvE content and events | not started | AGT-01, CHR-08 |
-| 208 | AGT-03 | Mission content | PvE content and events | not started | AGT-02, EXP-01 |
-| 209 | AGT-04 | Mission rewards | PvE content and events | not started | AGT-03, RWD-06 |
+| 207 | AGT-02 | Mission offers | PvE content and events | partly built | AGT-01, CHR-08 |
+| 208 | AGT-03 | Mission content | PvE content and events | partly built | AGT-02, EXP-01 |
+| 209 | AGT-04 | Mission rewards | PvE content and events | partly built | AGT-03, RWD-06 |
 | 210 | AGT-05 | Storylines and epic arcs | PvE content and events | not started | AGT-04, CHR-08 |
 | 211 | AGT-06 | Research and locator agents | PvE content and events | partly built | AGT-01, ACC-03, CHR-08, CHR-13, INV-01, COM-03 |
 | 212 | AGT-07 | New player experience | PvE content and events | partly built | AGT-03 |
