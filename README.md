@@ -224,7 +224,7 @@ feature marked built still has its proof to run.
 | 157 | SHP-08 | Tactical modes | Core systems | built | SHP-01, SHP-02, SHP-06, STR-02, STR-04 |
 | 158 | SHP-11 | Insurance | Core systems | built | SHP-01, CHR-13, INV-03, MKT-02, FND-09, LAW-03, CMB-04, CRP-04, CRP-05, STR-04 |
 | 159 | SHP-12 | Self-destruct and eject | Core systems | built | SHP-01, FND-09, LAW-05, LAW-01, SHP-11, CLN-05, CMB-04 |
-| 160 | SHP-16 | Fitting in space | Core systems | not started | SHP-03, SHP-06, SHP-09, POS-02, SPC-11, LAW-01 |
+| 160 | SHP-16 | Fitting in space | Core systems | built | SHP-03, SHP-06, SHP-09, POS-02, SPC-11, LAW-01 |
 | 161 | STR-08 | Jump bridges | Core systems | built | STR-03, SPC-05, STR-04, SOV-01, SOV-02 |
 | 162 | NAV-02 | Route planning and autopilot | Core systems | partly built | NAV-01, SPC-05, NAV-03, SPC-04, SPC-13, STR-08 |
 | 163 | CRP-06 | Offices | Economy and territory | partly built | CRP-05, FND-09 |
