@@ -191,7 +191,7 @@ feature marked built still has its proof to run.
 | 124 | CMB-14 | Siege, triage and bastion modes | Core systems | built | SHP-06, LAW-01, SPC-04 |
 | 125 | FLT-02 | Fleet warp and broadcasts | Core systems | built | FLT-01, SPC-04 |
 | 126 | SPC-05 | Stargate jumps | Core systems | built | SPC-04 |
-| 127 | GM-05 | Operator toolkit | Core systems | not started | GM-01, INV-01, CHR-13, SKL-02, SPC-05 |
+| 127 | GM-05 | Operator toolkit | Core systems | built | GM-01, INV-01, CHR-13, SKL-02, SPC-05 |
 | 128 | SPC-06 | Grids and visibility | Core systems | built | SPC-01 |
 | 129 | CMB-13 | Cloaking | Core systems | partly built | SPC-06 |
 | 130 | SPC-07 | Time dilation | Core systems | built | SPC-01, FND-09 |
