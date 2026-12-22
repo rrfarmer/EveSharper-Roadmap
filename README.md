@@ -289,7 +289,7 @@ feature marked built still has its proof to run.
 | 222 | EVT-07 | Freelance projects | PvE content and events | partly built | CRP-09, CRP-06, CRP-11, STR-04, SKL-02, INV-01, FND-06, COM-03 |
 | 223 | EVT-09 | Tournaments | PvE content and events | built | SPC-01 |
 | 224 | EXP-02 | Anomalies and signatures | PvE content and events | partly built | EXP-01, MIN-02, NAV-02 |
-| 225 | AGT-09 | Agency | PvE content and events | not started | AGT-01, EXP-02, EXP-01 |
+| 225 | AGT-09 | Agency | PvE content and events | partly built | AGT-01, EXP-02, EXP-01 |
 | 226 | EXP-03 | Probe scanning | PvE content and events | partly built | EXP-02, SHP-06 |
 | 227 | EXP-04 | Directional scanner | PvE content and events | built | SPC-06 |
 | 228 | EXP-05 | Hacking | PvE content and events | not started | EXP-02 |
