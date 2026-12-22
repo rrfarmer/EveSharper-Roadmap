@@ -299,7 +299,7 @@ feature marked built still has its proof to run.
 | 232 | EXP-09 | Filament travel | PvE content and events | built | SPC-05 |
 | 233 | EXP-10 | Abyssal deadspace | PvE content and events | not started | EXP-01, NPC-03 |
 | 234 | EXP-11 | PvP filaments | PvE content and events | not started | EXP-09 |
-| 235 | FW-04 | Militia ranks and rewards | PvE content and events | not started | FW-02, RWD-06, CRP-04, CHR-08 |
+| 235 | FW-04 | Militia ranks and rewards | PvE content and events | partly built | FW-01, RWD-06, LAW-05, CHR-08, SHP-11, CRP-04 |
 | 236 | RWD-05 | Reward delivery | PvE content and events | built | INV-01, ACC-03, CHR-13, SKL-07, RWD-06 |
 | 237 | EVT-05 | Seasons and seasonal events | PvE content and events | built | RWD-05, ACC-03, MIN-01 |
 | 238 | EVT-08 | Project Discovery | PvE content and events | built | RWD-05, ACC-03, CHR-13, SKL-02, SKL-07 |
