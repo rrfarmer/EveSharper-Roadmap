@@ -136,7 +136,7 @@ feature marked built still has its proof to run.
 | 69 | NAV-01 | Star map data | Core systems | built | FND-07 |
 | 70 | NAV-03 | Map statistics | Core systems | built | NAV-01 |
 | 71 | NAV-06 | Overview presets | Core systems | built | CHR-01 |
-| 72 | NAV-07 | Search | Core systems | partly built | FND-07 |
+| 72 | NAV-07 | Search | Core systems | built | FND-07 |
 | 73 | RWD-06 | Loyalty points and LP stores | Core systems | partly built | CHR-13, INV-01 |
 | 74 | SHP-01 | Active ship and boarding | Core systems | partly built | INV-01 |
 | 75 | CLN-05 | Capsule death and clone wake-up | Core systems | built | CLN-01, CLN-03, CLN-04, SHP-01, CLN-02 |
@@ -147,7 +147,7 @@ feature marked built still has its proof to run.
 | 80 | SHP-13 | Ship SKINs | Core systems | partly built | SHP-01, FND-06 |
 | 81 | SHP-14 | SKINR | Core systems | partly built | SHP-13, FND-09, FND-06 |
 | 82 | SKL-03 | Skill books | Core systems | built | SKL-01, CHR-13 |
-| 83 | SKL-04 | Alpha training cap | Core systems | partly built | SKL-02, ACC-03 |
+| 83 | SKL-04 | Alpha training cap | Core systems | built | SKL-02, ACC-03 |
 | 84 | SKL-05 | Free skill points | Core systems | built | SKL-01, SKL-02, SKL-04 |
 | 85 | SKL-06 | Skill injectors and extractors | Core systems | partly built | SKL-02, SKL-04 |
 | 86 | SKL-08 | Expert systems | Core systems | partly built | SKL-02, SKL-04, FND-09 |
@@ -158,7 +158,7 @@ feature marked built still has its proof to run.
 | 91 | CMB-07 | Electronic warfare | Core systems | built | CMB-01 |
 | 92 | CMB-08 | Capacitor warfare | Core systems | partly built | CMB-01 |
 | 93 | CMB-09 | Remote assistance | Core systems | partly built | CMB-01 |
-| 94 | NAV-04 | Personal bookmarks | Core systems | partly built | SPC-01 |
+| 94 | NAV-04 | Personal bookmarks | Core systems | built | SPC-01 |
 | 95 | NAV-05 | Shared bookmark folders | Core systems | built | NAV-04, CRP-11 |
 | 96 | NPC-01 | NPC spawning | Core systems | partly built | SPC-01 |
 | 97 | EXP-01 | Dungeons | Core systems | partly built | SPC-01, NPC-01 |
@@ -218,8 +218,8 @@ feature marked built still has its proof to run.
 | 151 | STR-01 | Deployment and anchoring | Core systems | partly built | SPC-01, CRP-01, CRP-03 |
 | 152 | SOV-01 | Sovereignty hubs and claims | Core systems | built | STR-01, CRP-10, CRP-11, FND-06 |
 | 153 | SOV-02 | Hub upgrades | Core systems | partly built | SOV-01, FND-06 |
-| 154 | STR-02 | Docking and tethering | Core systems | partly built | STR-01, SPC-02, CRP-11 |
-| 155 | STR-03 | Service modules and fuel | Core systems | partly built | STR-01, SHP-03 |
+| 154 | STR-02 | Docking and tethering | Core systems | built | STR-01, SPC-02, CRP-11 |
+| 155 | STR-03 | Service modules and fuel | Core systems | built | STR-01, SHP-03 |
 | 156 | STR-04 | Access profiles and settings | Core systems | built | STR-02, STR-03, CRP-11 |
 | 157 | IND-02 | Facilities and cost indices | Core systems | built | NAV-01, STR-03, MKT-02, STN-03, STR-04, IND-01, CRP-05, FND-09 |
 | 158 | POS-02 | Starbase modules | Core systems | partly built | POS-01, IND-02, CMB-01, INV-01 |
@@ -265,7 +265,7 @@ feature marked built still has its proof to run.
 | 198 | STR-06 | Asset safety | Economy and territory | built | STR-05, FND-09, STR-02, STR-04, STR-10, INV-04, MKT-02, CHR-13, CHR-14 |
 | 199 | IND-07 | Job management | Economy and territory | built | IND-03, FND-09, IND-04, IND-05, IND-06, STR-03, STR-06 |
 | 200 | STR-11 | Structure paintwork | Economy and territory | built | STR-01, FND-06 |
-| 201 | STR-12 | Structure combat | Economy and territory | partly built | STR-03, CMB-02, STR-04 |
+| 201 | STR-12 | Structure combat | Economy and territory | built | STR-03, CMB-02, STR-04 |
 | 202 | MIN-05 | Moon mining | Economy and territory | built | STR-01, MIN-01, STR-03, STR-04, COM-06, STR-12 |
 | 203 | MIN-03 | Mining ledgers | Economy and territory | built | MIN-01, MIN-05, MKT-02, CRP-03 |
 | 204 | MIN-08 | Moon resources and survey probes | Economy and territory | built | FND-07, FND-09, SPC-08, SHP-06, MIN-05 |
