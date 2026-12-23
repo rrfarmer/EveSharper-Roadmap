@@ -238,7 +238,7 @@ feature marked built still has its proof to run.
 | 171 | IND-05 | Invention | Economy and territory | built | IND-04, IND-01, IND-02, IND-03 |
 | 172 | IND-06 | Reactions | Economy and territory | built | IND-03, STR-03, IND-01, IND-02 |
 | 173 | MIN-01 | Mining cycles | Economy and territory | verified | SHP-06, SPC-08, SHP-02, INV-01, CMB-10 |
-| 174 | MIN-02 | Belts and ore sites | Economy and territory | partly built | SPC-08, MIN-01, SPC-04, NAV-01, FND-09, SPC-01 |
+| 174 | MIN-02 | Belts and ore sites | Economy and territory | built | SPC-08, MIN-01, SPC-04, NAV-01, FND-09, SPC-01 |
 | 175 | MIN-04 | Survey scanning | Economy and territory | built | MIN-02, MIN-01, MKT-02 |
 | 176 | MIN-06 | Compression | Economy and territory | built | MIN-01, FLT-01, CRP-05, STR-03, STR-04 |
 | 177 | MIN-07 | Reprocessing | Economy and territory | built | INV-01, STN-03, MKT-02, CRP-05, STR-03, STR-04, SHP-02, SKL-02, CLN-03, CHR-08, CHR-13, FND-07, CRP-04 |
