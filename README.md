@@ -1,6 +1,6 @@
 # EveSharper roadmap
 
-EveSharper is a legally built, clean-room emulator, written in C#, that is compatible with the
+EveSharper is an emulator, written in C#, that is compatible with the
 EVE Online game client (build 3724492). It is not an EVE Online server. It ships no CCP code
 or game files, and it is not affiliated with or endorsed by CCP hf. EVE Online and all
 related marks are the property of CCP hf.
