@@ -70,52 +70,9 @@ flowchart LR
 
 - **Verified:** the acceptance checks passed, including those in the real client.
 - **Built:** the code is in place and some checks are still to run, often in the real client.
-- **Partly built:** some of it works. [What is left](#what-is-left) lists the rest.
+- **Partly built:** some of it works, and the rest is still to build.
 - **On hold:** waiting until work on PvE content resumes.
 - **Not started:** no code yet.
-
-## What is left
-
-These features are partly built. "On hold" means the missing part is PvE content.
-
-<!-- feature-left:start -->
-| ID | Feature | What is left |
-| --- | --- | --- |
-| CMB-09 | Remote assistance | Repairing faction warfare facilities, which waits on FW-02. |
-| NPC-01 | NPC spawning | Gate patrols, reinforcements and NPCs in combat sites, on hold. Belt pirates and mining field guards work. |
-| EXP-01 | Dungeons | Room messages and triggers, combat sites, rewards, site expiry, and gates that need a key or skill. On hold. |
-| FW-03 | Warzone control | Capturing systems, which waits on FW-02. Hubs, donations and upgrades are built. |
-| FW-05 | Pirate insurgencies | The campaigns, their sites and payouts. On hold. |
-| NPC-05 | Ambient NPCs | Convoys and response fleets, on hold. |
-| NPC-02 | NPC behaviour | Scripted encounters and special NPC roles, on hold. Belt pirates fight, repair and use electronic warfare. |
-| LAW-03 | CONCORD response | Different response rules for sites and insurgency systems, which wait on EXP-01 and FW-05. |
-| LAW-04 | Faction police | The police ships that warn and chase pilots. On hold. |
-| LAW-08 | Customs inspection | The customs official who scans, seizes and fines. On hold. The cargo warning before undock is built. |
-| NPC-03 | Faction behaviours | Retaliation, phases and other behaviour special to a faction. On hold. |
-| CMB-12 | Interdiction | Interdiction rules that change with an insurgency, which wait on FW-05. |
-| SPC-12 | Shipcasters | Deathless routes, which wait on FW-05. Starter and faction shipcasters are built. |
-| STN-01 | Station services and info | Office rent, docking cost and ship volume limits per station, which the public data does not give. The Academy stations wait on the new player experience. |
-| SOV-02 | Hub upgrades | Hacking a sovereignty hub, which waits on EXP-05. |
-| CRP-09 | Corporation projects | Projects for NPC kills and faction warfare complexes. They wait on PvE content and FW-02. |
-| SOV-06 | Encounter surveillance system | The site in space: linking, keys and theft. On hold. |
-| SOV-07 | Mercenary dens | Den operations and their sites. On hold. |
-| STR-05 | Vulnerability and reinforcement | Hacking a structure to read its schedule, which waits on EXP-05. |
-| STR-10 | Directory and guests | Hacking a structure to read its schedule, which waits on EXP-05. |
-| AGT-01 | Agent conversations | Career agents, storylines, and talking to agents remotely or in space. On hold. |
-| AGT-02 | Mission offers | Offers other than ordinary courier missions, and missions shared with a fleet. On hold. |
-| AGT-03 | Mission content | Combat, mining and trade missions. On hold. Courier missions are built. |
-| AGT-04 | Mission rewards | Fleet shares, career rewards and storyline rewards. On hold. |
-| AGT-06 | Research and locator agents | Research missions, on hold, and the daily limits, which need research. |
-| AGT-07 | New player experience | The tutorial, career agent missions and the Academy. On hold. |
-| EVT-07 | Freelance projects | Jobs for NPC kills and faction warfare complexes. They wait on PvE content and FW-02. |
-| EXP-02 | Anomalies and signatures | Combat sites, on hold. How many sites appear and how fast they return needs research. |
-| AGT-09 | Agency | The pages for content that is on hold. |
-| EXP-03 | Probe scanning | Exact scan strength and timing, which need research. |
-| EXP-07 | Wormholes | Exact odds for exits and discovery, which need research. Drifter and Pochven encounters are on hold. |
-| EXP-08 | Wormhole space | Sleeper combat sites, on hold. System effects, delayed Local, and Sleepers at ore and gas fields work. |
-| EXP-11 | PvP filaments | The arenas, queue and matches. Only the window is built. |
-| FW-04 | Militia ranks and rewards | Rewards for objectives, which wait on FW-02 and FW-05. Ranks and kill rewards are built. |
-<!-- feature-left:end -->
 
 ## Feature build order
 
