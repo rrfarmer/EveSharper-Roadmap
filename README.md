@@ -11,7 +11,7 @@ Join the community on [Discord](https://discord.gg/5q5NjWvBpe).
 
 ## How we check our work
 
-Every feature is checked against the real client before we call it done. Four tools do that:
+Every feature is checked against the real client before we call it verified. Four tools do that:
 
 - **Harness:** runs scripted journeys (log in, undock, warp, dock and so on) against a test
   instance of the emulator with a virtual clock, so every run is repeatable.
@@ -31,9 +31,9 @@ flowchart LR
     C["Character login<br/>roster, creation,<br/>docked entry"]:::done
     D["Destiny, Dogma<br/>and the combat core"]:::done
     E["Architecture"]:::done
-    F["Now, feature by feature<br/>follow the numbered<br/>build order"]:::now
-    G["Economy and<br/>territory"]:::later
-    H["PvE content<br/>and events"]:::later
+    F["Core systems<br/>nearly all built,<br/>checks running"]:::now
+    G["Economy and territory<br/>nearly all built,<br/>checks running"]:::now
+    H["PvE content and events<br/>rewards and travel built,<br/>combat content on hold"]:::later
     I["Wishlist"]:::later
     A --> B --> C --> D --> E --> F --> G --> H --> I
     classDef done fill:#2e7d32,color:#fff,stroke:#1b5e20
@@ -48,32 +48,92 @@ flowchart LR
 | Character login | Account roster, character creation, docked entry, relog and restart | Done |
 | Destiny, Dogma and the combat core | Space simulation, modules in space, NPC combat, crimewatch, mining cycles, fleets | Done |
 | Architecture | Clear ownership of game state, crash safety, many players at once | Done |
-| Features, one at a time | 241 numbered features in prerequisite order | [Now](#feature-build-order) |
-| Economy and territory | Mining, industry, market, planets, corporations, structures, sovereignty, wars | Planned; corporations are built and some other pieces already work |
-| PvE content and events | Missions, exploration, wormholes, Abyssal, events, rewards | Planned |
+| Core systems | Characters, skills, inventory, ships, stations, combat, crimewatch, NPCs | Nearly all built; [checks running](#progress) |
+| Economy and territory | Mining, industry, market, planets, corporations, structures, sovereignty, wars | Nearly all built; [checks running](#progress) |
+| PvE content and events | Missions, exploration, wormholes, Abyssal, events, rewards | Rewards, seasons, the store, wormhole travel and courier missions are built. Combat content is on hold. |
 | Player portal | Blazor account pages for game logins and passwords, with Razor Pages for sign-in, registration and sign-out | Implemented. Browser acceptance pending. |
-| In-game operator tools | Give items or ISK, set skills, teleport and spawn ships | Planned |
-| Public gateway | Signed login, subscriptions and account or character reads | Signed login and recurring subscription reads pass over TLS in the native client. Account and character reads across a native character switch, plus HTTPS reads for titles, achievements and map tags, remain to verify. |
+| In-game operator tools | Give items, blueprints or ISK, set skills, fit and copy ships, teleport, spawn ships, structures and NPCs | Built |
+| Public gateway | Signed login, subscriptions, account and character reads | Verified in the real client |
 | Wishlist | Load harness, mods and bots | Wishlist |
+
+## Progress
+
+<!-- feature-totals:start -->
+| Area | Features | Verified | Built | Partly built | On hold | Not started |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Foundation | 28 | 11 | 17 | 0 | 0 | 0 |
+| Core systems | 136 | 13 | 105 | 15 | 2 | 1 |
+| Economy and territory | 44 | 1 | 38 | 5 | 0 | 0 |
+| PvE content and events | 36 | 1 | 12 | 14 | 9 | 0 |
+| **Total** | **244** | **26** | **172** | **34** | **11** | **1** |
+<!-- feature-totals:end -->
+
+- **Verified:** the acceptance checks passed, including those in the real client.
+- **Built:** the code is in place and some checks are still to run, often in the real client.
+- **Partly built:** some of it works. [What is left](#what-is-left) lists the rest.
+- **On hold:** waiting until work on PvE content resumes.
+- **Not started:** no code yet.
+
+## What is left
+
+These features are partly built. "On hold" means the missing part is PvE content.
+
+<!-- feature-left:start -->
+| ID | Feature | What is left |
+| --- | --- | --- |
+| CMB-09 | Remote assistance | Repairing faction warfare facilities, which waits on FW-02. |
+| NPC-01 | NPC spawning | Gate patrols, reinforcements and NPCs in combat sites, on hold. Belt pirates and mining field guards work. |
+| EXP-01 | Dungeons | Room messages and triggers, combat sites, rewards, site expiry, and gates that need a key or skill. On hold. |
+| FW-03 | Warzone control | Capturing systems, which waits on FW-02. Hubs, donations and upgrades are built. |
+| FW-05 | Pirate insurgencies | The campaigns, their sites and payouts. On hold. |
+| NPC-05 | Ambient NPCs | Convoys and response fleets, on hold. |
+| NPC-02 | NPC behaviour | Scripted encounters and special NPC roles, on hold. Belt pirates fight, repair and use electronic warfare. |
+| LAW-03 | CONCORD response | Different response rules for sites and insurgency systems, which wait on EXP-01 and FW-05. |
+| LAW-04 | Faction police | The police ships that warn and chase pilots. On hold. |
+| LAW-08 | Customs inspection | The customs official who scans, seizes and fines. On hold. The cargo warning before undock is built. |
+| NPC-03 | Faction behaviours | Retaliation, phases and other behaviour special to a faction. On hold. |
+| CMB-12 | Interdiction | Interdiction rules that change with an insurgency, which wait on FW-05. |
+| SPC-12 | Shipcasters | Deathless routes, which wait on FW-05. Starter and faction shipcasters are built. |
+| STN-01 | Station services and info | Office rent, docking cost and ship volume limits per station, which the public data does not give. The Academy stations wait on the new player experience. |
+| SOV-02 | Hub upgrades | Hacking a sovereignty hub, which waits on EXP-05. |
+| CRP-09 | Corporation projects | Projects for NPC kills and faction warfare complexes. They wait on PvE content and FW-02. |
+| SOV-06 | Encounter surveillance system | The site in space: linking, keys and theft. On hold. |
+| SOV-07 | Mercenary dens | Den operations and their sites. On hold. |
+| STR-05 | Vulnerability and reinforcement | Hacking a structure to read its schedule, which waits on EXP-05. |
+| STR-10 | Directory and guests | Hacking a structure to read its schedule, which waits on EXP-05. |
+| AGT-01 | Agent conversations | Career agents, storylines, and talking to agents remotely or in space. On hold. |
+| AGT-02 | Mission offers | Offers other than ordinary courier missions, and missions shared with a fleet. On hold. |
+| AGT-03 | Mission content | Combat, mining and trade missions. On hold. Courier missions are built. |
+| AGT-04 | Mission rewards | Fleet shares, career rewards and storyline rewards. On hold. |
+| AGT-06 | Research and locator agents | Research missions, on hold, and the daily limits, which need research. |
+| AGT-07 | New player experience | The tutorial, career agent missions and the Academy. On hold. |
+| EVT-07 | Freelance projects | Jobs for NPC kills and faction warfare complexes. They wait on PvE content and FW-02. |
+| EXP-02 | Anomalies and signatures | Combat sites, on hold. How many sites appear and how fast they return needs research. |
+| AGT-09 | Agency | The pages for content that is on hold. |
+| EXP-03 | Probe scanning | Exact scan strength and timing, which need research. |
+| EXP-07 | Wormholes | Exact odds for exits and discovery, which need research. Drifter and Pochven encounters are on hold. |
+| EXP-08 | Wormhole space | Sleeper combat sites, on hold. System effects, delayed Local, and Sleepers at ore and gas fields work. |
+| EXP-11 | PvP filaments | The arenas, queue and matches. Only the window is built. |
+| FW-04 | Militia ranks and rewards | Rewards for objectives, which wait on FW-02 and FW-05. Ranks and kill rewards are built. |
+<!-- feature-left:end -->
 
 ## Feature build order
 
-The numbered features appear in build order. Prerequisites come first, then
-foundation, core systems, economy and territory, and PvE content. Status is updated as work lands. A
-feature marked built still has its proof to run.
+Every numbered feature, in build order. A feature comes after the features it needs.
+[Progress](#progress) explains each status, which is updated as work lands.
 
 <!-- feature-queue:start -->
 | # | ID | Feature | Group | Status | Needs |
 | --- | --- | --- | --- | --- | --- |
 | 1 | FND-01 | Marshal and Macho transport | Foundation | built |  |
 | 2 | FND-02 | Sessions and bound objects | Foundation | verified | FND-01 |
-| 3 | FND-03 | RPC errors | Foundation | built | FND-01 |
-| 4 | FND-04 | Notification routing | Foundation | built | FND-02 |
+| 3 | FND-03 | RPC errors | Foundation | verified | FND-01 |
+| 4 | FND-04 | Notification routing | Foundation | verified | FND-02 |
 | 5 | FND-05 | HTTP proxy, CDN and images | Foundation | built |  |
 | 6 | FND-06 | Public gateway | Foundation | verified | FND-05 |
 | 7 | ACC-01 | Login and handshake | Foundation | built | FND-02, FND-06 |
-| 8 | ACC-02 | Account roster | Foundation | built | ACC-01 |
-| 9 | ACC-04 | Account settings | Foundation | built | ACC-01 |
+| 8 | ACC-02 | Account roster | Foundation | verified | ACC-01 |
+| 9 | ACC-04 | Account settings | Foundation | verified | ACC-01 |
 | 10 | CHR-01 | Character creation | Foundation | verified | ACC-02 |
 | 11 | CHR-02 | Character selection and docked entry | Foundation | built | CHR-01 |
 | 12 | CHR-13 | Personal wallet | Foundation | verified | CHR-01 |
@@ -82,7 +142,7 @@ feature marked built still has its proof to run.
 | 15 | FND-08 | Owners, queues and transactions | Foundation | built | FND-07 |
 | 16 | ACC-05 | Account registration and passwords | Foundation | built | FND-07, FND-08, ACC-01, ACC-02 |
 | 17 | FND-09 | Time and durable jobs | Foundation | verified | FND-08 |
-| 18 | ACC-03 | Clone state and licenses | Foundation | built | ACC-01, FND-06, FND-09 |
+| 18 | ACC-03 | Clone state and licenses | Foundation | verified | ACC-01, FND-06, FND-09 |
 | 19 | CHR-14 | Character deletion and biomass | Foundation | built | CHR-01, CHR-02, CHR-13, FND-09 |
 | 20 | FND-10 | Client telemetry stubs | Foundation | built | FND-02 |
 | 21 | FND-11 | Localization and word filter | Foundation | built | FND-02 |
@@ -92,10 +152,10 @@ feature marked built still has its proof to run.
 | 25 | SKL-01 | Skill queue editing | Foundation | built | CHR-01 |
 | 26 | SKL-02 | Training and skill points | Foundation | built | SKL-01, CLN-03 |
 | 27 | SKL-07 | Multi-character training | Foundation | built | SKL-02, ACC-03 |
-| 28 | ACC-06 | Character transfer | Foundation | built | ACC-05, ACC-02, CHR-14, GM-01, SKL-02, SKL-07 |
+| 28 | ACC-06 | Character transfer | Foundation | verified | ACC-05, ACC-02, CHR-14, GM-01, SKL-02, SKL-07 |
 | 29 | CHR-04 | Portraits | Core systems | built | CHR-01, FND-05 |
 | 30 | CHR-05 | Appearance resculpt | Core systems | built | CHR-01 |
-| 31 | CHR-06 | Attributes and remaps | Core systems | built | CHR-01 |
+| 31 | CHR-06 | Attributes and remaps | Core systems | verified | CHR-01 |
 | 32 | CHR-08 | Standings | Core systems | built | CHR-01 |
 | 33 | CHR-11 | Character titles | Core systems | built | CHR-01, FND-06 |
 | 34 | CLN-01 | Medical clone and home station | Core systems | built | CHR-02 |
@@ -104,9 +164,9 @@ feature marked built still has its proof to run.
 | 37 | COM-02 | Chat moderation | Core systems | built | COM-01, FND-11 |
 | 38 | COM-03 | Mail | Core systems | built | CHR-01, FND-11 |
 | 39 | COM-04 | Mailing lists | Core systems | built | COM-03, FND-11, FND-04 |
-| 40 | COM-05 | Player notifications | Core systems | built | FND-04 |
+| 40 | COM-05 | Player notifications | Core systems | verified | FND-04 |
 | 41 | CHR-09 | Contacts | Core systems | verified | CHR-01, COM-05 |
-| 42 | CHR-12 | Online status | Core systems | built | CHR-02, CHR-09, FND-06 |
+| 42 | CHR-12 | Online status | Core systems | verified | CHR-02, CHR-09, FND-06 |
 | 43 | CRP-01 | Corporation founding and info | Core systems | built | CHR-13 |
 | 44 | CRP-02 | Membership and recruitment | Core systems | built | CRP-01 |
 | 45 | CRP-03 | Roles and titles | Core systems | built | CRP-02 |
@@ -152,20 +212,20 @@ feature marked built still has its proof to run.
 | 85 | SKL-06 | Skill injectors and extractors | Core systems | built | SKL-02, SKL-04 |
 | 86 | SKL-08 | Expert systems | Core systems | built | SKL-02, SKL-04, FND-09 |
 | 87 | SKL-09 | Skill plans and certificates | Core systems | built | SKL-01, FND-06 |
-| 88 | SKL-10 | Skill history | Core systems | built | SKL-02 |
+| 88 | SKL-10 | Skill history | Core systems | verified | SKL-02 |
 | 89 | SPC-01 | Scenes and the ballpark | Core systems | built | FND-08, FND-09 |
 | 90 | CMB-01 | Targeting | Core systems | verified | SPC-01, SHP-02 |
-| 91 | CMB-07 | Electronic warfare | Core systems | built | CMB-01 |
+| 91 | CMB-07 | Electronic warfare | Core systems | verified | CMB-01 |
 | 92 | CMB-08 | Capacitor warfare | Core systems | built | CMB-01 |
 | 93 | CMB-09 | Remote assistance | Core systems | partly built | CMB-01 |
 | 94 | NAV-04 | Personal bookmarks | Core systems | built | SPC-01 |
 | 95 | NAV-05 | Shared bookmark folders | Core systems | built | NAV-04, CRP-11 |
 | 96 | NPC-01 | NPC spawning | Core systems | partly built | SPC-01 |
 | 97 | EXP-01 | Dungeons | Core systems | partly built | SPC-01, NPC-01 |
-| 98 | FW-02 | Complexes and victory points | Core systems | not started | FW-01, EXP-01, RWD-06 |
+| 98 | FW-02 | Complexes and victory points | Core systems | on hold | FW-01, EXP-01, RWD-06 |
 | 99 | FW-03 | Warzone control | Core systems | partly built | FW-01, FW-02, NAV-01, FND-06, RWD-06 |
 | 100 | FW-05 | Pirate insurgencies | Core systems | partly built | FW-03, EXP-01, RWD-06 |
-| 101 | GM-03 | Dungeon editor | Core systems | not started | EXP-01 |
+| 101 | GM-03 | Dungeon editor | Core systems | on hold | EXP-01 |
 | 102 | NPC-05 | Ambient NPCs | Core systems | partly built | NPC-01 |
 | 103 | POS-01 | Control towers | Core systems | built | SPC-01, CRP-01 |
 | 104 | SHP-06 | Module activation and cycles | Core systems | built | SHP-03, SHP-05, SPC-01 |
@@ -184,41 +244,41 @@ feature marked built still has its proof to run.
 | 117 | NPC-03 | Faction behaviours | Core systems | partly built | NPC-02, CHR-08 |
 | 118 | SHP-07 | Overheating | Core systems | verified | SHP-06, SHP-02, SHP-10 |
 | 119 | SHP-09 | Ship holds and transfers | Core systems | built | SHP-01, SPC-01, FLT-01, CRP-02 |
-| 120 | SPC-02 | Undock and dock | Core systems | built | SPC-01, SHP-01 |
+| 120 | SPC-02 | Undock and dock | Core systems | verified | SPC-01, SHP-01 |
 | 121 | SPC-03 | Piloting | Core systems | built | SPC-01 |
 | 122 | SPC-04 | Warp | Core systems | built | SPC-03 |
 | 123 | CMB-12 | Interdiction | Core systems | partly built | SPC-04, FW-05 |
 | 124 | CMB-14 | Siege, triage and bastion modes | Core systems | built | SHP-06, LAW-01, SPC-04 |
 | 125 | FLT-02 | Fleet warp and broadcasts | Core systems | built | FLT-01, SPC-04 |
 | 126 | SPC-05 | Stargate jumps | Core systems | built | SPC-04 |
-| 127 | GM-05 | Operator toolkit | Core systems | built | GM-01, INV-01, CHR-13, SKL-02, SPC-05 |
-| 128 | SPC-06 | Grids and visibility | Core systems | built | SPC-01 |
-| 129 | CMB-13 | Cloaking | Core systems | built | SPC-06 |
-| 130 | SPC-07 | Time dilation | Core systems | built | SPC-01, FND-09 |
-| 131 | SPC-08 | Celestials | Core systems | built | SPC-01 |
-| 132 | SPC-09 | Capital jump drives | Core systems | built | SPC-05, CMB-01, FLT-01 |
-| 133 | SPC-10 | Jettison, wrecks and salvage | Core systems | built | SPC-01, INV-01, LAW-01, INV-02, SHP-06, FLT-01, CRP-02, LAW-02, SHP-01 |
-| 134 | CMB-04 | Damage and destruction | Core systems | built | CMB-02, CMB-03, SPC-10, SHP-09, CLN-05 |
-| 135 | CMB-06 | Fighters | Core systems | built | CMB-05, CMB-04 |
-| 136 | CMB-11 | Area weapons | Core systems | built | CMB-04, CMB-03, CMB-08, CMB-14 |
-| 137 | LAW-05 | Killmails | Core systems | built | CMB-04, FND-04 |
-| 138 | LAW-06 | Kill rights | Core systems | built | LAW-01, LAW-05, FND-04, CHR-13, COM-05 |
-| 139 | LAW-07 | Player bounties | Core systems | built | LAW-05, CHR-13, FLT-01 |
-| 140 | NPC-04 | NPC bounties | Core systems | built | NPC-02, CHR-13, LAW-05, CRP-04, FLT-01, FND-09 |
-| 141 | SHP-15 | Ship kill counter | Core systems | built | SHP-01, INV-03, LAW-05 |
-| 142 | SPC-11 | Deployables | Core systems | built | SPC-01, INV-02, SPC-09 |
-| 143 | SPC-12 | Shipcasters | Core systems | partly built | SPC-05, SPC-08, FND-09, FW-01, FW-03, FW-05, RWD-06 |
-| 144 | SPC-13 | Restricted stargates | Core systems | built | SPC-05 |
-| 145 | STN-01 | Station services and info | Core systems | partly built | CHR-02 |
-| 146 | STN-02 | Station guests | Core systems | built | STN-01 |
-| 147 | STN-03 | Station taxes by standing | Core systems | built | STN-01, CHR-08 |
-| 148 | MKT-01 | Market orders | Core systems | built | CHR-13, INV-01, STN-03 |
-| 149 | MKT-02 | Market history and prices | Core systems | built | MKT-01 |
-| 150 | INV-04 | Asset browser | Core systems | built | INV-01, MKT-02 |
-| 151 | STR-01 | Deployment and anchoring | Core systems | built | SPC-01, CRP-01, CRP-03 |
-| 152 | SOV-01 | Sovereignty hubs and claims | Core systems | built | STR-01, CRP-10, CRP-11, FND-06 |
-| 153 | SOV-02 | Hub upgrades | Core systems | partly built | SOV-01, FND-06 |
-| 154 | STR-02 | Docking and tethering | Core systems | built | STR-01, SPC-02, CRP-11 |
+| 127 | SPC-06 | Grids and visibility | Core systems | built | SPC-01 |
+| 128 | CMB-13 | Cloaking | Core systems | verified | SPC-06 |
+| 129 | SPC-07 | Time dilation | Core systems | built | SPC-01, FND-09 |
+| 130 | SPC-08 | Celestials | Core systems | built | SPC-01 |
+| 131 | SPC-09 | Capital jump drives | Core systems | built | SPC-05, CMB-01, FLT-01 |
+| 132 | SPC-10 | Jettison, wrecks and salvage | Core systems | built | SPC-01, INV-01, LAW-01, INV-02, SHP-06, FLT-01, CRP-02, LAW-02, SHP-01 |
+| 133 | CMB-04 | Damage and destruction | Core systems | built | CMB-02, CMB-03, SPC-10, SHP-09, CLN-05 |
+| 134 | CMB-06 | Fighters | Core systems | built | CMB-05, CMB-04 |
+| 135 | CMB-11 | Area weapons | Core systems | built | CMB-04, CMB-03, CMB-08, CMB-14 |
+| 136 | LAW-05 | Killmails | Core systems | built | CMB-04, FND-04 |
+| 137 | LAW-06 | Kill rights | Core systems | built | LAW-01, LAW-05, FND-04, CHR-13, COM-05 |
+| 138 | LAW-07 | Player bounties | Core systems | built | LAW-05, CHR-13, FLT-01 |
+| 139 | NPC-04 | NPC bounties | Core systems | built | NPC-02, CHR-13, LAW-05, CRP-04, FLT-01, FND-09 |
+| 140 | SHP-15 | Ship kill counter | Core systems | built | SHP-01, INV-03, LAW-05 |
+| 141 | SPC-11 | Deployables | Core systems | built | SPC-01, INV-02, SPC-09 |
+| 142 | SPC-12 | Shipcasters | Core systems | partly built | SPC-05, SPC-08, FND-09, FW-01, FW-03, FW-05, RWD-06 |
+| 143 | SPC-13 | Restricted stargates | Core systems | built | SPC-05 |
+| 144 | STN-01 | Station services and info | Core systems | partly built | CHR-02 |
+| 145 | STN-02 | Station guests | Core systems | built | STN-01 |
+| 146 | STN-03 | Station taxes by standing | Core systems | built | STN-01, CHR-08 |
+| 147 | MKT-01 | Market orders | Core systems | built | CHR-13, INV-01, STN-03 |
+| 148 | MKT-02 | Market history and prices | Core systems | built | MKT-01 |
+| 149 | INV-04 | Asset browser | Core systems | built | INV-01, MKT-02 |
+| 150 | STR-01 | Deployment and anchoring | Core systems | built | SPC-01, CRP-01, CRP-03 |
+| 151 | SOV-01 | Sovereignty hubs and claims | Core systems | built | STR-01, CRP-10, CRP-11, FND-06 |
+| 152 | SOV-02 | Hub upgrades | Core systems | partly built | SOV-01, FND-06 |
+| 153 | STR-02 | Docking and tethering | Core systems | built | STR-01, SPC-02, CRP-11 |
+| 154 | GM-05 | Operator toolkit | Core systems | built | GM-01, INV-01, CHR-13, SKL-02, SPC-05, STR-02 |
 | 155 | STR-03 | Service modules and fuel | Core systems | built | STR-01, SHP-03 |
 | 156 | STR-04 | Access profiles and settings | Core systems | built | STR-02, STR-03, CRP-11 |
 | 157 | IND-02 | Facilities and cost indices | Core systems | built | NAV-01, STR-03, MKT-02, STN-03, STR-04, IND-01, CRP-05, FND-09 |
@@ -277,14 +337,14 @@ feature marked built still has its proof to run.
 | 210 | AGT-02 | Mission offers | PvE content and events | partly built | AGT-01, CHR-08 |
 | 211 | AGT-03 | Mission content | PvE content and events | partly built | AGT-02, EXP-01 |
 | 212 | AGT-04 | Mission rewards | PvE content and events | partly built | AGT-03, RWD-06 |
-| 213 | AGT-05 | Storylines and epic arcs | PvE content and events | not started | AGT-04, CHR-08 |
+| 213 | AGT-05 | Storylines and epic arcs | PvE content and events | on hold | AGT-04, CHR-08 |
 | 214 | AGT-06 | Research and locator agents | PvE content and events | partly built | AGT-01, ACC-03, CHR-08, CHR-13, INV-01, COM-03 |
 | 215 | AGT-07 | New player experience | PvE content and events | partly built | AGT-03 |
-| 216 | AGT-08 | Aura guidance and operations | PvE content and events | not started | AGT-07, FND-06, EXP-01 |
-| 217 | EVT-01 | Incursions | PvE content and events | not started | EXP-01, NPC-03, RWD-06 |
-| 218 | EVT-02 | World events and tales | PvE content and events | not started | EXP-01 |
-| 219 | EVT-03 | Homefront operations | PvE content and events | not started | EXP-01 |
-| 220 | EVT-04 | Resource wars | PvE content and events | not started | EXP-01, RWD-06 |
+| 216 | AGT-08 | Aura guidance and operations | PvE content and events | on hold | AGT-07, FND-06, EXP-01 |
+| 217 | EVT-01 | Incursions | PvE content and events | on hold | EXP-01, NPC-03, RWD-06 |
+| 218 | EVT-02 | World events and tales | PvE content and events | on hold | EXP-01 |
+| 219 | EVT-03 | Homefront operations | PvE content and events | on hold | EXP-01 |
+| 220 | EVT-04 | Resource wars | PvE content and events | on hold | EXP-01, RWD-06 |
 | 221 | EVT-06 | HyperNet raffles | PvE content and events | built | INV-05, CHR-13 |
 | 222 | EVT-07 | Freelance projects | PvE content and events | partly built | CRP-09, CRP-06, CRP-11, STR-04, SKL-02, INV-01, FND-06, COM-03 |
 | 223 | EVT-09 | Tournaments | PvE content and events | built | SPC-01 |
@@ -292,12 +352,12 @@ feature marked built still has its proof to run.
 | 225 | AGT-09 | Agency | PvE content and events | partly built | AGT-01, EXP-02, EXP-01 |
 | 226 | EXP-03 | Probe scanning | PvE content and events | partly built | EXP-02, SHP-06 |
 | 227 | EXP-04 | Directional scanner | PvE content and events | built | SPC-06 |
-| 228 | EXP-05 | Hacking | PvE content and events | not started | EXP-02 |
-| 229 | EXP-06 | Escalations | PvE content and events | not started | EXP-01 |
+| 228 | EXP-05 | Hacking | PvE content and events | on hold | EXP-02 |
+| 229 | EXP-06 | Escalations | PvE content and events | on hold | EXP-01 |
 | 230 | EXP-07 | Wormholes | PvE content and events | partly built | EXP-02, SPC-05 |
 | 231 | EXP-08 | Wormhole space | PvE content and events | partly built | EXP-07, NPC-03 |
 | 232 | EXP-09 | Filament travel | PvE content and events | built | SPC-05 |
-| 233 | EXP-10 | Abyssal deadspace | PvE content and events | not started | EXP-01, NPC-03 |
+| 233 | EXP-10 | Abyssal deadspace | PvE content and events | on hold | EXP-01, NPC-03 |
 | 234 | EXP-11 | PvP filaments | PvE content and events | partly built | EXP-09 |
 | 235 | FW-04 | Militia ranks and rewards | PvE content and events | partly built | FW-01, RWD-06, LAW-05, CHR-08, SHP-11, CRP-04 |
 | 236 | RWD-05 | Reward delivery | PvE content and events | built | INV-01, ACC-03, CHR-13, SKL-07, RWD-06 |
