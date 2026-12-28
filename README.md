@@ -64,8 +64,8 @@ flowchart LR
 | Foundation | 28 | 11 | 17 | 0 | 0 | 0 |
 | Core systems | 136 | 13 | 105 | 15 | 2 | 1 |
 | Economy and territory | 44 | 1 | 38 | 5 | 0 | 0 |
-| PvE content and events | 36 | 1 | 12 | 14 | 9 | 0 |
-| **Total** | **244** | **26** | **172** | **34** | **11** | **1** |
+| PvE content and events | 35 | 1 | 11 | 14 | 9 | 0 |
+| **Total** | **243** | **26** | **171** | **34** | **11** | **1** |
 <!-- feature-totals:end -->
 
 - **Verified:** the acceptance checks passed, including those in the real client.
@@ -304,28 +304,27 @@ Every numbered feature, in build order. A feature comes after the features it ne
 | 220 | EVT-04 | Resource wars | PvE content and events | on hold | EXP-01, RWD-06 |
 | 221 | EVT-06 | HyperNet raffles | PvE content and events | built | INV-05, CHR-13 |
 | 222 | EVT-07 | Freelance projects | PvE content and events | partly built | CRP-09, CRP-06, CRP-11, STR-04, SKL-02, INV-01, FND-06, COM-03 |
-| 223 | EVT-09 | Tournaments | PvE content and events | built | SPC-01 |
-| 224 | EXP-02 | Anomalies and signatures | PvE content and events | partly built | EXP-01, MIN-02, NAV-02 |
-| 225 | AGT-09 | Agency | PvE content and events | partly built | AGT-01, EXP-02, EXP-01 |
-| 226 | EXP-03 | Probe scanning | PvE content and events | partly built | EXP-02, SHP-06 |
-| 227 | EXP-04 | Directional scanner | PvE content and events | built | SPC-06 |
-| 228 | EXP-05 | Hacking | PvE content and events | on hold | EXP-02 |
-| 229 | EXP-06 | Escalations | PvE content and events | on hold | EXP-01 |
-| 230 | EXP-07 | Wormholes | PvE content and events | partly built | EXP-02, SPC-05 |
-| 231 | EXP-08 | Wormhole space | PvE content and events | partly built | EXP-07, NPC-03 |
-| 232 | EXP-09 | Filament travel | PvE content and events | built | SPC-05 |
-| 233 | EXP-10 | Abyssal deadspace | PvE content and events | on hold | EXP-01, NPC-03 |
-| 234 | EXP-11 | PvP filaments | PvE content and events | partly built | EXP-09 |
-| 235 | FW-04 | Militia ranks and rewards | PvE content and events | partly built | FW-01, RWD-06, LAW-05, CHR-08, SHP-11, CRP-04 |
-| 236 | RWD-05 | Reward delivery | PvE content and events | built | INV-01, ACC-03, CHR-13, SKL-07, RWD-06 |
-| 237 | EVT-05 | Seasons and seasonal events | PvE content and events | built | RWD-05, ACC-03, MIN-01 |
-| 238 | EVT-08 | Project Discovery | PvE content and events | built | RWD-05, ACC-03, CHR-13, SKL-02, SKL-07 |
-| 239 | RWD-01 | Login campaigns | PvE content and events | built | RWD-05, ACC-03, ACC-01, FND-06 |
-| 240 | RWD-02 | Daily goals and EverMarks | PvE content and events | built | RWD-05, RWD-06, FND-06, ACC-03, SPC-05 |
-| 241 | RWD-03 | Achievements and milestones | PvE content and events | built | RWD-05, FND-06, CHR-11, ACC-03, NAV-04 |
-| 242 | RWD-04 | Career program | PvE content and events | built | RWD-03, RWD-05 |
-| 243 | RWD-07 | PLEX vault | PvE content and events | built | INV-01, FND-06 |
-| 244 | RWD-08 | New Eden Store | PvE content and events | verified | RWD-07, RWD-05, FND-06, ACC-03 |
+| 223 | EXP-02 | Anomalies and signatures | PvE content and events | partly built | EXP-01, MIN-02, NAV-02 |
+| 224 | AGT-09 | Agency | PvE content and events | partly built | AGT-01, EXP-02, EXP-01 |
+| 225 | EXP-03 | Probe scanning | PvE content and events | partly built | EXP-02, SHP-06 |
+| 226 | EXP-04 | Directional scanner | PvE content and events | built | SPC-06 |
+| 227 | EXP-05 | Hacking | PvE content and events | on hold | EXP-02 |
+| 228 | EXP-06 | Escalations | PvE content and events | on hold | EXP-01 |
+| 229 | EXP-07 | Wormholes | PvE content and events | partly built | EXP-02, SPC-05 |
+| 230 | EXP-08 | Wormhole space | PvE content and events | partly built | EXP-07, NPC-03 |
+| 231 | EXP-09 | Filament travel | PvE content and events | built | SPC-05 |
+| 232 | EXP-10 | Abyssal deadspace | PvE content and events | on hold | EXP-01, NPC-03 |
+| 233 | EXP-11 | PvP filaments | PvE content and events | partly built | EXP-09 |
+| 234 | FW-04 | Militia ranks and rewards | PvE content and events | partly built | FW-01, RWD-06, LAW-05, CHR-08, SHP-11, CRP-04 |
+| 235 | RWD-05 | Reward delivery | PvE content and events | built | INV-01, ACC-03, CHR-13, SKL-07, RWD-06 |
+| 236 | EVT-05 | Seasons and seasonal events | PvE content and events | built | RWD-05, ACC-03, MIN-01 |
+| 237 | EVT-08 | Project Discovery | PvE content and events | built | RWD-05, ACC-03, CHR-13, SKL-02, SKL-07 |
+| 238 | RWD-01 | Login campaigns | PvE content and events | built | RWD-05, ACC-03, ACC-01, FND-06 |
+| 239 | RWD-02 | Daily goals and EverMarks | PvE content and events | built | RWD-05, RWD-06, FND-06, ACC-03, SPC-05 |
+| 240 | RWD-03 | Achievements and milestones | PvE content and events | built | RWD-05, FND-06, CHR-11, ACC-03, NAV-04 |
+| 241 | RWD-04 | Career program | PvE content and events | built | RWD-03, RWD-05 |
+| 242 | RWD-07 | PLEX vault | PvE content and events | built | INV-01, FND-06 |
+| 243 | RWD-08 | New Eden Store | PvE content and events | verified | RWD-07, RWD-05, FND-06, ACC-03 |
 <!-- feature-queue:end -->
 
 ## How the architecture fits together
