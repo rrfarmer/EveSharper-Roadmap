@@ -62,10 +62,10 @@ flowchart LR
 | Area | Features | Verified | Built | Partly built | On hold | Not started |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Foundation | 29 | 11 | 17 | 1 | 0 | 0 |
-| Core systems | 137 | 17 | 102 | 15 | 2 | 1 |
-| Economy and territory | 44 | 1 | 38 | 5 | 0 | 0 |
-| PvE content and events | 35 | 1 | 11 | 14 | 9 | 0 |
-| **Total** | **245** | **30** | **168** | **35** | **11** | **1** |
+| Core systems | 137 | 16 | 99 | 19 | 2 | 1 |
+| Economy and territory | 44 | 1 | 36 | 7 | 0 | 0 |
+| PvE content and events | 37 | 1 | 10 | 15 | 11 | 0 |
+| **Total** | **247** | **29** | **162** | **42** | **13** | **1** |
 <!-- feature-totals:end -->
 
 - **Verified:** the acceptance checks passed, including those in the real client.
@@ -186,7 +186,7 @@ Every numbered feature, in build order. A feature comes after the features it ne
 | 102 | FW-05 | Pirate insurgencies | Core systems | partly built | FW-03, EXP-01, RWD-06 |
 | 103 | GM-03 | Dungeon editor | Core systems | on hold | EXP-01 |
 | 104 | NPC-05 | Ambient NPCs | Core systems | partly built | NPC-01 |
-| 105 | POS-01 | Control towers | Core systems | built | SPC-01, CRP-01 |
+| 105 | POS-01 | Control towers | Core systems | partly built | SPC-01, CRP-01 |
 | 106 | SHP-06 | Module activation and cycles | Core systems | built | SHP-03, SHP-05, SPC-01 |
 | 107 | CMB-02 | Turrets | Core systems | verified | CMB-01, SHP-06 |
 | 108 | CMB-03 | Missiles | Core systems | verified | CMB-01, SHP-06 |
@@ -203,7 +203,7 @@ Every numbered feature, in build order. A feature comes after the features it ne
 | 119 | NPC-03 | Faction behaviours | Core systems | partly built | NPC-02, CHR-08 |
 | 120 | SHP-07 | Overheating | Core systems | verified | SHP-06, SHP-02, SHP-10 |
 | 121 | SHP-09 | Ship holds and transfers | Core systems | built | SHP-01, SPC-01, FLT-01, CRP-02 |
-| 122 | SPC-02 | Undock and dock | Core systems | verified | SPC-01, SHP-01 |
+| 122 | SPC-02 | Undock and dock | Core systems | partly built | SPC-01, SHP-01 |
 | 123 | SPC-03 | Piloting | Core systems | built | SPC-01 |
 | 124 | SPC-04 | Warp | Core systems | built | SPC-03 |
 | 125 | CMB-12 | Interdiction | Core systems | partly built | SPC-04, FW-05 |
@@ -216,7 +216,7 @@ Every numbered feature, in build order. A feature comes after the features it ne
 | 132 | SPC-08 | Celestials | Core systems | built | SPC-01 |
 | 133 | SPC-09 | Capital jump drives | Core systems | built | SPC-05, CMB-01, FLT-01 |
 | 134 | SPC-10 | Jettison, wrecks and salvage | Core systems | built | SPC-01, INV-01, LAW-01, INV-02, SHP-06, FLT-01, CRP-02, LAW-02, SHP-01 |
-| 135 | CMB-04 | Damage and destruction | Core systems | built | CMB-02, CMB-03, SPC-10, SHP-09, CLN-05 |
+| 135 | CMB-04 | Damage and destruction | Core systems | partly built | CMB-02, CMB-03, SPC-10, SHP-09, CLN-05 |
 | 136 | CMB-06 | Fighters | Core systems | built | CMB-05, CMB-04 |
 | 137 | CMB-11 | Area weapons | Core systems | built | CMB-04, CMB-03, CMB-08, CMB-14 |
 | 138 | LAW-05 | Killmails | Core systems | built | CMB-04, FND-04 |
@@ -226,7 +226,7 @@ Every numbered feature, in build order. A feature comes after the features it ne
 | 142 | SHP-15 | Ship kill counter | Core systems | built | SHP-01, INV-03, LAW-05 |
 | 143 | SPC-11 | Deployables | Core systems | built | SPC-01, INV-02, SPC-09 |
 | 144 | SPC-12 | Shipcasters | Core systems | partly built | SPC-05, SPC-08, FND-09, FW-01, FW-03, FW-05, RWD-06 |
-| 145 | SPC-13 | Restricted stargates | Core systems | built | SPC-05 |
+| 145 | SPC-13 | Restricted stargates | Core systems | partly built | SPC-05 |
 | 146 | STN-01 | Station services and info | Core systems | partly built | CHR-02 |
 | 147 | STN-02 | Station guests | Core systems | built | STN-01 |
 | 148 | STN-03 | Station taxes by standing | Core systems | built | STN-01, CHR-08 |
@@ -252,7 +252,7 @@ Every numbered feature, in build order. A feature comes after the features it ne
 | 168 | CRP-08 | Bills | Economy and territory | built | CRP-04, FND-09 |
 | 169 | CRP-09 | Corporation projects | Economy and territory | partly built | CRP-04, FND-06 |
 | 170 | CRP-13 | Member tracking and audit | Economy and territory | built | CRP-03, LAW-05 |
-| 171 | IND-03 | Manufacturing | Economy and territory | built | IND-01, IND-02, INV-01, FND-09, CRP-04, CRP-05, CHR-13, SKL-02, CLN-03, SHP-02, MKT-02 |
+| 171 | IND-03 | Manufacturing | Economy and territory | partly built | IND-01, IND-02, INV-01, FND-09, CRP-04, CRP-05, CHR-13, SKL-02, CLN-03, SHP-02, MKT-02 |
 | 172 | IND-04 | Research and copying | Economy and territory | built | IND-03, IND-01, IND-02, INV-05 |
 | 173 | IND-05 | Invention | Economy and territory | built | IND-04, IND-01, IND-02, IND-03 |
 | 174 | IND-06 | Reactions | Economy and territory | built | IND-03, STR-03, IND-01, IND-02 |
@@ -270,7 +270,7 @@ Every numbered feature, in build order. A feature comes after the features it ne
 | 186 | PI-02 | Resource scanning | Economy and territory | built | PI-01 |
 | 187 | PI-03 | Extraction | Economy and territory | built | PI-02 |
 | 188 | PI-04 | Production | Economy and territory | built | PI-01 |
-| 189 | PI-05 | Launches, customs offices and skyhooks | Economy and territory | built | PI-01 |
+| 189 | PI-05 | Launches, customs offices and skyhooks | Economy and territory | partly built | PI-01 |
 | 190 | POS-03 | Starbase reinforcement | Economy and territory | built | POS-01, POS-02, CMB-04 |
 | 191 | SOV-03 | Capture campaigns | Economy and territory | built | SOV-01, FND-09 |
 | 192 | SOV-04 | Development indices | Economy and territory | built | SOV-01, NPC-04, MIN-01 |
@@ -314,19 +314,21 @@ Every numbered feature, in build order. A feature comes after the features it ne
 | 230 | EXP-06 | Escalations | PvE content and events | on hold | EXP-01 |
 | 231 | EXP-07 | Wormholes | PvE content and events | partly built | EXP-02, SPC-05 |
 | 232 | EXP-08 | Wormhole space | PvE content and events | partly built | EXP-07, NPC-03 |
-| 233 | EXP-09 | Filament travel | PvE content and events | built | SPC-05 |
+| 233 | EXP-09 | Filament travel | PvE content and events | partly built | SPC-05 |
 | 234 | EXP-10 | Abyssal deadspace | PvE content and events | on hold | EXP-01, NPC-03 |
 | 235 | EXP-11 | PvP filaments | PvE content and events | partly built | EXP-09 |
-| 236 | FW-04 | Militia ranks and rewards | PvE content and events | partly built | FW-01, RWD-06, LAW-05, CHR-08, SHP-11, CRP-04 |
-| 237 | RWD-05 | Reward delivery | PvE content and events | built | INV-01, ACC-03, CHR-13, SKL-07, RWD-06 |
-| 238 | EVT-05 | Seasons and seasonal events | PvE content and events | built | RWD-05, ACC-03, MIN-01 |
-| 239 | EVT-08 | Project Discovery | PvE content and events | built | RWD-05, ACC-03, CHR-13, SKL-02, SKL-07 |
-| 240 | RWD-01 | Login campaigns | PvE content and events | built | RWD-05, ACC-03, ACC-01, FND-06 |
-| 241 | RWD-02 | Daily goals and EverMarks | PvE content and events | built | RWD-05, RWD-06, FND-06, ACC-03, SPC-05 |
-| 242 | RWD-03 | Achievements and milestones | PvE content and events | built | RWD-05, FND-06, CHR-11, ACC-03, NAV-04 |
-| 243 | RWD-04 | Career program | PvE content and events | built | RWD-03, RWD-05 |
-| 244 | RWD-07 | PLEX vault | PvE content and events | built | INV-01, FND-06 |
-| 245 | RWD-08 | New Eden Store | PvE content and events | verified | RWD-07, RWD-05, FND-06, ACC-03 |
+| 236 | EXP-12 | Rogue analysis beacons | PvE content and events | on hold | SPC-10, SPC-11, SOV-05, NAV-01, NPC-01, NPC-02, NPC-04, FND-12 |
+| 237 | EXP-13 | Pochven encounters | PvE content and events | on hold | EXP-01, EXP-02, EXP-05, NPC-02, NPC-03, CHR-08, FLT-01 |
+| 238 | FW-04 | Militia ranks and rewards | PvE content and events | partly built | FW-01, RWD-06, LAW-05, CHR-08, SHP-11, CRP-04 |
+| 239 | RWD-05 | Reward delivery | PvE content and events | built | INV-01, ACC-03, CHR-13, SKL-07, RWD-06 |
+| 240 | EVT-05 | Seasons and seasonal events | PvE content and events | built | RWD-05, ACC-03, MIN-01 |
+| 241 | EVT-08 | Project Discovery | PvE content and events | built | RWD-05, ACC-03, CHR-13, SKL-02, SKL-07 |
+| 242 | RWD-01 | Login campaigns | PvE content and events | built | RWD-05, ACC-03, ACC-01, FND-06 |
+| 243 | RWD-02 | Daily goals and EverMarks | PvE content and events | built | RWD-05, RWD-06, FND-06, ACC-03, SPC-05 |
+| 244 | RWD-03 | Achievements and milestones | PvE content and events | built | RWD-05, FND-06, CHR-11, ACC-03, NAV-04 |
+| 245 | RWD-04 | Career program | PvE content and events | built | RWD-03, RWD-05 |
+| 246 | RWD-07 | PLEX vault | PvE content and events | built | INV-01, FND-06 |
+| 247 | RWD-08 | New Eden Store | PvE content and events | verified | RWD-07, RWD-05, FND-06, ACC-03 |
 <!-- feature-queue:end -->
 
 ## How the architecture fits together
