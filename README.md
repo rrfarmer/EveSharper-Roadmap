@@ -50,11 +50,11 @@ flowchart LR
 | Architecture | Clear ownership of game state, crash safety, many players at once | Done |
 | Core systems | Characters, skills, inventory, ships, stations, combat, crimewatch, NPCs | Mostly built; [missing mechanics and checks](#progress) in progress |
 | Economy and territory | Mining, industry, market, planets, corporations, structures, sovereignty, wars | Mostly built; [missing mechanics and checks](#progress) in progress |
-| PvE content and events | Missions, exploration, wormholes, Abyssal, events, rewards | Rewards, seasons, the store, wormhole travel and courier missions are built. Combat anomalies, combat complexes and their escalations run from content packs. Real-client checks of the null security anomalies are still to run. Incursions, faction warfare and most missions are on hold; other PvE work is open. |
-| Player portal | Blazor account pages for game logins and passwords, with Razor Pages for sign-in, registration and sign-out | Implemented. Browser acceptance pending. |
-| In-game operator tools | Give items, blueprints or ISK, set skills, fit and copy ships, teleport, spawn ships, structures and NPCs | Built |
-| Public gateway | Signed login, subscriptions, account and character reads | Verified in the real client |
-| Server modding | Trusted C# mods that react to the game, change rules and add NPCs and pilots | Built |
+| PvE content and events | Missions, exploration, wormholes, Abyssal, events, rewards | Rewards, seasons, the store, wormhole travel and courier missions are built. Combat anomalies, combat complexes and their escalations run from content packs. Native runs cover selected anomalies and complexes. Larger null security anomalies and broader complex coverage remain open. Incursions, faction warfare and most missions are on hold; other PvE work is open. |
+| Player portal | Blazor account pages for game logins and passwords, with Razor Pages for sign-in, registration and sign-out | Partly built. The minimum username length and browser acceptance remain open. |
+| In-game operator tools | Give items, blueprints or ISK, set skills, fit and copy ships, teleport, spawn ships, structures and NPCs | Partly built. The spammer controls still restrict one pilot instead of the account. |
+| Public gateway | Signed login, account and character reads | Native checks cover the signed login and reads. Payment schedule requests still need the correct 404 response. |
+| Server modding | Trusted C# mods that react to the game, change rules and add NPCs and pilots | Partly built. Mod pilots in Local and observation of public gateway requests remain open. |
 | Wishlist | Load harness, bots | Wishlist |
 
 ## Progress
@@ -66,32 +66,32 @@ everything built earlier was verified, so the partly built count is high and the
 <!-- feature-totals:start -->
 | Area | Features | Verified | Built | Partly built | On hold | Not started |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Foundation | 30 | 0 | 8 | 21 | 0 | 1 |
-| Core systems | 157 | 1 | 17 | 128 | 1 | 10 |
+| Foundation | 30 | 5 | 6 | 18 | 0 | 1 |
+| Core systems | 157 | 1 | 16 | 129 | 1 | 10 |
 | Economy and territory | 42 | 0 | 3 | 38 | 0 | 1 |
 | PvE content and events | 64 | 0 | 1 | 27 | 13 | 23 |
-| **Total** | **293** | **1** | **29** | **214** | **14** | **35** |
+| **Total** | **293** | **6** | **26** | **212** | **14** | **35** |
 <!-- feature-totals:end -->
 
-- **Verified:** the acceptance checks passed, including those in the real client.
-- **Built:** the code is in place and some checks are still to run, often in the real client.
-- **Partly built:** some of it works, and the rest is still to build.
+- **Verified:** the current feature's acceptance checks passed, including required real-client checks.
+- **Built:** the in-scope mechanics are implemented and acceptance work remains.
+- **Partly built:** some mechanics are implemented and others remain to build.
 - **On hold:** waiting until work on PvE content resumes.
 - **Not started:** no code yet.
 
 ## Feature build order
 
-Every numbered feature, in build order. A feature comes after the features it needs.
-[Progress](#progress) explains each status, which is updated as work lands.
+The current pass follows the FND entries in roadmap order. [Progress](#progress)
+explains each status, which is updated as work lands.
 
 <!-- feature-queue:start -->
 | # | ID | Feature | Group | Status | Needs |
 | --- | --- | --- | --- | --- | --- |
-| 1 | FND-01 | Marshal and Macho transport | Foundation | partly built |  |
-| 2 | FND-02 | Sessions and bound objects | Foundation | partly built | FND-01 |
-| 3 | FND-03 | RPC errors | Foundation | partly built | FND-01 |
-| 4 | FND-04 | Notification routing | Foundation | built | FND-02 |
-| 5 | FND-05 | HTTP proxy, CDN and images | Foundation | built |  |
+| 1 | FND-01 | Marshal and Macho transport | Foundation | verified |  |
+| 2 | FND-02 | Sessions and bound objects | Foundation | verified | FND-01 |
+| 3 | FND-03 | RPC errors | Foundation | verified | FND-01 |
+| 4 | FND-04 | Notification routing | Foundation | verified | FND-02 |
+| 5 | FND-05 | HTTP proxy, CDN and images | Foundation | verified |  |
 | 6 | FND-06 | Public gateway | Foundation | partly built | FND-05 |
 | 7 | ACC-01 | Login and handshake | Foundation | partly built | FND-02, FND-06 |
 | 8 | ACC-02 | Account roster | Foundation | built | ACC-01 |
@@ -160,7 +160,7 @@ Every numbered feature, in build order. A feature comes after the features it ne
 | 71 | INV-06 | Mutated items | Core systems | partly built | INV-01, SHP-02 |
 | 72 | INV-07 | Trashing items | Core systems | built | INV-01, INV-02, INV-05 |
 | 73 | INV-08 | Restricted items | Core systems | partly built | INV-01, INV-02, INV-07, FND-07 |
-| 74 | MOD-01 | Server modding API | Core systems | built | FND-07, FND-08, FND-09 |
+| 74 | MOD-01 | Server modding API | Core systems | partly built | FND-07, FND-08, FND-09 |
 | 75 | NAV-01 | Star map data | Core systems | partly built | FND-07 |
 | 76 | NAV-03 | Map statistics | Core systems | partly built | NAV-01 |
 | 77 | NAV-06 | Overview presets | Core systems | partly built | CHR-01 |
@@ -268,7 +268,7 @@ Every numbered feature, in build order. A feature comes after the features it ne
 | 179 | STR-05 | Vulnerability and reinforcement | Core systems | partly built | STR-01, STR-03, CMB-04, LAW-01 |
 | 180 | STR-08 | Jump bridges | Core systems | partly built | STR-03, SPC-05, STR-04, SOV-01, SOV-02 |
 | 181 | NAV-02 | Route planning and autopilot | Core systems | built | NAV-01, SPC-05, NAV-03, SPC-04, SPC-13, STR-08 |
-| 182 | EXP-02 | Anomalies and signatures | Core systems | partly built | EXP-01, MIN-02, NAV-02 |
+| 182 | EXP-02 | Anomalies and signatures | Core systems | partly built | EXP-01, MIN-02, NAV-02, FW-03, FW-05 |
 | 183 | AGT-09 | Agency | Core systems | partly built | AGT-01, EXP-02, EXP-01 |
 | 184 | EXP-03 | Probe scanning | Core systems | partly built | EXP-02, SHP-06 |
 | 185 | STR-12 | Structure combat | Core systems | partly built | STR-03, CMB-02, STR-04 |
@@ -283,7 +283,7 @@ Every numbered feature, in build order. A feature comes after the features it ne
 | 194 | IND-05 | Invention | Economy and territory | built | IND-04, IND-01, IND-02, IND-03 |
 | 195 | IND-06 | Reactions | Economy and territory | partly built | IND-03, STR-03, IND-01, IND-02 |
 | 196 | MIN-04 | Survey scanning | Economy and territory | built | MIN-02, MIN-01, MKT-02 |
-| 197 | MIN-05 | Moon mining | Economy and territory | partly built | STR-01, MIN-01, STR-03, STR-04, COM-06, STR-12 |
+| 197 | MIN-05 | Moon mining | Economy and territory | partly built | STR-01, MIN-01, STR-03, STR-04, COM-06, STR-12, NPC-01 |
 | 198 | MIN-03 | Mining ledgers | Economy and territory | partly built | MIN-01, MIN-05, MKT-02, CRP-03 |
 | 199 | MIN-06 | Compression | Economy and territory | partly built | MIN-01, FLT-01, CRP-05, STR-03, STR-04 |
 | 200 | MIN-07 | Reprocessing | Economy and territory | partly built | INV-01, STN-03, MKT-02, CRP-05, STR-03, STR-04, SHP-02, SKL-02, CLN-03, CHR-08, CHR-13, FND-07, CRP-04 |
@@ -321,7 +321,7 @@ Every numbered feature, in build order. A feature comes after the features it ne
 | 232 | AGT-04 | Mission rewards | PvE content and events | partly built | AGT-03, RWD-06 |
 | 233 | AGT-05 | Storylines and epic arcs | PvE content and events | on hold | AGT-04, CHR-08, COM-05 |
 | 234 | AGT-06 | Research and locator agents | PvE content and events | partly built | AGT-01, ACC-03, CHR-08, CHR-13, INV-01, COM-05 |
-| 235 | AGT-07 | New player experience | PvE content and events | partly built | AGT-03 |
+| 235 | AGT-07 | New player experience | PvE content and events | partly built | AGT-03, MKT-01, MKT-07 |
 | 236 | AGT-08 | Aura guidance and operations | PvE content and events | on hold | AGT-07, FND-06, EXP-01 |
 | 237 | AGT-11 | COSMOS agents and constellations | PvE content and events | on hold | AGT-02, AGT-03, EXP-01, EXP-02, INV-01, CHR-08, NPC-01, NPC-04 |
 | 238 | AGT-12 | Data centre and circle agents | PvE content and events | not started | AGT-01, AGT-02, AGT-03, CHR-08, INV-01, EXP-01, NPC-02 |
@@ -329,7 +329,7 @@ Every numbered feature, in build order. A feature comes after the features it ne
 | 240 | AGT-13 | Special mission families | PvE content and events | on hold | AGT-02, AGT-03, AGT-04, AGT-15, CHR-07, EXP-01, NPC-02, NPC-04 |
 | 241 | AGT-19 | Storyline missions | PvE content and events | on hold | AGT-02, AGT-03, AGT-04, AGT-05, AGT-15, EXP-01, NPC-02, SPC-10, FND-12 |
 | 242 | EVT-02 | World events and tales | PvE content and events | not started | EXP-01 |
-| 243 | EVT-03 | Homefront operations | PvE content and events | not started | EXP-01 |
+| 243 | EVT-03 | Homefront operations | PvE content and events | not started | EXP-01, SHP-06, NPC-03 |
 | 244 | EVT-04 | Resource wars | PvE content and events | not started | EXP-01, RWD-06 |
 | 245 | EVT-06 | HyperNet raffles | PvE content and events | partly built | INV-05, CHR-13, COM-05 |
 | 246 | EVT-07 | Freelance projects | PvE content and events | partly built | CRP-09, CRP-06, CRP-11, STR-04, SKL-02, INV-01, FND-06, COM-03 |
