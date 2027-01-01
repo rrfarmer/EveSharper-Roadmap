@@ -31,8 +31,8 @@ flowchart LR
     C["Character login<br/>roster, creation,<br/>docked entry"]:::done
     D["Destiny, Dogma<br/>and the combat core"]:::done
     E["Architecture"]:::done
-    F["Core systems<br/>nearly all built,<br/>checks running"]:::now
-    G["Economy and territory<br/>nearly all built,<br/>checks running"]:::now
+    F["Core systems<br/>most built, gaps and<br/>checks in progress"]:::now
+    G["Economy and territory<br/>most built, gaps and<br/>checks in progress"]:::now
     H["PvE content and events<br/>rewards, travel and<br/>combat anomalies built"]:::later
     I["Wishlist"]:::later
     A --> B --> C --> D --> E --> F --> G --> H --> I
@@ -48,24 +48,29 @@ flowchart LR
 | Character login | Account roster, character creation, docked entry, relog and restart | Done |
 | Destiny, Dogma and the combat core | Space simulation, modules in space, NPC combat, crimewatch, mining cycles, fleets | Done |
 | Architecture | Clear ownership of game state, crash safety, many players at once | Done |
-| Core systems | Characters, skills, inventory, ships, stations, combat, crimewatch, NPCs | Nearly all built; [checks running](#progress) |
-| Economy and territory | Mining, industry, market, planets, corporations, structures, sovereignty, wars | Nearly all built; [checks running](#progress) |
-| PvE content and events | Missions, exploration, wormholes, Abyssal, events, rewards | Rewards, seasons, the store, wormhole travel and courier missions are built. Ordinary combat anomalies are built for null security and, so far for the Guristas only, high and low security. Real-client checks of the null security sites are still to run. Escalations, combat missions and rated complexes are on hold. |
+| Core systems | Characters, skills, inventory, ships, stations, combat, crimewatch, NPCs | Mostly built; [missing mechanics and checks](#progress) in progress |
+| Economy and territory | Mining, industry, market, planets, corporations, structures, sovereignty, wars | Mostly built; [missing mechanics and checks](#progress) in progress |
+| PvE content and events | Missions, exploration, wormholes, Abyssal, events, rewards | Rewards, seasons, the store, wormhole travel and courier missions are built. Combat anomalies, combat complexes and their escalations run from content packs. Real-client checks of the null security anomalies are still to run. Combat missions are on hold. |
 | Player portal | Blazor account pages for game logins and passwords, with Razor Pages for sign-in, registration and sign-out | Implemented. Browser acceptance pending. |
 | In-game operator tools | Give items, blueprints or ISK, set skills, fit and copy ships, teleport, spawn ships, structures and NPCs | Built |
 | Public gateway | Signed login, subscriptions, account and character reads | Verified in the real client |
-| Wishlist | Load harness, mods and bots | Wishlist |
+| Server modding | Trusted C# mods that react to the game, change rules and add NPCs and pilots | Built |
+| Wishlist | Load harness, bots | Wishlist |
 
 ## Progress
+
+The feature list was reviewed against the live game from 2026-12-31. The review added many
+features and smaller mechanics. A feature that lacks one counts as partly built, even when
+everything built earlier was verified, so the partly built count is high and the verified count low.
 
 <!-- feature-totals:start -->
 | Area | Features | Verified | Built | Partly built | On hold | Not started |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Foundation | 30 | 1 | 9 | 19 | 0 | 1 |
-| Core systems | 157 | 1 | 19 | 126 | 4 | 7 |
-| Economy and territory | 42 | 0 | 4 | 37 | 0 | 1 |
+| Foundation | 30 | 0 | 8 | 21 | 0 | 1 |
+| Core systems | 157 | 1 | 17 | 128 | 4 | 7 |
+| Economy and territory | 42 | 0 | 3 | 38 | 0 | 1 |
 | PvE content and events | 64 | 0 | 1 | 26 | 30 | 7 |
-| **Total** | **293** | **2** | **33** | **208** | **34** | **16** |
+| **Total** | **293** | **1** | **29** | **213** | **34** | **16** |
 <!-- feature-totals:end -->
 
 - **Verified:** the acceptance checks passed, including those in the real client.
@@ -92,12 +97,12 @@ Every numbered feature, in build order. A feature comes after the features it ne
 | 8 | ACC-02 | Account roster | Foundation | built | ACC-01 |
 | 9 | ACC-04 | Account settings | Foundation | partly built | ACC-01 |
 | 10 | CHR-01 | Character creation | Foundation | partly built | ACC-02 |
-| 11 | CHR-02 | Character selection and docked entry | Foundation | built | CHR-01 |
+| 11 | CHR-02 | Character selection and docked entry | Foundation | partly built | CHR-01 |
 | 12 | CHR-13 | Personal wallet | Foundation | partly built | CHR-01 |
 | 13 | COM-01 | Chat channels | Foundation | partly built | ACC-01, FND-06 |
 | 14 | FND-07 | Game store and static data | Foundation | built |  |
 | 15 | FND-08 | Owners, queues and transactions | Foundation | built | FND-07 |
-| 16 | ACC-05 | Account registration and passwords | Foundation | built | FND-07, FND-08, ACC-01, ACC-02 |
+| 16 | ACC-05 | Account registration and passwords | Foundation | partly built | FND-07, FND-08, ACC-01, ACC-02 |
 | 17 | FND-09 | Time and durable jobs | Foundation | built | FND-08 |
 | 18 | ACC-03 | Clone state and licenses | Foundation | partly built | ACC-01, FND-06, FND-09 |
 | 19 | CHR-14 | Character deletion and biomass | Foundation | partly built | CHR-01, CHR-02, CHR-13, FND-09 |
@@ -111,7 +116,7 @@ Every numbered feature, in build order. A feature comes after the features it ne
 | 27 | SKL-01 | Skill queue editing | Foundation | built | CHR-01 |
 | 28 | SKL-02 | Training and skill points | Foundation | partly built | SKL-01, CLN-03 |
 | 29 | SKL-07 | Multi-character training | Foundation | partly built | SKL-02, ACC-03 |
-| 30 | ACC-06 | Character transfer | Foundation | verified | ACC-05, ACC-02, CHR-14, GM-01, SKL-02, SKL-07 |
+| 30 | ACC-06 | Character transfer | Foundation | built | ACC-05, ACC-02, CHR-14, GM-01, SKL-02, SKL-07 |
 | 31 | CHR-04 | Portraits | Core systems | built | CHR-01, FND-05 |
 | 32 | CHR-05 | Appearance resculpt | Core systems | partly built | CHR-01 |
 | 33 | CHR-06 | Attributes and remaps | Core systems | partly built | CHR-01 |
@@ -212,7 +217,7 @@ Every numbered feature, in build order. A feature comes after the features it ne
 | 128 | CLN-06 | In-space recloning | Core systems | not started | CLN-04, CLN-05, FLT-01, SHP-06, SHP-09 |
 | 129 | SPC-02 | Undock and dock | Core systems | partly built | SPC-01, SHP-01 |
 | 130 | SPC-03 | Piloting | Core systems | partly built | SPC-01 |
-| 131 | SPC-04 | Warp | Core systems | built | SPC-03 |
+| 131 | SPC-04 | Warp | Core systems | partly built | SPC-03 |
 | 132 | CMB-12 | Interdiction | Core systems | partly built | SPC-04, FW-05 |
 | 133 | CMB-14 | Siege, triage and bastion modes | Core systems | partly built | SHP-06, LAW-01, SPC-04 |
 | 134 | FLT-02 | Fleet warp and broadcasts | Core systems | partly built | FLT-01, SPC-04 |
@@ -243,7 +248,7 @@ Every numbered feature, in build order. A feature comes after the features it ne
 | 159 | SPC-17 | Stargate holograms | Core systems | not started | SPC-05, NAV-03, FW-03 |
 | 160 | STN-01 | Station services and info | Core systems | partly built | CHR-02 |
 | 161 | STN-02 | Station guests | Core systems | built | STN-01 |
-| 162 | STN-03 | Station taxes by standing | Core systems | built | STN-01, CHR-08 |
+| 162 | STN-03 | Station taxes by standing | Core systems | partly built | STN-01, CHR-08 |
 | 163 | MKT-01 | Market orders | Core systems | partly built | CHR-13, INV-01, STN-03 |
 | 164 | MKT-02 | Market history and prices | Core systems | partly built | MKT-01 |
 | 165 | INV-04 | Asset browser | Core systems | partly built | INV-01, MKT-02 |
@@ -267,7 +272,7 @@ Every numbered feature, in build order. A feature comes after the features it ne
 | 183 | AGT-09 | Agency | Core systems | partly built | AGT-01, EXP-02, EXP-01 |
 | 184 | EXP-03 | Probe scanning | Core systems | partly built | EXP-02, SHP-06 |
 | 185 | STR-12 | Structure combat | Core systems | partly built | STR-03, CMB-02, STR-04 |
-| 186 | NPC-07 | Pirate strongholds | Core systems | on hold | NPC-02, EXP-01, EXP-03, AGT-09, CMB-04, CHR-13, NPC-04, NPC-05, STR-12, LAW-05, SPC-10 |
+| 186 | NPC-07 | Pirate strongholds | Core systems | on hold | NPC-02, EXP-01, EXP-03, AGT-09, CMB-04, CHR-13, NPC-04, NPC-05, STR-12, LAW-05, SPC-10, CHR-08 |
 | 187 | NPC-06 | Blood Raider shipyard | Core systems | on hold | NPC-07, STR-05, EXP-01, NPC-05, CHR-07, STR-12, LAW-05 |
 | 188 | CRP-06 | Offices | Economy and territory | partly built | CRP-05, FND-09 |
 | 189 | CRP-08 | Bills | Economy and territory | partly built | CRP-04, FND-09 |
@@ -282,7 +287,7 @@ Every numbered feature, in build order. A feature comes after the features it ne
 | 198 | MIN-03 | Mining ledgers | Economy and territory | partly built | MIN-01, MIN-05, MKT-02, CRP-03 |
 | 199 | MIN-06 | Compression | Economy and territory | partly built | MIN-01, FLT-01, CRP-05, STR-03, STR-04 |
 | 200 | MIN-07 | Reprocessing | Economy and territory | partly built | INV-01, STN-03, MKT-02, CRP-05, STR-03, STR-04, SHP-02, SKL-02, CLN-03, CHR-08, CHR-13, FND-07, CRP-04 |
-| 201 | MIN-08 | Moon resources and survey probes | Economy and territory | built | FND-07, FND-09, SPC-08, SHP-06, MIN-05 |
+| 201 | MIN-08 | Moon resources and survey probes | Economy and territory | partly built | FND-07, FND-09, SPC-08, SHP-06, MIN-05 |
 | 202 | MIN-09 | Industrial cores and PANIC | Economy and territory | partly built | SHP-06, MIN-01, MIN-06, CMB-05, CMB-10, CMB-14, FLT-01, LAW-01 |
 | 203 | MIN-10 | Starter mining sites | Economy and territory | not started | MIN-02, MIN-01, EXP-01, NPC-05 |
 | 204 | MKT-03 | Direct trade | Economy and territory | partly built | INV-01, CHR-13 |
@@ -307,7 +312,7 @@ Every numbered feature, in build order. A feature comes after the features it ne
 | 223 | STR-06 | Asset safety | Economy and territory | partly built | STR-05, FND-09, STR-02, STR-04, STR-10, INV-04, MKT-02, CHR-13, CHR-14 |
 | 224 | IND-07 | Job management | Economy and territory | partly built | IND-03, FND-09, IND-04, IND-05, IND-06, STR-03, STR-06 |
 | 225 | STR-11 | Structure paintwork | Economy and territory | built | STR-01, FND-06 |
-| 226 | WAR-01 | War declarations | Economy and territory | partly built | CRP-10, CRP-04, STR-05 |
+| 226 | WAR-01 | War declarations | Economy and territory | partly built | CRP-10, CRP-04, STR-05, CRP-07 |
 | 227 | WAR-02 | Allies and mutual wars | Economy and territory | partly built | WAR-01 |
 | 228 | WAR-03 | War negotiation and peace | Economy and territory | partly built | WAR-01 |
 | 229 | WAR-04 | War reports | Economy and territory | partly built | WAR-01, LAW-05 |
