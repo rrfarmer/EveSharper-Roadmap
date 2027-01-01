@@ -66,11 +66,11 @@ everything built earlier was verified, so the partly built count is high and the
 <!-- feature-totals:start -->
 | Area | Features | Verified | Built | Partly built | On hold | Not started |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Foundation | 30 | 7 | 5 | 17 | 0 | 1 |
+| Foundation | 30 | 8 | 4 | 17 | 0 | 1 |
 | Core systems | 157 | 1 | 15 | 130 | 1 | 10 |
 | Economy and territory | 42 | 0 | 3 | 38 | 0 | 1 |
-| PvE content and events | 64 | 0 | 1 | 27 | 13 | 23 |
-| **Total** | **293** | **8** | **24** | **212** | **14** | **35** |
+| PvE content and events | 64 | 0 | 1 | 29 | 13 | 21 |
+| **Total** | **293** | **9** | **23** | **214** | **14** | **33** |
 <!-- feature-totals:end -->
 
 - **Verified:** the current feature's acceptance checks passed, including required real-client checks.
@@ -101,7 +101,7 @@ explains each status, which is updated as work lands.
 | 12 | CHR-13 | Personal wallet | Foundation | partly built | CHR-01 |
 | 13 | COM-01 | Chat channels | Foundation | partly built | ACC-01, FND-06 |
 | 14 | FND-07 | Game store and static data | Foundation | verified |  |
-| 15 | FND-08 | Owners, queues and transactions | Foundation | built | FND-07 |
+| 15 | FND-08 | Owners, queues and transactions | Foundation | verified | FND-07 |
 | 16 | ACC-05 | Account registration and passwords | Foundation | partly built | FND-07, FND-08, ACC-01, ACC-02 |
 | 17 | FND-09 | Time and durable jobs | Foundation | built | FND-08 |
 | 18 | ACC-03 | Clone state and licenses | Foundation | partly built | ACC-01, FND-06, FND-09 |
@@ -350,7 +350,7 @@ explains each status, which is updated as work lands.
 | 261 | EXP-12 | Rogue analysis beacons | PvE content and events | not started | SPC-10, SPC-11, SOV-05, NAV-01, NPC-01, NPC-02, NPC-04, FND-12 |
 | 262 | EXP-13 | Pochven encounters | PvE content and events | not started | EXP-01, EXP-02, EXP-05, NPC-02, NPC-03, CHR-08, FLT-01 |
 | 263 | EXP-14 | Metaliminal storms | PvE content and events | not started | NAV-01, EXP-02, SHP-02, CMB-13, FND-09 |
-| 264 | EXP-15 | Jove Observatories | PvE content and events | not started | EXP-01, EXP-07, NPC-03, SOV-03 |
+| 264 | EXP-15 | Jove Observatories | PvE content and events | partly built | EXP-01, EXP-07, NPC-03, SOV-03 |
 | 265 | EXP-16 | Ghost sites and Sleeper Caches | PvE content and events | partly built | EXP-01, EXP-02, EXP-05, NPC-03 |
 | 266 | EXP-17 | Rated complexes | PvE content and events | partly built | EXP-01, EXP-02, EXP-06, NPC-01, FND-12 |
 | 267 | EXP-18 | Sovereignty exploration sites | PvE content and events | not started | SOV-02, EXP-02, EXP-03, EXP-05, EXP-06 |
@@ -358,7 +358,7 @@ explains each status, which is updated as work lands.
 | 269 | EXP-20 | SCC Secure Key Storage | PvE content and events | not started | EXP-01, EXP-02, EXP-05, NPC-02, SOV-06 |
 | 270 | EXP-21 | Data and relic sites | PvE content and events | partly built | EXP-01, EXP-02, EXP-05, FND-12 |
 | 271 | EXP-22 | Crisis sites | PvE content and events | not started | EXP-01, EXP-02, EXP-05, NPC-02, SPC-10, CMB-09, FLT-01 |
-| 272 | EXP-23 | Sleeper sites | PvE content and events | not started | EXP-01, EXP-02, EXP-07, EXP-21, NPC-02, NPC-03, SPC-10, FND-12 |
+| 272 | EXP-23 | Sleeper sites | PvE content and events | partly built | EXP-01, EXP-02, EXP-07, EXP-21, NPC-02, NPC-03, SPC-10, FND-12 |
 | 273 | EXP-24 | Booster material sites | PvE content and events | not started | EXP-01, EXP-02, EXP-05, EXP-21, NPC-02, FND-12 |
 | 274 | EXP-25 | Combat relic sites | PvE content and events | not started | EXP-01, EXP-02, EXP-05, EXP-21, NPC-02, FND-12 |
 | 275 | EXP-26 | Besieged Covert Research Facility | PvE content and events | not started | EXP-01, EXP-02, NPC-02, FND-12 |
