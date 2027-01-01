@@ -53,7 +53,7 @@ flowchart LR
 | PvE content and events | Missions, exploration, wormholes, Abyssal, events, rewards | Rewards, seasons, the store, wormhole travel and courier missions are built. Combat anomalies, combat complexes and their escalations run from content packs. Native runs cover selected anomalies and complexes. Larger null security anomalies and broader complex coverage remain open. Incursions, faction warfare and most missions are on hold; other PvE work is open. |
 | Player portal | Blazor account pages for game logins and passwords, with Razor Pages for sign-in, registration and sign-out | Partly built. The minimum username length and browser acceptance remain open. |
 | In-game operator tools | Give items, blueprints or ISK, set skills, fit and copy ships, teleport, spawn ships, structures and NPCs | Partly built. The spammer controls still restrict one pilot instead of the account. |
-| Public gateway | Signed login, account and character reads | Native checks cover the signed login and reads. Payment schedule requests still need the correct 404 response. |
+| Public gateway | Signed login, account and character reads | Native checks cover pilot switching and the near-expiry Omega entry. Both payment schedule requests return 404. |
 | Server modding | Trusted C# mods that react to the game, change rules and add NPCs and pilots | Partly built. Mod pilots in Local and observation of public gateway requests remain open. |
 | Wishlist | Load harness, bots | Wishlist |
 
@@ -66,8 +66,8 @@ everything built earlier was verified, so the partly built count is high and the
 <!-- feature-totals:start -->
 | Area | Features | Verified | Built | Partly built | On hold | Not started |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Foundation | 30 | 5 | 6 | 18 | 0 | 1 |
-| Core systems | 157 | 1 | 16 | 129 | 1 | 10 |
+| Foundation | 30 | 5 | 7 | 17 | 0 | 1 |
+| Core systems | 157 | 1 | 15 | 130 | 1 | 10 |
 | Economy and territory | 42 | 0 | 3 | 38 | 0 | 1 |
 | PvE content and events | 64 | 0 | 1 | 27 | 13 | 23 |
 | **Total** | **293** | **6** | **26** | **212** | **14** | **35** |
@@ -89,10 +89,10 @@ explains each status, which is updated as work lands.
 | --- | --- | --- | --- | --- | --- |
 | 1 | FND-01 | Marshal and Macho transport | Foundation | verified |  |
 | 2 | FND-02 | Sessions and bound objects | Foundation | verified | FND-01 |
-| 3 | FND-03 | RPC errors | Foundation | verified | FND-01 |
+| 3 | FND-03 | RPC errors | Foundation | built | FND-01 |
 | 4 | FND-04 | Notification routing | Foundation | verified | FND-02 |
 | 5 | FND-05 | HTTP proxy, CDN and images | Foundation | verified |  |
-| 6 | FND-06 | Public gateway | Foundation | partly built | FND-05 |
+| 6 | FND-06 | Public gateway | Foundation | verified | FND-05 |
 | 7 | ACC-01 | Login and handshake | Foundation | partly built | FND-02, FND-06 |
 | 8 | ACC-02 | Account roster | Foundation | built | ACC-01 |
 | 9 | ACC-04 | Account settings | Foundation | partly built | ACC-01 |
@@ -224,7 +224,7 @@ explains each status, which is updated as work lands.
 | 135 | SPC-05 | Stargate jumps | Core systems | partly built | SPC-04 |
 | 136 | SPC-06 | Grids and visibility | Core systems | built | SPC-01 |
 | 137 | CMB-13 | Cloaking | Core systems | partly built | SPC-06 |
-| 138 | SPC-07 | Time dilation | Core systems | built | SPC-01, FND-09 |
+| 138 | SPC-07 | Time dilation | Core systems | partly built | SPC-01, FND-09 |
 | 139 | SPC-08 | Celestials | Core systems | built | SPC-01 |
 | 140 | MIN-01 | Mining cycles | Core systems | partly built | SHP-06, SPC-08, SHP-02, INV-01, CMB-10 |
 | 141 | MIN-02 | Belts and ore sites | Core systems | partly built | SPC-08, MIN-01, SPC-04, NAV-01, FND-09, SPC-01 |
