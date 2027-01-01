@@ -66,11 +66,11 @@ everything built earlier was verified, so the partly built count is high and the
 <!-- feature-totals:start -->
 | Area | Features | Verified | Built | Partly built | On hold | Not started |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Foundation | 30 | 5 | 7 | 17 | 0 | 1 |
+| Foundation | 30 | 6 | 6 | 17 | 0 | 1 |
 | Core systems | 157 | 1 | 15 | 130 | 1 | 10 |
 | Economy and territory | 42 | 0 | 3 | 38 | 0 | 1 |
 | PvE content and events | 64 | 0 | 1 | 27 | 13 | 23 |
-| **Total** | **293** | **6** | **26** | **212** | **14** | **35** |
+| **Total** | **293** | **7** | **25** | **212** | **14** | **35** |
 <!-- feature-totals:end -->
 
 - **Verified:** the current feature's acceptance checks passed, including required real-client checks.
@@ -89,7 +89,7 @@ explains each status, which is updated as work lands.
 | --- | --- | --- | --- | --- | --- |
 | 1 | FND-01 | Marshal and Macho transport | Foundation | verified |  |
 | 2 | FND-02 | Sessions and bound objects | Foundation | verified | FND-01 |
-| 3 | FND-03 | RPC errors | Foundation | built | FND-01 |
+| 3 | FND-03 | RPC errors | Foundation | verified | FND-01 |
 | 4 | FND-04 | Notification routing | Foundation | verified | FND-02 |
 | 5 | FND-05 | HTTP proxy, CDN and images | Foundation | verified |  |
 | 6 | FND-06 | Public gateway | Foundation | verified | FND-05 |
