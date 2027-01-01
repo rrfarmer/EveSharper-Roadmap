@@ -66,11 +66,11 @@ everything built earlier was verified, so the partly built count is high and the
 <!-- feature-totals:start -->
 | Area | Features | Verified | Built | Partly built | On hold | Not started |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Foundation | 30 | 6 | 6 | 17 | 0 | 1 |
+| Foundation | 30 | 7 | 5 | 17 | 0 | 1 |
 | Core systems | 157 | 1 | 15 | 130 | 1 | 10 |
 | Economy and territory | 42 | 0 | 3 | 38 | 0 | 1 |
 | PvE content and events | 64 | 0 | 1 | 27 | 13 | 23 |
-| **Total** | **293** | **7** | **25** | **212** | **14** | **35** |
+| **Total** | **293** | **8** | **24** | **212** | **14** | **35** |
 <!-- feature-totals:end -->
 
 - **Verified:** the current feature's acceptance checks passed, including required real-client checks.
@@ -100,7 +100,7 @@ explains each status, which is updated as work lands.
 | 11 | CHR-02 | Character selection and docked entry | Foundation | partly built | CHR-01 |
 | 12 | CHR-13 | Personal wallet | Foundation | partly built | CHR-01 |
 | 13 | COM-01 | Chat channels | Foundation | partly built | ACC-01, FND-06 |
-| 14 | FND-07 | Game store and static data | Foundation | built |  |
+| 14 | FND-07 | Game store and static data | Foundation | verified |  |
 | 15 | FND-08 | Owners, queues and transactions | Foundation | built | FND-07 |
 | 16 | ACC-05 | Account registration and passwords | Foundation | partly built | FND-07, FND-08, ACC-01, ACC-02 |
 | 17 | FND-09 | Time and durable jobs | Foundation | built | FND-08 |
