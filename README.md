@@ -33,7 +33,7 @@ flowchart LR
     E["Architecture"]:::done
     F["Core systems<br/>most built, gaps and<br/>checks in progress"]:::now
     G["Economy and territory<br/>most built, gaps and<br/>checks in progress"]:::now
-    H["PvE content and events<br/>rewards, travel and<br/>combat anomalies built"]:::later
+    H["PvE content and events<br/>rewards, travel and<br/>combat sites built"]:::later
     I["Wishlist"]:::later
     A --> B --> C --> D --> E --> F --> G --> H --> I
     classDef done fill:#2e7d32,color:#fff,stroke:#1b5e20
@@ -50,7 +50,7 @@ flowchart LR
 | Architecture | Clear ownership of game state, crash safety, many players at once | Done |
 | Core systems | Characters, skills, inventory, ships, stations, combat, crimewatch, NPCs | Mostly built; [missing mechanics and checks](#progress) in progress |
 | Economy and territory | Mining, industry, market, planets, corporations, structures, sovereignty, wars | Mostly built; [missing mechanics and checks](#progress) in progress |
-| PvE content and events | Missions, exploration, wormholes, Abyssal, events, rewards | Rewards, seasons, the store, wormhole travel and courier missions are built. Combat anomalies, combat complexes and their escalations run from content packs. Real-client checks of the null security anomalies are still to run. Combat missions are on hold. |
+| PvE content and events | Missions, exploration, wormholes, Abyssal, events, rewards | Rewards, seasons, the store, wormhole travel and courier missions are built. Combat anomalies, combat complexes and their escalations run from content packs. Real-client checks of the null security anomalies are still to run. Incursions, faction warfare and most missions are on hold; other PvE work is open. |
 | Player portal | Blazor account pages for game logins and passwords, with Razor Pages for sign-in, registration and sign-out | Implemented. Browser acceptance pending. |
 | In-game operator tools | Give items, blueprints or ISK, set skills, fit and copy ships, teleport, spawn ships, structures and NPCs | Built |
 | Public gateway | Signed login, subscriptions, account and character reads | Verified in the real client |
@@ -67,10 +67,10 @@ everything built earlier was verified, so the partly built count is high and the
 | Area | Features | Verified | Built | Partly built | On hold | Not started |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Foundation | 30 | 0 | 8 | 21 | 0 | 1 |
-| Core systems | 157 | 1 | 17 | 128 | 4 | 7 |
+| Core systems | 157 | 1 | 17 | 128 | 1 | 10 |
 | Economy and territory | 42 | 0 | 3 | 38 | 0 | 1 |
-| PvE content and events | 64 | 0 | 1 | 26 | 30 | 7 |
-| **Total** | **293** | **1** | **29** | **213** | **34** | **16** |
+| PvE content and events | 64 | 0 | 1 | 27 | 13 | 23 |
+| **Total** | **293** | **1** | **29** | **214** | **14** | **35** |
 <!-- feature-totals:end -->
 
 - **Verified:** the acceptance checks passed, including those in the real client.
@@ -194,7 +194,7 @@ Every numbered feature, in build order. A feature comes after the features it ne
 | 105 | FW-02 | Complexes and victory points | Core systems | on hold | FW-01, EXP-01, RWD-06, CHR-08 |
 | 106 | FW-03 | Warzone control | Core systems | partly built | FW-01, FW-02, NAV-01, FND-06, RWD-06 |
 | 107 | FW-05 | Pirate insurgencies | Core systems | partly built | FW-03, EXP-01, RWD-06 |
-| 108 | GM-03 | Dungeon editor | Core systems | on hold | EXP-01 |
+| 108 | GM-03 | Dungeon editor | Core systems | not started | EXP-01 |
 | 109 | NPC-05 | Ambient NPCs | Core systems | partly built | NPC-01 |
 | 110 | POS-01 | Control towers | Core systems | partly built | SPC-01, CRP-01 |
 | 111 | SHP-06 | Module activation and cycles | Core systems | partly built | SHP-03, SHP-05, SPC-01 |
@@ -272,8 +272,8 @@ Every numbered feature, in build order. A feature comes after the features it ne
 | 183 | AGT-09 | Agency | Core systems | partly built | AGT-01, EXP-02, EXP-01 |
 | 184 | EXP-03 | Probe scanning | Core systems | partly built | EXP-02, SHP-06 |
 | 185 | STR-12 | Structure combat | Core systems | partly built | STR-03, CMB-02, STR-04 |
-| 186 | NPC-07 | Pirate strongholds | Core systems | on hold | NPC-02, EXP-01, EXP-03, AGT-09, CMB-04, CHR-13, NPC-04, NPC-05, STR-12, LAW-05, SPC-10, CHR-08 |
-| 187 | NPC-06 | Blood Raider shipyard | Core systems | on hold | NPC-07, STR-05, EXP-01, NPC-05, CHR-07, STR-12, LAW-05 |
+| 186 | NPC-07 | Pirate strongholds | Core systems | not started | NPC-02, EXP-01, EXP-03, AGT-09, CMB-04, CHR-13, NPC-04, NPC-05, STR-12, LAW-05, SPC-10, CHR-08 |
+| 187 | NPC-06 | Blood Raider shipyard | Core systems | not started | NPC-07, STR-05, EXP-01, NPC-05, CHR-07, STR-12, LAW-05 |
 | 188 | CRP-06 | Offices | Economy and territory | partly built | CRP-05, FND-09 |
 | 189 | CRP-08 | Bills | Economy and territory | partly built | CRP-04, FND-09 |
 | 190 | CRP-09 | Corporation projects | Economy and territory | partly built | CRP-04, FND-06, LAW-05 |
@@ -328,9 +328,9 @@ Every numbered feature, in build order. A feature comes after the features it ne
 | 239 | AGT-15 | Security missions | PvE content and events | on hold | AGT-02, AGT-03, AGT-04, EXP-01, NPC-02, NPC-04, FND-12 |
 | 240 | AGT-13 | Special mission families | PvE content and events | on hold | AGT-02, AGT-03, AGT-04, AGT-15, CHR-07, EXP-01, NPC-02, NPC-04 |
 | 241 | AGT-19 | Storyline missions | PvE content and events | on hold | AGT-02, AGT-03, AGT-04, AGT-05, AGT-15, EXP-01, NPC-02, SPC-10, FND-12 |
-| 242 | EVT-02 | World events and tales | PvE content and events | on hold | EXP-01 |
-| 243 | EVT-03 | Homefront operations | PvE content and events | on hold | EXP-01 |
-| 244 | EVT-04 | Resource wars | PvE content and events | on hold | EXP-01, RWD-06 |
+| 242 | EVT-02 | World events and tales | PvE content and events | not started | EXP-01 |
+| 243 | EVT-03 | Homefront operations | PvE content and events | not started | EXP-01 |
+| 244 | EVT-04 | Resource wars | PvE content and events | not started | EXP-01, RWD-06 |
 | 245 | EVT-06 | HyperNet raffles | PvE content and events | partly built | INV-05, CHR-13, COM-05 |
 | 246 | EVT-07 | Freelance projects | PvE content and events | partly built | CRP-09, CRP-06, CRP-11, STR-04, SKL-02, INV-01, FND-06, COM-03 |
 | 247 | EVT-12 | Item traders | PvE content and events | not started | INV-01, CHR-13, SPC-08 |
@@ -345,26 +345,26 @@ Every numbered feature, in build order. A feature comes after the features it ne
 | 256 | EXP-07 | Wormholes | PvE content and events | partly built | EXP-02, SPC-05 |
 | 257 | EXP-08 | Wormhole space | PvE content and events | partly built | EXP-07, NPC-03 |
 | 258 | EXP-09 | Filament travel | PvE content and events | partly built | SPC-05, SHP-09, SOV-05 |
-| 259 | EXP-10 | Abyssal deadspace | PvE content and events | on hold | EXP-01, NPC-03 |
+| 259 | EXP-10 | Abyssal deadspace | PvE content and events | not started | EXP-01, NPC-03 |
 | 260 | EXP-11 | PvP filaments | PvE content and events | partly built | EXP-09 |
-| 261 | EXP-12 | Rogue analysis beacons | PvE content and events | on hold | SPC-10, SPC-11, SOV-05, NAV-01, NPC-01, NPC-02, NPC-04, FND-12 |
-| 262 | EXP-13 | Pochven encounters | PvE content and events | on hold | EXP-01, EXP-02, EXP-05, NPC-02, NPC-03, CHR-08, FLT-01 |
+| 261 | EXP-12 | Rogue analysis beacons | PvE content and events | not started | SPC-10, SPC-11, SOV-05, NAV-01, NPC-01, NPC-02, NPC-04, FND-12 |
+| 262 | EXP-13 | Pochven encounters | PvE content and events | not started | EXP-01, EXP-02, EXP-05, NPC-02, NPC-03, CHR-08, FLT-01 |
 | 263 | EXP-14 | Metaliminal storms | PvE content and events | not started | NAV-01, EXP-02, SHP-02, CMB-13, FND-09 |
 | 264 | EXP-15 | Jove Observatories | PvE content and events | not started | EXP-01, EXP-07, NPC-03, SOV-03 |
 | 265 | EXP-16 | Ghost sites and Sleeper Caches | PvE content and events | partly built | EXP-01, EXP-02, EXP-05, NPC-03 |
-| 266 | EXP-17 | Rated complexes | PvE content and events | on hold | EXP-01, EXP-02, EXP-06, NPC-01, FND-12 |
+| 266 | EXP-17 | Rated complexes | PvE content and events | partly built | EXP-01, EXP-02, EXP-06, NPC-01, FND-12 |
 | 267 | EXP-18 | Sovereignty exploration sites | PvE content and events | not started | SOV-02, EXP-02, EXP-03, EXP-05, EXP-06 |
-| 268 | EXP-19 | AEGIS capital component sites | PvE content and events | on hold | EXP-01, EXP-02, EXP-05, EXP-06, NPC-02 |
-| 269 | EXP-20 | SCC Secure Key Storage | PvE content and events | on hold | EXP-01, EXP-02, EXP-05, NPC-02, SOV-06 |
+| 268 | EXP-19 | AEGIS capital component sites | PvE content and events | not started | EXP-01, EXP-02, EXP-05, EXP-06, NPC-02 |
+| 269 | EXP-20 | SCC Secure Key Storage | PvE content and events | not started | EXP-01, EXP-02, EXP-05, NPC-02, SOV-06 |
 | 270 | EXP-21 | Data and relic sites | PvE content and events | partly built | EXP-01, EXP-02, EXP-05, FND-12 |
-| 271 | EXP-22 | Crisis sites | PvE content and events | on hold | EXP-01, EXP-02, EXP-05, NPC-02, SPC-10, CMB-09, FLT-01 |
-| 272 | EXP-23 | Sleeper sites | PvE content and events | on hold | EXP-01, EXP-02, EXP-07, EXP-21, NPC-02, NPC-03, SPC-10, FND-12 |
-| 273 | EXP-24 | Booster material sites | PvE content and events | on hold | EXP-01, EXP-02, EXP-05, EXP-21, NPC-02, FND-12 |
-| 274 | EXP-25 | Combat relic sites | PvE content and events | on hold | EXP-01, EXP-02, EXP-05, EXP-21, NPC-02, FND-12 |
-| 275 | EXP-26 | Besieged Covert Research Facility | PvE content and events | on hold | EXP-01, EXP-02, NPC-02, FND-12 |
-| 276 | EXP-27 | Deepflow Rifts | PvE content and events | on hold | EXP-01, EXP-02, EXP-03, SPC-10, SPC-16, NPC-02, CHR-08, FLT-01 |
-| 277 | EXP-28 | Victory system sites | PvE content and events | on hold | EXP-01, EXP-02, EXP-08, NPC-02, NPC-03, CHR-08, FLT-01, FND-12 |
-| 278 | EXP-29 | Landmark sites | PvE content and events | on hold | EXP-01, EXP-02, NPC-01, NPC-02, SPC-08, FND-12 |
+| 271 | EXP-22 | Crisis sites | PvE content and events | not started | EXP-01, EXP-02, EXP-05, NPC-02, SPC-10, CMB-09, FLT-01 |
+| 272 | EXP-23 | Sleeper sites | PvE content and events | not started | EXP-01, EXP-02, EXP-07, EXP-21, NPC-02, NPC-03, SPC-10, FND-12 |
+| 273 | EXP-24 | Booster material sites | PvE content and events | not started | EXP-01, EXP-02, EXP-05, EXP-21, NPC-02, FND-12 |
+| 274 | EXP-25 | Combat relic sites | PvE content and events | not started | EXP-01, EXP-02, EXP-05, EXP-21, NPC-02, FND-12 |
+| 275 | EXP-26 | Besieged Covert Research Facility | PvE content and events | not started | EXP-01, EXP-02, NPC-02, FND-12 |
+| 276 | EXP-27 | Deepflow Rifts | PvE content and events | not started | EXP-01, EXP-02, EXP-03, SPC-10, SPC-16, NPC-02, CHR-08, FLT-01 |
+| 277 | EXP-28 | Victory system sites | PvE content and events | not started | EXP-01, EXP-02, EXP-08, NPC-02, NPC-03, CHR-08, FLT-01, FND-12 |
+| 278 | EXP-29 | Landmark sites | PvE content and events | not started | EXP-01, EXP-02, NPC-01, NPC-02, SPC-08, FND-12 |
 | 279 | EXP-30 | Dungeon music | PvE content and events | not started | EXP-01, FW-02, FND-12 |
 | 280 | FW-04 | Militia ranks and rewards | PvE content and events | partly built | FW-01, RWD-06, LAW-05, CHR-08, SHP-11, CRP-04 |
 | 281 | FW-06 | Advantage objectives | PvE content and events | on hold | FW-01, FW-02, FW-03, EXP-02, EXP-05, SPC-11, NPC-02, RWD-06 |
