@@ -150,7 +150,7 @@ Every numbered feature, in build order. A feature comes after the features it ne
 | 66 | INV-05 | Item locking | Core systems | built | INV-01, CRP-05, CRP-07 |
 | 67 | INV-06 | Mutated items | Core systems | built | INV-01, SHP-02 |
 | 68 | INV-07 | Trashing items | Core systems | built | INV-01, INV-02, INV-05 |
-| 69 | MOD-01 | Server modding API | Core systems | not started | FND-07, FND-08, FND-09 |
+| 69 | MOD-01 | Server modding API | Core systems | built | FND-07, FND-08, FND-09 |
 | 70 | NAV-01 | Star map data | Core systems | built | FND-07 |
 | 71 | NAV-03 | Map statistics | Core systems | built | NAV-01 |
 | 72 | NAV-06 | Overview presets | Core systems | built | CHR-01 |
