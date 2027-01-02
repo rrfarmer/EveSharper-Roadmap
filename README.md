@@ -66,11 +66,11 @@ everything built earlier was verified, so the partly built count is high and the
 <!-- feature-totals:start -->
 | Area | Features | Verified | Built | Partly built | On hold | Not started |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Foundation | 30 | 11 | 5 | 14 | 0 | 0 |
+| Foundation | 30 | 12 | 4 | 14 | 0 | 0 |
 | Core systems | 157 | 1 | 15 | 130 | 1 | 10 |
 | Economy and territory | 42 | 0 | 3 | 38 | 0 | 1 |
 | PvE content and events | 64 | 0 | 1 | 32 | 11 | 20 |
-| **Total** | **293** | **12** | **24** | **214** | **12** | **31** |
+| **Total** | **293** | **13** | **23** | **214** | **12** | **31** |
 <!-- feature-totals:end -->
 
 - **Verified:** the current feature's acceptance checks passed, including required real-client checks.
@@ -94,7 +94,7 @@ explains each status, which is updated as work lands.
 | 5 | FND-05 | HTTP proxy, CDN and images | Foundation | verified |  |
 | 6 | FND-06 | Public gateway | Foundation | verified | FND-05 |
 | 7 | ACC-01 | Login and handshake | Foundation | verified | FND-02, FND-06 |
-| 8 | ACC-02 | Account roster | Foundation | built | ACC-01 |
+| 8 | ACC-02 | Account roster | Foundation | verified | ACC-01 |
 | 9 | ACC-04 | Account settings | Foundation | partly built | ACC-01 |
 | 10 | CHR-01 | Character creation | Foundation | partly built | ACC-02 |
 | 11 | CHR-02 | Character selection and docked entry | Foundation | partly built | CHR-01 |
