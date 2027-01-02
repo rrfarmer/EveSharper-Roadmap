@@ -66,11 +66,11 @@ everything built earlier was verified, so the partly built count is high and the
 <!-- feature-totals:start -->
 | Area | Features | Verified | Built | Partly built | On hold | Not started |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Foundation | 30 | 8 | 4 | 17 | 0 | 1 |
+| Foundation | 30 | 9 | 4 | 16 | 0 | 1 |
 | Core systems | 157 | 1 | 15 | 130 | 1 | 10 |
 | Economy and territory | 42 | 0 | 3 | 38 | 0 | 1 |
 | PvE content and events | 64 | 0 | 1 | 29 | 13 | 21 |
-| **Total** | **293** | **9** | **23** | **214** | **14** | **33** |
+| **Total** | **293** | **10** | **23** | **213** | **14** | **33** |
 <!-- feature-totals:end -->
 
 - **Verified:** the current feature's acceptance checks passed, including required real-client checks.
@@ -106,7 +106,7 @@ explains each status, which is updated as work lands.
 | 17 | FND-09 | Time and durable jobs | Foundation | built | FND-08 |
 | 18 | ACC-03 | Clone state and licenses | Foundation | partly built | ACC-01, FND-06, FND-09 |
 | 19 | CHR-14 | Character deletion and biomass | Foundation | partly built | CHR-01, CHR-02, CHR-13, FND-09 |
-| 20 | FND-10 | Client telemetry stubs | Foundation | partly built | FND-02 |
+| 20 | FND-10 | Client telemetry stubs | Foundation | verified | FND-02 |
 | 21 | FND-11 | Localization and word filter | Foundation | partly built | FND-02 |
 | 22 | FND-12 | Content packs | Foundation | partly built | FND-07, FND-08, FND-09 |
 | 23 | GM-01 | Slash command framework | Foundation | partly built | COM-01 |
