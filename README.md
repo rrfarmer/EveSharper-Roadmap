@@ -66,11 +66,11 @@ everything built earlier was verified, so the partly built count is high and the
 <!-- feature-totals:start -->
 | Area | Features | Verified | Built | Partly built | On hold | Not started |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Foundation | 30 | 10 | 4 | 15 | 0 | 1 |
+| Foundation | 30 | 10 | 5 | 15 | 0 | 0 |
 | Core systems | 157 | 1 | 15 | 130 | 1 | 10 |
 | Economy and territory | 42 | 0 | 3 | 38 | 0 | 1 |
 | PvE content and events | 64 | 0 | 1 | 29 | 13 | 21 |
-| **Total** | **293** | **11** | **23** | **212** | **14** | **33** |
+| **Total** | **293** | **11** | **24** | **212** | **14** | **32** |
 <!-- feature-totals:end -->
 
 - **Verified:** the current feature's acceptance checks passed, including required real-client checks.
@@ -110,7 +110,7 @@ explains each status, which is updated as work lands.
 | 21 | FND-11 | Localization and word filter | Foundation | verified | FND-02 |
 | 22 | FND-12 | Content packs | Foundation | partly built | FND-07, FND-08, FND-09 |
 | 23 | GM-01 | Slash command framework | Foundation | partly built | COM-01 |
-| 24 | FND-13 | Planned shutdown | Foundation | not started | FND-04, FND-09, GM-01, ACC-01 |
+| 24 | FND-13 | Planned shutdown | Foundation | built | FND-04, FND-09, GM-01, ACC-01 |
 | 25 | SHP-02 | Dogma evaluator | Foundation | partly built | FND-07 |
 | 26 | CLN-03 | Implants | Foundation | partly built | CHR-01, SHP-02 |
 | 27 | SKL-01 | Skill queue editing | Foundation | built | CHR-01 |
