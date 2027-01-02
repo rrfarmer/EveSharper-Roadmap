@@ -69,8 +69,8 @@ everything built earlier was verified, so the partly built count is high and the
 | Foundation | 30 | 10 | 5 | 15 | 0 | 0 |
 | Core systems | 157 | 1 | 15 | 130 | 1 | 10 |
 | Economy and territory | 42 | 0 | 3 | 38 | 0 | 1 |
-| PvE content and events | 64 | 0 | 1 | 31 | 11 | 21 |
-| **Total** | **293** | **11** | **24** | **214** | **12** | **32** |
+| PvE content and events | 64 | 0 | 1 | 32 | 11 | 20 |
+| **Total** | **293** | **11** | **24** | **215** | **12** | **31** |
 <!-- feature-totals:end -->
 
 - **Verified:** the current feature's acceptance checks passed, including required real-client checks.
@@ -328,7 +328,7 @@ explains each status, which is updated as work lands.
 | 239 | AGT-15 | Security missions | PvE content and events | on hold | AGT-02, AGT-03, AGT-04, EXP-01, NPC-02, NPC-04, FND-12 |
 | 240 | AGT-13 | Special mission families | PvE content and events | on hold | AGT-02, AGT-03, AGT-04, AGT-15, CHR-07, EXP-01, NPC-02, NPC-04 |
 | 241 | AGT-19 | Storyline missions | PvE content and events | partly built | AGT-02, AGT-03, AGT-04, AGT-05, AGT-15, EXP-01, NPC-02, SPC-10, FND-12 |
-| 242 | EVT-02 | World events and tales | PvE content and events | not started | EXP-01 |
+| 242 | EVT-02 | World events and tales | PvE content and events | partly built | EXP-01 |
 | 243 | EVT-03 | Homefront operations | PvE content and events | not started | EXP-01, SHP-06, NPC-03 |
 | 244 | EVT-04 | Resource wars | PvE content and events | not started | EXP-01, RWD-06 |
 | 245 | EVT-06 | HyperNet raffles | PvE content and events | partly built | INV-05, CHR-13, COM-05 |
