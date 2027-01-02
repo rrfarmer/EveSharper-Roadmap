@@ -69,8 +69,8 @@ everything built earlier was verified, so the partly built count is high and the
 | Foundation | 30 | 10 | 5 | 15 | 0 | 0 |
 | Core systems | 157 | 1 | 15 | 130 | 1 | 10 |
 | Economy and territory | 42 | 0 | 3 | 38 | 0 | 1 |
-| PvE content and events | 64 | 0 | 1 | 29 | 13 | 21 |
-| **Total** | **293** | **11** | **24** | **212** | **14** | **32** |
+| PvE content and events | 64 | 0 | 1 | 30 | 12 | 21 |
+| **Total** | **293** | **11** | **24** | **213** | **13** | **32** |
 <!-- feature-totals:end -->
 
 - **Verified:** the current feature's acceptance checks passed, including required real-client checks.
@@ -319,7 +319,7 @@ explains each status, which is updated as work lands.
 | 230 | AGT-02 | Mission offers | PvE content and events | partly built | AGT-01, CHR-08, COM-05 |
 | 231 | AGT-03 | Mission content | PvE content and events | partly built | AGT-02, EXP-01 |
 | 232 | AGT-04 | Mission rewards | PvE content and events | partly built | AGT-03, RWD-06 |
-| 233 | AGT-05 | Storylines and epic arcs | PvE content and events | on hold | AGT-04, CHR-08, COM-05 |
+| 233 | AGT-05 | Storylines and epic arcs | PvE content and events | partly built | AGT-04, CHR-08, COM-05 |
 | 234 | AGT-06 | Research and locator agents | PvE content and events | partly built | AGT-01, ACC-03, CHR-08, CHR-13, INV-01, COM-05 |
 | 235 | AGT-07 | New player experience | PvE content and events | partly built | AGT-03, MKT-01, MKT-07 |
 | 236 | AGT-08 | Aura guidance and operations | PvE content and events | on hold | AGT-07, FND-06, EXP-01 |
